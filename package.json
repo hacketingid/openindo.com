@@ -6,7 +6,7 @@
     "dev": "next dev -p 4988",
     "check": "node scripts/check-catalog.mjs && node scripts/check-wall.mjs",
     "readme": "node scripts/generate-readme.mjs",
-    "build": "node scripts/check-catalog.mjs && node scripts/check-wall.mjs && next build",
+    "build": "node scripts/check-catalog.mjs && node scripts/check-wall.mjs && node scripts/fetch-avatars.mjs && next build",
     "start": "npx serve out -l 4988"
   },
   "dependencies": {

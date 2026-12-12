@@ -5,11 +5,11 @@ import { REPO } from '@/lib/site';
 const USER = /^[a-z0-9](?:[a-z0-9]|-(?=[a-z0-9])){0,38}$/;
 const awal = (s) => s.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
 
-function Foto({ user, nama }) {
-  const [gagal, setGagal] = useState(false);
+function Foto({ user, nama, foto, segera }) {
+  const [gagal, setGagal] = useState(!foto);
   return (
     <span className="dd-foto">
-      {!gagal && <img src={`https://github.com/${user}.png?size=96`} alt="" loading="lazy" onError={() => setGagal(true)} />}
+      {!gagal && <img src={`/avatars/${user}.png`} alt="" loading={segera ? 'eager' : 'lazy'} onError={() => setGagal(true)} />}
       {gagal && <span>{awal(nama)}</span>}
     </span>
   );
@@ -72,10 +72,10 @@ export default function Wall({ orang, kota }) {
         </div>
         {tampil.length ? (
           <ul>
-            {tampil.map((o) => (
+            {tampil.map((o, i) => (
               <li key={o.user}>
                 <a href={`https://github.com/${o.user}`} target="_blank" rel="noopener nofollow" title={`${o.nama}, ${o.kota}`}>
-                  <Foto user={o.user} nama={o.nama} />
+                  <Foto user={o.user} nama={o.nama} foto={o.foto} segera={i < 48} />
                   <span className="dd-org">{o.nama}</span>
                   <span className="dd-kt">{o.kota}</span>
                 </a>
