@@ -23,6 +23,7 @@ export function NavLinks({ aktif }) {
     <div className="nav-link">
       <a href="/free/" aria-current={aktif === 'free' ? 'page' : undefined}>Katalog</a>
       <a href="/" aria-current={aktif === 'pack' ? 'page' : undefined}>Starter Pack</a>
+      <a href="/wall/" aria-current={aktif === 'wall' ? 'page' : undefined}>Dinding</a>
     </div>
   );
 }

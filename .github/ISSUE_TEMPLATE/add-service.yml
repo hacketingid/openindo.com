@@ -1,7 +1,7 @@
 name: Usulkan layanan
 description: Layanan dengan free tier, kredit, atau alat gratis yang belum ada di katalog.
 title: "[Layanan baru] "
-labels: ["layanan-baru"]
+labels: ["new-service"]
 body:
   - type: markdown
     attributes:

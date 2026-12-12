@@ -17,7 +17,7 @@
   <a href="https://openindo.com/free/"><strong>Buka katalog</strong></a> ·
   <a href="#katalog">Kategori</a> ·
   <a href="CONTRIBUTING.md">Kontribusi</a> ·
-  <a href="https://github.com/openindo/openindo.com/issues/new?template=tambah-layanan.yml">Usulkan layanan</a>
+  <a href="https://github.com/openindo/openindo.com/issues/new?template=add-service.yml">Usulkan layanan</a>
 </p>
 
 <!-- stats:start -->
@@ -551,7 +551,7 @@ Data dan API publik yang relevan untuk produk di Indonesia. [Lihat batas lengkap
 
 Ada layanan yang belum masuk, atau angkanya sudah berubah? Pilih yang paling mudah:
 
-- **Tanpa kode:** [usulkan layanan](https://github.com/openindo/openindo.com/issues/new?template=tambah-layanan.yml) atau [laporkan data basi](https://github.com/openindo/openindo.com/issues/new?template=data-basi.yml).
+- **Tanpa kode:** [usulkan layanan](https://github.com/openindo/openindo.com/issues/new?template=add-service.yml) atau [laporkan data basi](https://github.com/openindo/openindo.com/issues/new?template=stale-data.yml).
 - **Lewat pull request:** tambah atau ubah satu berkas di `catalog/<kategori>/<id>.yml`, lalu jalankan:
 
 ```bash

@@ -257,3 +257,39 @@ main.kat{max-width:1120px}
   .kr-nama{font-size:15px;line-height:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .kr-detail{padding:4px 0 20px 40px}
 }
+
+/* dinding */
+.dd-atas{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:24px;align-items:start}
+.dd-form,.dd-kota{border:1px solid var(--border);border-radius:12px;padding:24px}
+.dd-form h2,.dd-kota h2,.dd-judul h2{margin:0 0 16px;font-size:17px;line-height:24px;font-weight:500}
+.dd-form label{display:block;margin:0 0 12px;font-size:13px;line-height:20px;color:var(--muted-fg)}
+.dd-form .opsi{color:var(--muted-fg);opacity:.75}
+.dd-form input{display:block;width:100%;margin-top:4px;height:36px;padding:0 12px;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--fg);font:400 14px var(--font)}
+.dd-form input:focus{outline:none;box-shadow:0 0 0 2px var(--bg),0 0 0 4px #52525b}
+.dd-form .btn{width:100%;height:40px;margin-top:4px;padding:0 16px;font:500 14px var(--font)}
+.dd-form .btn:disabled{opacity:.5;cursor:not-allowed}
+.dd-langkah{margin:16px 0 0;padding-left:20px;font-size:13px;line-height:20px;color:var(--muted-fg)}
+.dd-langkah li{margin:0 0 4px}
+.dd-langkah b{color:var(--fg);font-weight:500}
+.dd-langkah a{color:var(--fg)}
+.dd-kota ol{list-style:none;margin:0;padding:0}
+.dd-kota li button{width:100%;display:grid;grid-template-columns:24px 1fr auto;grid-template-rows:auto 4px;column-gap:8px;row-gap:6px;align-items:center;padding:8px;margin:0 -8px;border:0;border-radius:8px;background:none;color:var(--fg);font:400 14px/20px var(--font);text-align:left;cursor:pointer;transition:background-color .15s}
+.dd-kota li button:hover,.dd-kota li button[aria-pressed=true]{background:var(--muted)}
+.dd-no{font-size:12px;color:var(--muted-fg)}
+.dd-n{font-size:13px;color:var(--muted-fg);font-variant-numeric:tabular-nums}
+.dd-bar{grid-column:2/4;height:4px;border-radius:2px;background:var(--muted);overflow:hidden}
+.dd-bar span{display:block;height:100%;background:var(--muted-fg);border-radius:2px}
+.dd-kota li.satu .dd-bar span{background:var(--ok)}
+.dd-kota li.satu .dd-n{color:var(--fg)}
+.dd-kosong{margin:0;font-size:14px;color:var(--muted-fg)}
+.dd-dinding{margin:48px 0 0}
+.dd-judul{display:flex;align-items:baseline;gap:16px}
+.dd-reset{border:0;background:none;padding:0;color:var(--muted-fg);font-size:13px;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+.dd-dinding ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.dd-dinding a{text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 8px;border-radius:12px;color:var(--fg);text-align:center;transition:background-color .15s}
+.dd-dinding a:hover{background:var(--muted)}
+.dd-foto{width:56px;height:56px;border-radius:999px;overflow:hidden;background:var(--muted);display:grid;place-items:center;font:500 16px var(--font);color:var(--muted-fg);margin-bottom:4px}
+.dd-foto img{width:100%;height:100%;object-fit:cover}
+.dd-org{max-width:100%;font-size:13px;line-height:18px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dd-kt{font-size:12px;line-height:16px;color:var(--muted-fg)}
+@media (max-width:768px){.dd-atas{grid-template-columns:1fr}.dd-form,.dd-kota{padding:20px}.dd-dinding ul{grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}}

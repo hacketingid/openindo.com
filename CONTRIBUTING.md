@@ -4,8 +4,8 @@ Katalog di [openindo.com/free](https://openindo.com/free/) dan daftar di README 
 Satu layanan = satu berkas YAML.
 
 > [!TIP]
-> Tidak sempat bikin pull request? [Usulkan layanan](https://github.com/openindo/openindo.com/issues/new?template=tambah-layanan.yml)
-> atau [laporkan data basi](https://github.com/openindo/openindo.com/issues/new?template=data-basi.yml) lewat issue.
+> Tidak sempat bikin pull request? [Usulkan layanan](https://github.com/openindo/openindo.com/issues/new?template=add-service.yml)
+> atau [laporkan data basi](https://github.com/openindo/openindo.com/issues/new?template=stale-data.yml) lewat issue.
 
 ## Bonus kontributor
 

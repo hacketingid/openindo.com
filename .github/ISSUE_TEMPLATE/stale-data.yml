@@ -1,7 +1,7 @@
 name: Laporkan data basi
 description: Batas berubah, tautan mati, atau layanan sudah tutup.
 title: "[Data basi] "
-labels: ["data-basi"]
+labels: ["stale-data"]
 body:
   - type: input
     id: service
