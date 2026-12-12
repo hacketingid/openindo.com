@@ -14,7 +14,7 @@ import Salin from './Salin';
 import { PACK, api, simpanRef, urlMasukGoogle } from '@/lib/api';
 import { utm } from '@/lib/site';
 
-const TUTUP_AWAL = Date.parse('2026-12-13T23:00:00+07:00');
+const TUTUP_AWAL = Date.parse('2026-12-13T22:45:00+07:00');
 const masuk = () => { location.href = urlMasukGoogle(); };
 
 function TombolMasuk({ besar }) {
@@ -148,7 +148,7 @@ export default function StarterPack({ children }) {
 
   function kartu(p) {
     const strip = p.jenis === 'domain' && p.diklaim && me?.domain
-      ? `Sisa ${me.domain.sisa_slot} domain gratis${me.domain.sisa_slot ? ', sampai 13 Des 23.00 WIB' : ''}`
+      ? `Sisa ${me.domain.sisa_slot} domain gratis${me.domain.sisa_slot ? ', sampai 13 Des 22.45 WIB' : ''}`
       : p.strip;
     return (
       <div className={`card${kilau === p.slug ? ' kilau' : ''}`} key={p.slug}>

@@ -53,7 +53,7 @@ export default function Wall({ orang, kota }) {
     <>
       <div className="dw-aksi">
         <button className="btn btn-primary" type="button" onClick={() => setBuka(true)}>Tambah namamu</button>
-        <p className="dw-meta mono">{orang.length} developer · {kota.length} kota · bonus domain sampai 13 Des 23.00 WIB</p>
+        <p className="dw-meta mono">{orang.length} developer · {kota.length} kota · bonus domain sampai 13 Des 22.45 WIB</p>
       </div>
 
       <section className="dw-sebaran" aria-label="Sebaran developer">

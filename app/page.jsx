@@ -7,7 +7,7 @@ const FAQ = [
   ['Akunnya pakai apa?', 'Akun OpenIndo. Masuk dengan Google atau akun indo.domains yang sudah ada; dua-duanya akun yang sama. Domain yang kamu klaim muncul di dashboard indo.domains.'],
   ['Perk domain beneran gratis?', 'Ya, tahun pertama tanpa isi saldo dan tanpa kartu. Perpanjangan tahun berikutnya berbayar, dan kamu bebas tidak memperpanjang.'],
   ['Nama domain apa yang tidak bisa?', 'Nama 1 sampai 2 huruf termasuk nama premium. Untuk .my.id minimal 5 huruf. Nama yang meniru merek orang lain, phishing, atau judi online ditolak atau ditangguhkan.'],
-  ['Sampai kapan?', 'Pack ini tutup 13 Desember 2026 pukul 23.00 WIB. Jatah domain yang belum dipakai sampai jam itu hangus. Kuota domain gratis juga terbatas, jadi bisa habis lebih dulu.'],
+  ['Sampai kapan?', 'Pack ini tutup 13 Desember 2026 pukul 22.45 WIB. Jatah domain yang belum dipakai sampai jam itu hangus. Kuota domain gratis juga terbatas, jadi bisa habis lebih dulu.'],
 ];
 
 export default function Halaman() {
