@@ -19,12 +19,7 @@ export default function Halaman() {
         <header className="kat-hero">
           <h1>Dinding Developer Indonesia</h1>
           <p className="kat-lead">
-            Tambah namamu lewat pull request pertamamu, dapat satu domain .my.id, .web.id, atau .biz.id gratis. Kota mana paling banyak developernya?
-          </p>
-          <p className="kat-meta">
-            <span>{orang.length} developer</span>
-            <span>{kota.length} kota</span>
-            <span>bonus domain sampai 13 Des 23.00 WIB</span>
+            Taruh namamu lewat pull request pertamamu dan dapat satu domain .my.id, .web.id, atau .biz.id gratis. Tiap developer menyalakan titik kotanya di peta
           </p>
         </header>
         <Wall orang={orang} kota={kota} />
