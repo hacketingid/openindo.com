@@ -6,6 +6,7 @@ import TombolTema from './TombolTema';
 import { NavLinks } from './SiteNav';
 import Overlay from './Overlay';
 import DialogDomain from './DialogDomain';
+import TrackerPerk from './TrackerPerk';
 import KartuBagikan from './KartuBagikan';
 import Salin from './Salin';
 import { PACK, api, simpanRef, urlMasukGoogle } from '@/lib/api';
@@ -221,6 +222,8 @@ export default function StarterPack({ children }) {
             <KartuGithub />
           </section>
         )}
+
+        {me && buka && <TrackerPerk key={`${me.domain?.sisa_slot ?? ''}`} />}
 
         {me && buka && (
           <section className="tambah-jatah" aria-label="Tambah jatah domain">

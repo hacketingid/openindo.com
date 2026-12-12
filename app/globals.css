@@ -387,3 +387,31 @@ main.kat{max-width:1120px}
 .kartu-github li a:hover{text-decoration:underline}
 .os-masuk{margin:-24px 0 32px;font-size:13px;line-height:20px;color:var(--muted-fg)}
 .os-masuk a{color:var(--fg)}
+
+/* tracker jatah (13 Des 2026) */
+.tracker{margin-top:16px;border:1px solid var(--border);border-radius:16px;padding:24px}
+.tracker .label{margin:0}
+.tracker .sub{margin:4px 0 0;font-size:14px;line-height:20px;color:var(--muted-fg)}
+.tracker-kepala{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-bottom:20px}
+.tracker-angka{display:flex;gap:32px;margin:0}
+.tracker-angka div{display:flex;flex-direction:column;align-items:flex-end}
+.tracker-angka dt{font-size:12px;line-height:16px;color:var(--muted-fg)}
+.tracker-angka dd{margin:4px 0 0;font-size:20px;line-height:28px;color:var(--muted-fg);font-variant-numeric:tabular-nums}
+.tracker-angka .utama dd{font-size:32px;line-height:36px;color:var(--fg)}
+.tracker-tabel{width:100%;border-collapse:collapse;font-size:14px;line-height:20px}
+.tracker-tabel th{text-align:left;font-weight:400;font-size:12px;color:var(--muted-fg);padding:0 12px 8px 0;border-bottom:1px solid var(--border)}
+.tracker-tabel td{padding:12px 12px 12px 0;border-bottom:1px solid var(--border);vertical-align:middle}
+.tracker-tabel tr:last-child td{border-bottom:0}
+.tracker-tabel .kanan{text-align:right;padding-right:0}
+.tracker-tabel td.kanan.mono{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--muted-fg)}
+.tracker-tabel tr.ok td.mono{color:var(--ok)}
+.tracker-tabel .potensi{display:block;font-size:12px;line-height:16px;color:var(--muted-fg)}
+.tracker-tabel td a{color:var(--fg);font-size:13px;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--border)}
+.tracker-tabel td a:hover{text-decoration-color:var(--fg)}
+.st-ok{color:var(--fg)}
+.st-belum{color:var(--muted-fg)}
+.st-tolak{color:var(--bad)}
+.tracker-catatan{margin:16px 0 0;font-size:13px;line-height:20px;color:var(--muted-fg)}
+.tracker-kosong{margin:0;font-size:14px;color:var(--muted-fg)}
+.tracker-muat{height:240px;border-radius:8px;background:var(--muted)}
+@media (max-width:640px){.tracker{padding:20px}.tracker-kepala{flex-direction:column}.tracker-angka{gap:24px}.tracker-angka div{align-items:flex-start}.tracker-tabel th:nth-child(2),.tracker-tabel td:nth-child(2){display:none}}
