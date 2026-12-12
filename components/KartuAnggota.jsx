@@ -127,7 +127,6 @@ export default function KartuAnggota() {
   const [kota, setKota] = useState('');
   const [pakaiFoto, setPakaiFoto] = useState(true);
   const [foto, setFoto] = useState(null);
-  const [balik, setBalik] = useState(false);
   const [sibuk, setSibuk] = useState(false);
   const kartu = useRef(null);
 
@@ -149,14 +148,40 @@ export default function KartuAnggota() {
     return cv.toDataURL('image/png');
   }, [foto]);
 
-  // Miring mengikuti kursor/jari. Cahaya ikut bergeser. Kembali tegak saat dilepas.
+  // Kartu berputar sendiri di sumbu Y: pelan saat menghadap depan/belakang, cepat saat menyamping.
+  // Saat dipegang (kursor/jari di atasnya) putaran berhenti di muka terdekat dan kartu miring mengikuti kursor.
+  // Ketuk = balik 180 derajat. Gerak dikurangi (prefers-reduced-motion) = diam, cuma bisa dibalik.
+  const pos = useRef({ sudut: 0, target: null, rx: 0, ry: 0, trx: 0, try: 0, pegang: false });
+  useEffect(() => {
+    const el = kartu.current; if (!el) return;
+    const diam = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let f; let t0 = performance.now();
+    const jalan = (t) => {
+      const dt = Math.min(64, t - t0) / 1000; t0 = t; const q = pos.current;
+      if (q.target != null) {
+        q.sudut += (q.target - q.sudut) * Math.min(1, dt * 7);
+        if (Math.abs(q.target - q.sudut) < 0.2) { q.sudut = q.target; if (!q.pegang) q.target = null; }
+      } else if (!q.pegang && !diam) {
+        const r = (q.sudut * Math.PI) / 180;
+        q.sudut += dt * (22 + 150 * Math.abs(Math.sin(r))); // derajat per detik
+      }
+      q.rx += (q.trx - q.rx) * Math.min(1, dt * 8); q.ry += (q.try - q.ry) * Math.min(1, dt * 8);
+      el.style.transform = `rotateX(${q.rx.toFixed(2)}deg) rotateY(${(q.sudut + q.ry).toFixed(2)}deg)`;
+      f = requestAnimationFrame(jalan);
+    };
+    f = requestAnimationFrame(jalan);
+    return () => cancelAnimationFrame(f);
+  }, []);
+  const terdekat = (a) => Math.round(a / 180) * 180;
   const gerak = useCallback((e) => {
-    const el = kartu.current; if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const b = el.getBoundingClientRect(); const x = (e.clientX - b.left) / b.width; const y = (e.clientY - b.top) / b.height;
-    el.style.setProperty('--rx', `${(0.5 - y) * 16}deg`); el.style.setProperty('--ry', `${(x - 0.5) * 22}deg`);
+    const el = kartu.current; if (!el) return; const q = pos.current;
+    if (!q.pegang) { q.pegang = true; q.target = terdekat(q.sudut); }
+    const b = el.parentElement.getBoundingClientRect(); const x = (e.clientX - b.left) / b.width; const y = (e.clientY - b.top) / b.height;
+    q.trx = (0.5 - y) * 18; q.try = (x - 0.5) * 26;
     el.style.setProperty('--mx', `${x * 100}%`); el.style.setProperty('--my', `${y * 100}%`);
   }, []);
-  const lepas = useCallback(() => { const el = kartu.current; if (!el) return; el.style.setProperty('--rx', '0deg'); el.style.setProperty('--ry', '0deg'); }, []);
+  const lepas = useCallback(() => { const q = pos.current; q.pegang = false; q.trx = 0; q.try = 0; q.target = null; }, []);
+  const balikKartu = () => { const q = pos.current; q.target = terdekat(q.target ?? q.sudut) + 180; };
 
   const tamu = status === 'tamu';
   const d = data || { nomor: 0, sejak: Date.now(), ref: null };
@@ -201,8 +226,10 @@ export default function KartuAnggota() {
   return (
     <div className="ka">
       <div className="ka-panggung" onPointerMove={gerak} onPointerLeave={lepas}>
-        <button type="button" ref={kartu} className={`ka-kartu${balik ? ' balik' : ''}${status === 'muat' ? ' muat' : ''}`} onClick={() => setBalik((x) => !x)} aria-label="Balik kartu">
+        <button type="button" ref={kartu} className={`ka-kartu${status === 'muat' ? ' muat' : ''}`} onClick={balikKartu} aria-label="Balik kartu">
+          {[...Array(7)].map((_, i) => <span key={i} className="ka-tepi" style={{ transform: `translateZ(${(i - 3) * 0.75}px)` }} aria-hidden="true" />)}
           <span className="ka-muka ka-depan">
+            <span className="ka-koin-sudut"><Koin ukuran={40} /></span>
             <svg className="ka-peta" viewBox={`-1 -1 ${PETA.cols + 1} ${PETA.rows + 1}`} aria-hidden="true">
               <path d={TITIK} />
               {p && <><circle cx={p[0]} cy={p[1]} r="2.6" className="ka-pendar" /><circle cx={p[0]} cy={p[1]} r=".9" fill={MERAH} /></>}
@@ -229,9 +256,8 @@ export default function KartuAnggota() {
             <small className="mono">{link}</small>
           </span>
         </button>
-        {!balik && <span className="ka-koin-sudut"><Koin ukuran={44} /></span>}
       </div>
-      <p className="ka-petunjuk">Geser di atas kartu untuk memiringkan, ketuk untuk membalik</p>
+      <p className="ka-petunjuk">Pegang kartu untuk menghentikan putaran dan memiringkannya, ketuk untuk membalik</p>
 
       {tamu ? (
         <div className="ka-panel ka-tamu">
