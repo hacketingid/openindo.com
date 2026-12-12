@@ -2,49 +2,10 @@
 import { useEffect, useMemo, useState } from 'react';
 import { REPO } from '@/lib/site';
 import Overlay from './Overlay';
-import PETA from '@/lib/peta-titik.json';
+import PetaTitik from './PetaTitik';
 
 const USER = /^[a-z0-9](?:[a-z0-9]|-(?=[a-z0-9])){0,38}$/;
 const awal = (s) => s.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
-// Posisi lintang/bujur ke koordinat grid peta (satu satuan = satu titik).
-const xy = ([lat, lon]) => [(lon - PETA.lon0) / PETA.step, (PETA.lat1 - lat) / PETA.step];
-const TITIK = PETA.titik.map(([k, r]) => `M${k} ${r}h0`).join('');
-
-// Label untuk kota terbesar saja, dan dilewati kalau menabrak label yang sudah dipasang.
-function label(diPeta) {
-  const pasang = [];
-  for (const k of diPeta) {
-    if (pasang.length === 6) break;
-    const [x, y] = xy(k.ll);
-    const lebar = 2.2 + k.nama.length * 0.78;
-    if (pasang.every((p) => x + lebar < p.x - 1 || x > p.x + p.lebar + 1 || Math.abs(y - p.y) > 2.6)) pasang.push({ k, x, y, lebar });
-  }
-  return pasang;
-}
-
-function Peta({ kota, pilih, setPilih }) {
-  const diPeta = kota.filter((k) => k.ll);
-  const maks = diPeta[0]?.n || 1;
-  return (
-    <svg className="dw-peta" viewBox={`-1 -1 ${PETA.cols + 1} ${PETA.rows + 1}`} role="img" aria-label="Peta sebaran developer di Indonesia">
-      <path d={TITIK} className="dw-darat" />
-      {[...diPeta].reverse().map((k) => {
-        const [x, y] = xy(k.ll);
-        const r = 0.45 + 1.1 * Math.sqrt(k.n / maks);
-        const aktif = pilih === k.nama;
-        return (
-          <g key={k.nama} className={`dw-kota${aktif ? ' aktif' : ''}`} onClick={() => setPilih(aktif ? null : k.nama)}>
-            <title>{`${k.nama}: ${k.n} developer`}</title>
-            <circle cx={x} cy={y} r={r + 0.9} className="dw-cincin" />
-            <circle cx={x} cy={y} r={r} className="dw-titik" />
-          </g>
-        );
-      })}
-      {label(diPeta).map(({ k, x, y }) => <text key={k.nama} x={x + 2.2} y={y + 0.5} className="dw-label">{k.nama}</text>)}
-    </svg>
-  );
-}
-
 function Form({ buka, onTutup }) {
   const [f, setF] = useState({ user: '', nama: '', kota: '', kode: '' });
   const ubah = (k) => (e) => setF({ ...f, [k]: e.target.value });
@@ -96,7 +57,7 @@ export default function Wall({ orang, kota }) {
       </div>
 
       <section className="dw-sebaran" aria-label="Sebaran developer">
-        <Peta kota={kota} pilih={pilih} setPilih={setPilih} />
+        <PetaTitik kota={kota} sorot={pilih} onPilih={(n) => setPilih(pilih === n ? null : n)} />
         <div className="dw-peringkat">
           <h2>Kota teratas</h2>
           <ol>
@@ -122,7 +83,7 @@ export default function Wall({ orang, kota }) {
         <ul className="dw-mosaik">
           {tampil.map((o, i) => (
             <li key={o.user}>
-              <a href={`https://github.com/${o.user}`} target="_blank" rel="noopener nofollow" aria-label={`${o.nama}, ${o.kota}`}>
+              <a href={`/@${o.user}`} aria-label={`${o.nama}, ${o.kota}`}>
                 <Foto o={o} segera={i < 48} />
                 <span className="dw-cap"><b>{o.nama}</b>{o.kota}</span>
               </a>

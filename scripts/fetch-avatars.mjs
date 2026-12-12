@@ -14,7 +14,7 @@ async function ambil(user) {
   const f = path.join(DIR, `${user}.png`);
   try { if (Date.now() - fs.statSync(f).mtimeMs < SEGAR) return; } catch {}
   try {
-    const r = await fetch(`https://github.com/${user}.png?size=96`, { signal: AbortSignal.timeout(10000), redirect: 'follow' });
+    const r = await fetch(`https://github.com/${user}.png?size=240`, { signal: AbortSignal.timeout(10000), redirect: 'follow' });
     const tipe = r.headers.get('content-type') || '';
     if (!r.ok || !tipe.startsWith('image/')) throw new Error(`${r.status} ${tipe}`);
     fs.writeFileSync(f, Buffer.from(await r.arrayBuffer()));
