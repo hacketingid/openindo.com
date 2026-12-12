@@ -1,0 +1,95 @@
+name: Usulkan layanan
+description: Layanan dengan free tier, kredit, atau alat gratis yang belum ada di katalog.
+title: "[Layanan baru] "
+labels: ["layanan-baru"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Isi dari halaman resmi layanan, bukan dari blog atau daftar lain. Mau langsung kirim pull request? Lihat [CONTRIBUTING.md](https://github.com/openindo/openindo.com/blob/main/CONTRIBUTING.md).
+  - type: input
+    id: name
+    attributes:
+      label: Nama layanan
+      placeholder: Contoh Layanan
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Situs resmi
+      placeholder: https://contoh.com
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Kategori
+      options:
+        - AI & model
+        - Hosting & deploy
+        - Database
+        - Search & vector
+        - Storage & CDN
+        - Realtime, antrean & cron
+        - Domain & DNS
+        - Email
+        - Auth & identitas
+        - Pembayaran
+        - Monitoring & log
+        - Keamanan
+        - CI/CD & kode
+        - Alat developer
+        - Mobile & notifikasi
+        - Desain & aset
+        - Peta & lokasi
+        - Belajar
+        - Kredit startup
+        - Data & API Indonesia
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Jenis
+      options:
+        - Free tier (paket gratis permanen dengan batas)
+        - Kredit (sekali di awal)
+        - Open source (bisa dijalankan sendiri)
+        - Gratis (tanpa batas berarti)
+        - Uji coba (berbatas waktu)
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Apa yang gratis
+      description: Batas yang paling penting, satu per baris, angka ditulis seperti di halaman resmi.
+      placeholder: |
+        500 MB penyimpanan
+        1 proyek
+    validations:
+      required: true
+  - type: input
+    id: requires
+    attributes:
+      label: Syarat
+      description: Opsional. Misalnya perlu kartu kredit atau verifikasi.
+  - type: input
+    id: source
+    attributes:
+      label: Halaman sumber
+      description: Halaman harga atau dokumentasi resmi tempat batas di atas tertulis.
+      placeholder: https://contoh.com/pricing
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Konfirmasi
+      options:
+        - label: Layanan ini belum ada di openindo.com/free.
+          required: true
+        - label: Info diambil dari halaman resmi dan tidak berisi tautan afiliasi.
+          required: true
+        - label: Ini produk Indonesia.

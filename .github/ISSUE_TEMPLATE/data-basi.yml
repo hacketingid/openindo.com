@@ -1,0 +1,38 @@
+name: Laporkan data basi
+description: Batas berubah, tautan mati, atau layanan sudah tutup.
+title: "[Data basi] "
+labels: ["data-basi"]
+body:
+  - type: input
+    id: service
+    attributes:
+      label: Layanan
+      description: Nama layanan atau berkasnya, misalnya catalog/database/aiven.yml.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Apa yang berubah
+      options:
+        - Batas atau angka berubah
+        - Syarat berubah
+        - Tautan mati atau pindah
+        - Layanan tutup atau free tier dihapus
+        - Lainnya
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: Yang benar sekarang
+      description: Tulis isi yang baru, seperti di halaman resmi.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Halaman sumber
+      placeholder: https://contoh.com/pricing
+    validations:
+      required: true

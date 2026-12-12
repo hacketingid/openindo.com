@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Cari layanan di katalog
+    url: https://openindo.com/free/
+    about: Cek dulu apakah layanannya sudah ada sebelum mengusulkan.
+  - name: Panduan kontribusi
+    url: https://github.com/openindo/openindo.com/blob/main/CONTRIBUTING.md
+    about: Format berkas YAML dan aturan isi katalog.
