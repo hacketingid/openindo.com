@@ -1,0 +1,14 @@
+name: GitLab
+url: https://gitlab.com
+category: ci-cd
+summary: Tier Free GitLab.com untuk repo Git, CI/CD, dan manajemen proyek.
+highlight: "400 menit/bln"
+limits:
+  - 400 compute minutes per top-level group per bulan
+  - 10 GiB penyimpanan per proyek
+  - 5 pengguna per top-level group privat
+  - Runner sendiri tidak dibatasi menitnya
+type: free-tier
+source: https://about.gitlab.com/pricing/
+checked: 2026-12-12
+tags: [git, ci, devops]

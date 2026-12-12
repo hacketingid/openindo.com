@@ -1,0 +1,13 @@
+name: UploadThing
+url: https://uploadthing.com
+category: storage
+summary: Layanan upload berkas untuk aplikasi web, gratis sampai 2 GB.
+highlight: "2 GB"
+limits:
+  - 2 GB penyimpanan, dipakai bersama untuk semua aplikasi
+  - Upload dan download tanpa batas
+  - Log audit disimpan 7 hari
+type: free-tier
+source: https://uploadthing.com/pricing
+checked: 2026-12-12
+tags: [upload, typescript]

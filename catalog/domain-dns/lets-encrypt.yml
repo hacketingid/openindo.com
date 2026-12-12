@@ -1,0 +1,14 @@
+name: Let's Encrypt
+url: https://letsencrypt.org
+category: domain-dns
+summary: Otoritas sertifikat gratis untuk sertifikat TLS otomatis lewat protokol ACME.
+highlight: "TLS gratis"
+limits:
+  - 50 sertifikat per domain terdaftar setiap 7 hari
+  - 5 sertifikat duplikat (nama sama persis) setiap 7 hari
+  - Maks 100 nama per sertifikat
+  - 300 order baru per akun setiap 3 jam
+type: free
+source: https://letsencrypt.org/docs/rate-limits/
+checked: 2026-12-12
+tags: [tls, ssl, acme]

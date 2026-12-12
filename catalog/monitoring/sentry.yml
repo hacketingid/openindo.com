@@ -1,0 +1,15 @@
+name: Sentry
+url: https://sentry.io
+category: monitoring
+summary: Paket Developer gratis untuk error tracking, tracing, dan session replay bagi satu developer.
+highlight: "5.000 error/bln"
+limits:
+  - 5.000 error per bulan
+  - 1 pengguna
+  - 5M span tracing
+  - 50 session replay per bulan
+  - 5 GB log, 1 cron monitor, 1 uptime monitor
+type: free-tier
+source: https://sentry.io/pricing/
+checked: 2026-12-12
+tags: [error-tracking, apm, tracing]

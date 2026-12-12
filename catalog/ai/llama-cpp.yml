@@ -1,0 +1,13 @@
+name: llama.cpp
+url: https://github.com/ggml-org/llama.cpp
+category: ai
+summary: Inferensi LLM dalam C/C++ untuk menjalankan model di perangkat sendiri.
+highlight: "MIT"
+limits:
+  - Lisensi MIT
+  - Panduan build untuk Android, Apple, Windows, dan Docker
+  - Mendukung pemakaian multi-GPU
+type: open-source
+source: https://github.com/ggml-org/llama.cpp
+checked: 2026-12-12
+tags: [llm, lokal, self-hosted]

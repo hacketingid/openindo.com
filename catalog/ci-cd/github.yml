@@ -1,0 +1,13 @@
+name: GitHub
+url: https://github.com
+category: ci-cd
+summary: Paket Free untuk hosting repo Git dan CI/CD lewat GitHub Actions.
+highlight: "2.000 menit/bln"
+limits:
+  - Repo publik dan privat tanpa batas
+  - 2.000 menit GitHub Actions per bulan (gratis untuk repo publik)
+  - 500 MB penyimpanan Packages (gratis untuk repo publik)
+type: free-tier
+source: https://github.com/pricing
+checked: 2026-12-12
+tags: [git, ci, actions]

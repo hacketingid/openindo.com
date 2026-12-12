@@ -1,0 +1,16 @@
+name: Auth0
+url: https://auth0.com
+category: auth
+summary: Paket Free untuk login, login sosial, dan SSO di aplikasi web maupun mobile.
+highlight: "25.000 MAU"
+limits:
+  - Hingga 25.000 pengguna aktif bulanan
+  - Koneksi login sosial tanpa batas
+  - 1 koneksi enterprise
+  - 5 organisasi
+  - 1 domain kustom (perlu verifikasi kartu kredit)
+requires: Tanpa kartu kredit untuk daftar
+type: free-tier
+source: https://auth0.com/pricing
+checked: 2026-12-12
+tags: [oauth, sso, login]

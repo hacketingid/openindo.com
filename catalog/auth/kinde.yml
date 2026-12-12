@@ -1,0 +1,16 @@
+name: Kinde
+url: https://kinde.com
+category: auth
+summary: Paket Free untuk login, MFA, dan organisasi B2B dengan kuota pengguna aktif bulanan.
+highlight: "10.500 MAU"
+limits:
+  - 10.500 pengguna aktif bulanan (MAU)
+  - 5 organisasi aktif bulanan
+  - 1 koneksi enterprise SSO
+  - 10 SMS untuk passwordless dan MFA
+  - Log audit 1 hari
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://kinde.com/pricing/
+checked: 2026-12-12
+tags: [mfa, b2b, sso]

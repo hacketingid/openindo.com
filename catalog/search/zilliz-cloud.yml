@@ -1,0 +1,14 @@
+name: Zilliz Cloud
+url: https://zilliz.com
+category: search
+summary: Milvus terkelola dengan paket Free untuk belajar dan proyek pribadi.
+highlight: "5 GB"
+limits:
+  - 5 GB penyimpanan
+  - 2,5 juta vCU per bulan
+  - Hingga 5 collection
+  - Dukungan komunitas lewat Slack
+type: free-tier
+source: https://zilliz.com/pricing
+checked: 2026-12-12
+tags: [vector, milvus, rag]

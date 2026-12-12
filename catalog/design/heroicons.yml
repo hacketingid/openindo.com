@@ -1,0 +1,12 @@
+name: Heroicons
+url: https://heroicons.com
+category: design
+summary: Ikon SVG buatan tim Tailwind CSS dalam gaya outline dan solid.
+highlight: "MIT"
+limits:
+  - Lisensi MIT, boleh untuk komersial
+  - Ukuran 24x24 outline, 24x24 solid, 20x20 solid, dan 16x16 solid
+type: open-source
+source: https://github.com/tailwindlabs/heroicons
+checked: 2026-12-12
+tags: [ikon, svg, tailwind]

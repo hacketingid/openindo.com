@@ -1,0 +1,13 @@
+name: Codecov
+url: https://about.codecov.io
+category: ci-cd
+summary: Laporan code coverage untuk pull request, paket Developer gratis untuk proyek open-source dan repo privat kecil.
+highlight: "250 upload/bln"
+limits:
+  - Upload coverage repo publik tanpa batas
+  - Repo privat maksimal 250 upload coverage per bulan
+  - Repo privat untuk 1 pengguna
+type: free-tier
+source: https://about.codecov.io/pricing/
+checked: 2026-12-12
+tags: [coverage, testing, pull-request]

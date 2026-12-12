@@ -1,0 +1,14 @@
+name: Doppler
+url: https://www.doppler.com
+category: security
+summary: Paket Developer gratis untuk menyimpan dan menyinkronkan secret aplikasi.
+highlight: 10 proyek
+limits:
+  - 10 proyek
+  - 4 environment
+  - 5 config sync
+  - Retensi log aktivitas 3 hari
+type: free-tier
+source: https://www.doppler.com/pricing
+checked: 2026-12-12
+tags: [secrets]

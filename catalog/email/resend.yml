@@ -1,0 +1,14 @@
+name: Resend
+url: https://resend.com
+category: email
+summary: API pengiriman email transaksional untuk developer dengan paket gratis bulanan.
+highlight: "3.000 email/bln"
+limits:
+  - 3.000 email transaksional per bulan
+  - Maks 100 email per hari
+  - 3 domain
+  - Data disimpan 30 hari
+type: free-tier
+source: https://resend.com/pricing
+checked: 2026-12-12
+tags: [smtp, api, transaksional]

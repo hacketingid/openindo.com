@@ -1,0 +1,14 @@
+name: Tabler Icons
+url: https://tabler.io/icons
+category: design
+summary: Set ikon SVG open-source dengan grid 24x24 dan stroke yang bisa diatur.
+highlight: "6.900+ ikon"
+limits:
+  - Lebih dari 6.900 ikon SVG
+  - Lisensi MIT
+  - Versi outline dan filled
+  - Tersedia plugin Figma
+type: open-source
+source: https://tabler.io/icons
+checked: 2026-12-12
+tags: [ikon, svg, figma]

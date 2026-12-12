@@ -1,0 +1,13 @@
+name: GitLab Pages
+url: https://docs.gitlab.com/user/project/pages/
+category: hosting
+summary: Hosting situs statis langsung dari repositori GitLab, tersedia di tier Free.
+highlight: 1 GB
+limits:
+  - Maksimal 1 GB per situs di GitLab.com
+  - HTTPS otomatis di domain gitlab.io
+  - Custom domain dengan sertifikat SSL/TLS
+type: free-tier
+source: https://docs.gitlab.com/user/project/pages/
+checked: 2026-12-12
+tags: [static, git, ci]

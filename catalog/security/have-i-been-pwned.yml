@@ -1,0 +1,13 @@
+name: Have I Been Pwned (Pwned Passwords)
+url: https://haveibeenpwned.com
+category: security
+summary: API Pwned Passwords untuk mengecek apakah password pernah bocor, tanpa API key.
+highlight: Tanpa API key
+limits:
+  - Pwned Passwords tanpa langganan dan API key
+  - Tanpa rate limit di API Pwned Passwords
+  - Tanpa syarat lisensi atau atribusi untuk Pwned Passwords
+type: free
+source: https://haveibeenpwned.com/API/v3
+checked: 2026-12-12
+tags: [password, breach, api]

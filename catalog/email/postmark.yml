@@ -1,0 +1,14 @@
+name: Postmark
+url: https://postmarkapp.com
+category: email
+summary: Layanan email transaksional dengan paket Developer gratis untuk uji dan volume kecil.
+highlight: 100 email/bln
+limits:
+  - 100 email per bulan, tanpa kelebihan pemakaian
+  - Hingga 10 domain pengirim
+  - Hingga 6 pengguna dan 10 server
+  - Riwayat aktivitas 45 hari
+type: free-tier
+source: https://postmarkapp.com/pricing
+checked: 2026-12-12
+tags: [smtp, api, transaksional]

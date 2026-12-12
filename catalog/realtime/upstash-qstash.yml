@@ -1,0 +1,15 @@
+name: Upstash QStash
+url: https://upstash.com/docs/qstash
+category: realtime
+summary: Antrean pesan dan penjadwal berbasis HTTP untuk serverless dengan paket Free.
+highlight: 1.000 pesan/hari
+limits:
+  - 1.000 pesan per hari (batas lunak)
+  - Maks 1 MB per pesan
+  - 10 jadwal aktif
+  - 10 antrean
+  - Retensi log dan DLQ 3 hari
+type: free-tier
+source: https://upstash.com/pricing/qstash
+checked: 2026-12-12
+tags: [antrean, cron, serverless]

@@ -1,0 +1,15 @@
+name: UptimeRobot
+url: https://uptimerobot.com
+category: monitoring
+summary: Paket Free untuk memantau uptime situs dan API, boleh untuk proyek pribadi maupun komersial.
+highlight: "50 monitor"
+limits:
+  - 50 monitor
+  - Interval pengecekan 5 menit
+  - 1 status page
+  - Maksimal 5 integrasi notifikasi
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://uptimerobot.com/pricing/
+checked: 2026-12-12
+tags: [uptime, status-page]

@@ -1,0 +1,12 @@
+name: Firebase App Distribution
+url: https://firebase.google.com/products/app-distribution
+category: mobile
+summary: Distribusi build pra-rilis Android dan iOS ke penguji, tanpa biaya di Firebase.
+highlight: "No-cost"
+limits:
+  - Tanpa biaya di paket Spark maupun Blaze
+  - Paket Spark tanpa metode pembayaran
+type: free
+source: https://firebase.google.com/pricing
+checked: 2026-12-12
+tags: [beta-testing, firebase, android, ios]

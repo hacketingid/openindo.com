@@ -1,0 +1,14 @@
+name: Data Wilayah Indonesia (cahyadsn/wilayah)
+url: https://github.com/cahyadsn/wilayah
+category: indonesia
+summary: Kode dan data wilayah administrasi Indonesia dari provinsi sampai desa/kelurahan, plus data pulau, sesuai Kepmendagri No 300.2.2-2430 Tahun 2025.
+highlight: "MIT"
+limits:
+  - Berkas SQL (MySQL), sebagian arsip juga tersedia untuk PostgreSQL
+  - Dilengkapi data luas, penduduk, dan koordinat untuk level provinsi dan kabupaten/kota
+  - Lisensi MIT
+type: open-source
+source: https://github.com/cahyadsn/wilayah
+checked: 2026-12-12
+tags: [wilayah, kode-wilayah, sql]
+local: true

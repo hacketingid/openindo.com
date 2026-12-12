@@ -1,0 +1,15 @@
+name: Xendit Test Mode
+url: https://www.xendit.co
+category: payments
+summary: Setelah daftar, dashboard langsung bisa dipakai dalam Test Mode untuk integrasi API dan uji transaksi dengan dana virtual.
+highlight: "Test Mode"
+limits:
+  - Test Mode tersedia sebelum verifikasi bisnis
+  - Simulasi pembayaran memakai API key Test Mode
+  - Transaksi live butuh verifikasi bisnis dan dikenai biaya
+requires: Daftar akun Xendit
+type: free
+source: https://docs.xendit.co/docs/create-account
+checked: 2026-12-12
+tags: [sandbox, va, e-wallet, kartu]
+local: true

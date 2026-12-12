@@ -1,0 +1,15 @@
+name: Cloudflare R2
+url: https://www.cloudflare.com/developer-platform/products/r2/
+category: storage
+summary: Object storage kompatibel S3 dengan jatah gratis bulanan dan tanpa biaya egress.
+highlight: "10 GB"
+limits:
+  - 10 GB-bulan penyimpanan (kelas Standard)
+  - 1 juta operasi Kelas A per bulan
+  - 10 juta operasi Kelas B per bulan
+  - Egress gratis
+requires: R2 diaktifkan lewat checkout langganan di dashboard Cloudflare; pemakaian di atas jatah gratis ditagih bulanan
+type: free-tier
+source: https://developers.cloudflare.com/r2/pricing/
+checked: 2026-12-12
+tags: [s3, object-storage]

@@ -1,0 +1,15 @@
+name: Trigger.dev
+url: https://trigger.dev
+category: realtime
+summary: Platform background job dan workflow dengan kredit pemakaian bulanan di paket Free.
+highlight: "$5 kredit/bln"
+limits:
+  - $5 kredit pemakaian per bulan
+  - 20 run bersamaan
+  - 10 jadwal
+  - Retensi log 1 hari
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://trigger.dev/pricing
+checked: 2026-12-12
+tags: [workflow, cron, background-job]

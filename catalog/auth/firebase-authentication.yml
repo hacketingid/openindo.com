@@ -1,0 +1,14 @@
+name: Firebase Authentication
+url: https://firebase.google.com/products/auth
+category: auth
+summary: Autentikasi pengguna di paket Spark tanpa biaya, termasuk email dan login sosial.
+highlight: "50K MAU"
+limits:
+  - 50K MAU (dengan Identity Platform)
+  - 50 MAU untuk SAML/OIDC
+  - Login via SMS tidak tersedia di paket Spark
+requires: Tanpa metode pembayaran
+type: free-tier
+source: https://firebase.google.com/pricing
+checked: 2026-12-12
+tags: [login, mobile, google]

@@ -1,0 +1,15 @@
+name: Cloudflare Pages
+url: https://pages.cloudflare.com
+category: hosting
+summary: Hosting situs statis dan full-stack dengan build dari Git di paket Free Cloudflare.
+highlight: 500 build/bulan
+limits:
+  - 500 build per bulan, 1 build sekaligus
+  - 20.000 berkas per situs
+  - Maksimal 25 MiB per berkas
+  - 100 custom domain per proyek
+  - 100 proyek per akun
+type: free-tier
+source: https://developers.cloudflare.com/pages/platform/limits/
+checked: 2026-12-12
+tags: [static, jamstack, cdn]

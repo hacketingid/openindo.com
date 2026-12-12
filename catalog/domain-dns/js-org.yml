@@ -1,0 +1,13 @@
+name: JS.ORG
+url: https://js.org
+category: domain-dns
+summary: Subdomain js.org gratis untuk GitHub Pages proyek yang berkaitan dengan JavaScript.
+highlight: foo.js.org
+limits:
+  - Untuk GitHub Pages dengan konten terkait JavaScript
+  - Daftar lewat pull request ke repo GitHub mereka
+  - Aktif dalam 24 jam setelah disetujui
+type: free
+source: https://js.org/
+checked: 2026-12-12
+tags: [domain, subdomain, github-pages]

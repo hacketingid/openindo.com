@@ -1,0 +1,16 @@
+name: Cloudflare for Startups
+url: https://www.cloudflare.com/forstartups/
+category: startup-credits
+summary: Kredit platform developer Cloudflare untuk startup, dari $10.000 untuk startup mandiri hingga $350.000 lewat mitra.
+highlight: "s.d. $350.000"
+limits:
+  - "Tier 3: $10.000 untuk pendanaan di bawah $1 juta atau tanpa pendanaan"
+  - "Tier 2 dan 1: $100.000 dan $350.000, didanai mitra afiliasi Cloudflare"
+  - Berlaku satu tahun atau sampai habis
+  - Workers AI, AI Gateway, dan registrasi domain tidak ditanggung
+requires: Berdiri maksimal 10 tahun, situs publik aktif, email bisnis sesuai domain, pendaftar pertama kali
+type: credits
+source: https://www.cloudflare.com/forstartups/
+checked: 2026-12-12
+tags: [cloud, workers, cdn]
+local: false

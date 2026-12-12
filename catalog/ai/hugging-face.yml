@@ -1,0 +1,13 @@
+name: Hugging Face
+url: https://huggingface.co
+category: ai
+summary: Hub model dan dataset, dengan Spaces CPU Basic dan ZeroGPU gratis untuk demo aplikasi AI.
+highlight: "2 vCPU, 16 GB"
+limits:
+  - "Spaces CPU Basic: 2 vCPU, 16 GB memori, gratis"
+  - ZeroGPU tersedia gratis untuk Spaces
+  - Kuota ZeroGPU dan kredit inferensi lebih besar di paket PRO
+type: free-tier
+source: https://huggingface.co/pricing
+checked: 2026-12-12
+tags: [model, dataset, spaces, gpu]

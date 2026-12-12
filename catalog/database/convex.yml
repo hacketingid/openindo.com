@@ -1,0 +1,15 @@
+name: Convex
+url: https://www.convex.dev
+category: database
+summary: Backend reaktif dengan database, fungsi serverless, dan penyimpanan berkas dalam paket Free berbatas keras.
+highlight: 1 juta call/bulan
+limits:
+  - 1.000.000 function call per bulan
+  - 0,5 GB penyimpanan database
+  - 1 GB penyimpanan berkas
+  - 1 GB egress data per bulan
+  - 40 deployment per tim
+type: free-tier
+source: https://docs.convex.dev/production/state/limits
+checked: 2026-12-12
+tags: [realtime, backend, typescript]

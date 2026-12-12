@@ -1,0 +1,14 @@
+name: EQuran.id API
+url: https://equran.id/apidev
+category: indonesia
+summary: API publik JSON untuk Al-Quran, tafsir, doa, dan jadwal shalat kabupaten/kota di Indonesia, tanpa API key.
+highlight: "Tanpa API key"
+limits:
+  - Tanpa API key, format JSON, mendukung CORS
+  - Teks Al-Quran dari Kemenag RI, jadwal shalat dari Bimas Islam Kemenag RI
+  - Vector Search dibatasi 30 request per menit per IP
+type: free
+source: https://equran.id/apidev
+checked: 2026-12-12
+tags: [quran, jadwal-shalat, json]
+local: true

@@ -1,0 +1,14 @@
+name: MongoDB Atlas
+url: https://www.mongodb.com/atlas
+category: database
+summary: MongoDB terkelola dengan cluster Free (dulu M0).
+highlight: "0,5 GB"
+limits:
+  - 0,5 GB penyimpanan (data dan indeks)
+  - 100 operasi per detik
+  - 10 GB masuk dan 10 GB keluar per 7 hari
+  - 1 cluster Free per proyek
+type: free-tier
+source: https://www.mongodb.com/docs/atlas/reference/free-shared-limitations/
+checked: 2026-12-12
+tags: [nosql, mongodb, document]

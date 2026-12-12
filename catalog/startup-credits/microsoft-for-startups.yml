@@ -1,0 +1,16 @@
+name: Microsoft for Startups
+url: https://www.microsoft.com/en-us/startups
+category: startup-credits
+summary: Kredit Azure untuk startup tahap awal yang membangun software, hingga $150.000 secara bertahap.
+highlight: "s.d. $5.000"
+limits:
+  - Awalnya hingga $5.000 setelah verifikasi bisnis
+  - Kredit tambahan terbuka seiring pemakaian Azure
+  - Hanya untuk layanan Azure yang memenuhi syarat
+  - Setelah kredit habis, tarif pay-as-you-go berlaku
+requires: Disetujui masuk program dan verifikasi bisnis
+type: credits
+source: https://www.microsoft.com/en-us/startups
+checked: 2026-12-12
+tags: [cloud, azure, ai]
+local: false

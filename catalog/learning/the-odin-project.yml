@@ -1,0 +1,12 @@
+name: The Odin Project
+url: https://www.theodinproject.com
+category: learning
+summary: Kurikulum full stack gratis dan open-source yang dikelola komunitas relawan.
+highlight: "Open source"
+limits:
+  - Situs dan kurikulum sepenuhnya open-source
+  - Jalur Foundations, Full Stack JavaScript, dan Full Stack Ruby on Rails
+type: free
+source: https://www.theodinproject.com/about
+checked: 2026-12-12
+tags: [kursus, javascript, ruby]

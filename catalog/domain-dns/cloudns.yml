@@ -1,0 +1,15 @@
+name: ClouDNS
+url: https://www.cloudns.net
+category: domain-dns
+summary: Hosting DNS dengan paket Free DNS untuk satu zona.
+highlight: 1 zona DNS
+limits:
+  - 1 zona DNS
+  - 50 record DNS
+  - 500.000 query DNS per bulan
+  - 4 server DNS unicast
+  - 1 mail forward
+type: free-tier
+source: https://www.cloudns.net/premium/
+checked: 2026-12-12
+tags: [dns, ddns]

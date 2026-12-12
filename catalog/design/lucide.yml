@@ -1,0 +1,13 @@
+name: Lucide
+url: https://lucide.dev
+category: design
+summary: Kumpulan ikon SVG open-source yang bisa dipakai untuk keperluan apa pun.
+highlight: "ISC"
+limits:
+  - Lisensi ISC, boleh untuk komersial
+  - Ikon turunan Feather berlisensi MIT
+  - Pemberitahuan hak cipta dan lisensi wajib disertakan
+type: open-source
+source: https://lucide.dev/license
+checked: 2026-12-12
+tags: [ikon, svg]

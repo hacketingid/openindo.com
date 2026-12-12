@@ -1,0 +1,14 @@
+name: Protomaps
+url: https://protomaps.com
+category: maps
+summary: Sistem peta web open source dengan format PMTiles dan basemap dari data OpenStreetMap, bisa disajikan sebagai satu arsip lewat HTTP Range Request.
+highlight: "BSD + ODbL"
+limits:
+  - Kode berlisensi BSD, data berlisensi ODbL
+  - Format arsip PMTiles dibaca lewat HTTP Range Request
+  - Basemap dibangun dari data OpenStreetMap
+type: open-source
+source: https://docs.protomaps.com/
+checked: 2026-12-12
+tags: [pmtiles, self-hosted, vector-tiles]
+local: false

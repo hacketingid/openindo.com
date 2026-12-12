@@ -1,0 +1,15 @@
+name: Codepolitan
+url: https://www.codepolitan.com
+category: learning
+summary: Platform belajar pemrograman asal Indonesia dengan kelas gratis dasar seperti HTML, CSS, JavaScript, Git, Figma, dan terminal.
+highlight: "Kelas gratis"
+limits:
+  - Materi kelas gratis utuh, bukan cuplikan
+  - Sertifikat untuk tiap kelas yang diselesaikan
+  - Pendaftaran pakai nama, email, dan nomor WhatsApp
+requires: Pendaftaran dengan nomor WhatsApp
+type: free-tier
+source: https://www.codepolitan.com/
+checked: 2026-12-12
+tags: [kursus, sertifikat, bahasa-indonesia]
+local: true

@@ -1,0 +1,14 @@
+name: Exercism
+url: https://exercism.org
+category: learning
+summary: Latihan pemrograman dan mentoring di 85 bahasa dari organisasi nirlaba asal Inggris.
+highlight: "85 bahasa"
+limits:
+  - 85 jalur bahasa pemrograman
+  - Mentoring kode oleh relawan
+  - Dikelola organisasi nirlaba, kode di GitHub
+type: free
+source: https://exercism.org/about
+checked: 2026-12-12
+tags: [latihan, mentoring, bahasa-pemrograman]
+local: false

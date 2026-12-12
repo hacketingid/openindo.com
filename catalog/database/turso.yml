@@ -1,0 +1,16 @@
+name: Turso
+url: https://turso.tech
+category: database
+summary: Database berbasis SQLite (libSQL) dengan paket Free.
+highlight: "5 GB"
+limits:
+  - 100 database
+  - 5 GB penyimpanan
+  - 500 juta rows read per bulan
+  - 10 juta rows written per bulan
+  - 3 GB sync per bulan
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://turso.tech/pricing
+checked: 2026-12-12
+tags: [sqlite, libsql, edge]

@@ -1,0 +1,15 @@
+name: Google Cloud Free Tier
+url: https://cloud.google.com/free
+category: hosting
+summary: Kredit trial untuk pengguna baru plus jatah gratis bulanan untuk Compute Engine, Cloud Run, dan layanan lain.
+highlight: "$300 kredit"
+limits:
+  - $300 kredit, berlaku 90 hari
+  - 1 VM e2-micro per bulan di us-west1, us-central1, atau us-east1
+  - 30 GB-bulan standard persistent disk
+  - Cloud Run 2 juta request per bulan
+requires: Kartu kredit atau metode pembayaran lain
+type: free-tier
+source: https://docs.cloud.google.com/free/docs/free-cloud-features
+checked: 2026-12-12
+tags: [cloud, vps, serverless]

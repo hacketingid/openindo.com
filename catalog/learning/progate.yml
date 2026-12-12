@@ -1,0 +1,13 @@
+name: Progate
+url: https://progate.com
+category: learning
+summary: Platform belajar pemrograman lewat slide dan latihan di browser, akun gratis bisa membuka sebagian pelajaran tiap kursus.
+highlight: "Sebagian pelajaran"
+limits:
+  - Akun gratis membuka sebagian pelajaran di tiap kursus
+  - Materi lengkap butuh paket Plus atau Pro berbayar
+type: free-tier
+source: https://progate.com/
+checked: 2026-12-12
+tags: [kursus, interaktif, pemula]
+local: false

@@ -1,0 +1,15 @@
+name: New Relic
+url: https://newrelic.com
+category: monitoring
+summary: Paket gratis platform observability dengan kuota ingest data bulanan.
+highlight: "100 GB/bln"
+limits:
+  - 100 GB ingest data per bulan
+  - 1 pengguna full platform
+  - Pengguna basic tanpa batas
+  - Ingest berhenti kalau kuota habis sampai bulan berikutnya
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://newrelic.com/pricing
+checked: 2026-12-12
+tags: [apm, logs, observability]

@@ -1,0 +1,13 @@
+name: Trivy
+url: https://trivy.dev
+category: security
+summary: Pemindai kerentanan dan miskonfigurasi open source dari Aqua Security.
+highlight: "Apache 2.0"
+limits:
+  - Lisensi Apache-2.0
+  - Pindai repositori kode, artefak biner, image kontainer, dan klaster Kubernetes
+  - Deteksi CVE dan miskonfigurasi IaC
+type: open-source
+source: https://trivy.dev/
+checked: 2026-12-12
+tags: [container, iac, sca]

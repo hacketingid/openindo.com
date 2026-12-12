@@ -1,0 +1,14 @@
+name: Cloud Firestore
+url: https://firebase.google.com/products/firestore
+category: database
+summary: Database dokumen NoSQL dari Firebase dengan kuota harian di paket Spark tanpa biaya.
+highlight: 1 GiB
+limits:
+  - 1 GiB data tersimpan
+  - 50 ribu baca dokumen per hari
+  - 20 ribu tulis dan 20 ribu hapus dokumen per hari
+  - 10 GiB egress jaringan per bulan
+type: free-tier
+source: https://firebase.google.com/pricing
+checked: 2026-12-12
+tags: [nosql, document, realtime]

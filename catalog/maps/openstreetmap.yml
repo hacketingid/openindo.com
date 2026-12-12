@@ -1,0 +1,14 @@
+name: OpenStreetMap
+url: https://www.openstreetmap.org
+category: maps
+summary: Data peta dunia yang dibangun komunitas dan bebas dipakai dengan lisensi ODbL, asal mencantumkan atribusi.
+highlight: "ODbL"
+limits:
+  - Lisensi Open Data Commons Open Database License (ODbL)
+  - Wajib menampilkan atribusi OpenStreetMap
+  - Data turunan yang dibagikan harus memakai lisensi yang sama
+type: free
+source: https://www.openstreetmap.org/copyright
+checked: 2026-12-12
+tags: [data-peta, osm, open-data]
+local: false

@@ -1,0 +1,13 @@
+name: Cloudflare Images
+url: https://developers.cloudflare.com/images/
+category: storage
+summary: Optimasi dan transformasi gambar on the fly untuk gambar yang disimpan di luar Images, misalnya di R2.
+highlight: 5.000 transformasi/bln
+limits:
+  - 5.000 transformasi unik per bulan
+  - Lewat batas, transformasi baru ditolak tanpa tagihan
+  - Penyimpanan di Images hanya untuk paket berbayar
+type: free-tier
+source: https://developers.cloudflare.com/images/pricing/
+checked: 2026-12-12
+tags: [gambar, cdn, transformasi]

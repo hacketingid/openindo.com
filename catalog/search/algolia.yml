@@ -1,0 +1,15 @@
+name: Algolia
+url: https://www.algolia.com
+category: search
+summary: API pencarian dan rekomendasi terkelola dengan paket Free untuk mulai membangun.
+highlight: "10K search/bulan"
+limits:
+  - 10K search request per bulan
+  - 50K record
+  - 5K request rekomendasi per bulan
+  - 5K crawl per bulan
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://www.algolia.com/pricing
+checked: 2026-12-12
+tags: [search, full-text, api]

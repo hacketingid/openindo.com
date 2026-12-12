@@ -1,0 +1,14 @@
+name: Hoppscotch
+url: https://hoppscotch.io
+category: dev-tools
+summary: Alat pengembangan API open-source yang bisa dipakai di web, desktop, CLI, atau di-host sendiri.
+highlight: "MIT"
+limits:
+  - Lisensi MIT
+  - Mendukung HTTP, GraphQL, WebSocket, Server-Sent Events, Socket.IO, dan MQTT
+  - Bisa di-host sendiri dengan Docker Compose
+  - Login SSO hanya di edisi enterprise
+type: open-source
+source: https://github.com/hoppscotch/hoppscotch
+checked: 2026-12-12
+tags: [api-client, graphql, self-host]

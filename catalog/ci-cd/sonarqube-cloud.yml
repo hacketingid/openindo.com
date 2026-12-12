@@ -1,0 +1,13 @@
+name: SonarQube Cloud
+url: https://www.sonarsource.com/products/sonarcloud/
+category: ci-cd
+summary: Analisis kualitas dan keamanan kode di cloud, gratis untuk proyek privat sampai 50 ribu baris kode.
+highlight: "50k LOC"
+limits:
+  - Proyek privat sampai total 50k baris kode (LOC)
+  - Mendukung banyak bahasa pemrograman
+requires: Tanpa kartu
+type: free-tier
+source: https://www.sonarsource.com/plans-and-pricing/sonarcloud/
+checked: 2026-12-12
+tags: [code-quality, static-analysis, security]

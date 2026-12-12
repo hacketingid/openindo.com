@@ -1,0 +1,14 @@
+name: OneSignal
+url: https://onesignal.com
+category: mobile
+summary: Layanan push notification, email, dan in-app messaging dengan paket Free.
+highlight: "1.000 MAU"
+limits:
+  - Push notification mobile untuk sampai 1.000 pengguna aktif bulanan
+  - In-app messaging untuk sampai 1.000 pengguna aktif bulanan
+  - 10.000 email per bulan
+  - Otomasi dan analitik dasar
+type: free-tier
+source: https://onesignal.com/pricing
+checked: 2026-12-12
+tags: [push-notification, email, in-app]

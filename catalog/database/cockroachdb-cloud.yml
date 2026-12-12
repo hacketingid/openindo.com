@@ -1,0 +1,13 @@
+name: CockroachDB Cloud
+url: https://www.cockroachlabs.com
+category: database
+summary: Database SQL terdistribusi terkelola dengan trial 30 hari berisi kredit untuk organisasi baru.
+highlight: "$400 kredit"
+limits:
+  - $400 kredit untuk organisasi Cloud baru
+  - Berlaku 30 hari
+  - Edisi Standard tanpa kartu kredit
+type: trial
+source: https://www.cockroachlabs.com/pricing/
+checked: 2026-12-12
+tags: [postgres, sql, distributed]

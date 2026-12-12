@@ -1,0 +1,16 @@
+name: AWS Activate
+url: https://aws.amazon.com/startups
+category: startup-credits
+summary: Kredit AWS untuk startup, mulai $1.000 untuk startup tanpa pendanaan hingga $200.000 lewat mitra Activate.
+highlight: "s.d. $200.000"
+limits:
+  - "Founders: mulai $1.000, sebagian peserta bisa sampai $5.000"
+  - "Portfolio: hingga $200.000, butuh Org ID dari Activate Provider"
+  - Pra-Seri B dan berdiri dalam 10 tahun terakhir
+  - Akun AWS harus di Paid Tier Plan
+requires: Akun AWS berbayar, belum pernah menerima kredit Activate atau meminta jumlah lebih besar
+type: credits
+source: https://aws.amazon.com/startups/credits
+checked: 2026-12-12
+tags: [cloud, aws]
+local: false

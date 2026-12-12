@@ -1,0 +1,13 @@
+name: CS50x
+url: https://cs50.harvard.edu/x/
+category: learning
+summary: Kuliah pengantar ilmu komputer dan pemrograman dari Harvard yang bisa diikuti gratis lewat OpenCourseWare.
+highlight: "Gratis"
+limits:
+  - Materi C, Python, SQL, HTML, CSS, dan JavaScript
+  - Pengumpulan tugas dan proyek akhir lewat akun edX
+  - Sertifikat terverifikasi edX lewat cs50.edx.org
+type: free
+source: https://cs50.harvard.edu/x/
+checked: 2026-12-12
+tags: [kursus, ilmu-komputer]

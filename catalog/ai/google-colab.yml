@@ -1,0 +1,15 @@
+name: Google Colab
+url: https://colab.research.google.com
+category: ai
+summary: Notebook Python di browser, gratis dengan akses GPU terbatas.
+highlight: "12 jam/sesi"
+limits:
+  - Notebook berjalan paling lama 12 jam di paket gratis
+  - Akses GPU dibatasi dan jenisnya berubah dari waktu ke waktu
+  - Runtime berhenti kalau tidak dipakai
+  - Sumber daya tidak dijamin dan batasnya tidak dipublikasikan
+requires: Akun Google
+type: free
+source: https://research.google.com/colaboratory/faq.html
+checked: 2026-12-12
+tags: [notebook, python, gpu]

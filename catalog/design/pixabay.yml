@@ -1,0 +1,14 @@
+name: Pixabay
+url: https://pixabay.com
+category: design
+summary: Konten stok di Pixabay yang boleh dipakai dan diubah gratis tanpa atribusi.
+highlight: "Tanpa atribusi"
+limits:
+  - Atribusi tidak wajib
+  - Tidak boleh dijual atau disebarkan apa adanya tanpa diolah
+  - Konten dengan logo atau merek tidak boleh untuk komersial
+  - Tidak boleh dipakai sebagai merek dagang
+type: free
+source: https://pixabay.com/service/license-summary/
+checked: 2026-12-12
+tags: [foto, video, stok]

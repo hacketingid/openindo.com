@@ -1,0 +1,12 @@
+name: cron-job.org
+url: https://cron-job.org
+category: realtime
+summary: Layanan cron daring untuk memanggil URL terjadwal, dibiayai donasi dan kodenya open source.
+highlight: Tiap 1 menit
+limits:
+  - Jadwal paling sering sekali per menit (60 kali per jam)
+  - Kode sumber berlisensi GPL
+type: free
+source: https://cron-job.org/en/
+checked: 2026-12-12
+tags: [cron, http]

@@ -1,0 +1,13 @@
+name: freeCodeCamp
+url: https://www.freecodecamp.org
+category: learning
+summary: Kurikulum belajar coding berbasis proyek, gratis termasuk sertifikasinya.
+highlight: "Gratis"
+limits:
+  - Kursus, proyek, dan sertifikasi 100% gratis
+  - Tiap sertifikasi sekitar 300 jam, belajar sesuai kecepatan sendiri
+  - Ada aplikasi iOS dan Android
+type: free
+source: https://www.freecodecamp.org/news/about/
+checked: 2026-12-12
+tags: [kursus, sertifikat, web]

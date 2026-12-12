@@ -1,0 +1,14 @@
+name: Warp
+url: https://www.warp.dev
+category: dev-tools
+summary: Terminal modern dengan paket Free, AI bisa pakai milik Warp atau model sendiri.
+highlight: "Free $0"
+limits:
+  - Fitur inti terminal
+  - Akses Warp Agent CLI dari terminal mana pun di macOS atau Linux
+  - Sampai 30 percakapan AI tersimpan di cloud
+  - Warp Drive dan kolaborasi terbatas
+type: free-tier
+source: https://www.warp.dev/pricing
+checked: 2026-12-12
+tags: [terminal, ai, cli]

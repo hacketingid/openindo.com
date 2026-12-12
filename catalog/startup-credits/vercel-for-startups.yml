@@ -1,0 +1,14 @@
+name: Vercel for Startups
+url: https://vercel.com/startups
+category: startup-credits
+summary: Program Vercel untuk startup yang memenuhi syarat, berisi kredit, akses tier Enterprise, dan dukungan khusus startup.
+highlight: "s.d. $30.000"
+limits:
+  - "Sampai $30.000 Flexible Commitment Amount"
+  - Akses tier Enterprise
+  - Pengajuan lewat formulir minat
+type: credits
+source: https://vercel.com/startups
+checked: 2026-12-12
+tags: [hosting, frontend]
+local: false

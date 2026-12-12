@@ -1,0 +1,14 @@
+name: Upstash Vector
+url: https://upstash.com/vector
+category: search
+summary: Vector database serverless dengan paket Free untuk prototipe dan proyek hobi.
+highlight: "10K query/hari"
+limits:
+  - 10K query/update per hari
+  - Maksimal 200 juta vektor x dimensi
+  - Maksimal 1.536 dimensi
+  - 100 namespace
+type: free-tier
+source: https://upstash.com/pricing/vector
+checked: 2026-12-12
+tags: [vector, serverless, rag]

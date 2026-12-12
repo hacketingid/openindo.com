@@ -1,0 +1,14 @@
+name: Forward Email
+url: https://forwardemail.net
+category: email
+summary: Penerusan email untuk domain sendiri, open source, paket gratis hanya untuk forwarding.
+highlight: Forwarding
+limits:
+  - Hanya penerusan, tidak bisa mengirim email
+  - Catch-all dan beberapa penerima per alias
+  - Lampiran maks 50 MB
+  - Email tidak disimpan di server
+type: free-tier
+source: https://forwardemail.net/en/pricing
+checked: 2026-12-12
+tags: [forwarding, domain, open-source]

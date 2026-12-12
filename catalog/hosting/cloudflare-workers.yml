@@ -1,0 +1,14 @@
+name: Cloudflare Workers
+url: https://workers.cloudflare.com
+category: hosting
+summary: Platform serverless di jaringan Cloudflare, juga untuk menyajikan aset statis.
+highlight: "100.000 req/hari"
+limits:
+  - 100.000 request per hari
+  - 10 ms CPU time per invocation
+  - Request ke aset statis gratis tanpa batas
+requires: Akun Cloudflare
+type: free-tier
+source: https://developers.cloudflare.com/workers/platform/pricing/
+checked: 2026-12-12
+tags: [serverless, edge, static]

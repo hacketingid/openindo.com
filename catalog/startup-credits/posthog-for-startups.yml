@@ -1,0 +1,17 @@
+name: PostHog for Startups
+url: https://posthog.com/startups
+category: startup-credits
+summary: Kredit PostHog untuk seluruh platform analitik produk selama 12 bulan, plus benefit dari mitra.
+highlight: "$50.000 kredit"
+limits:
+  - "$50.000 kredit PostHog selama 12 bulan"
+  - "Benefit mitra senilai $12.000"
+  - Perusahaan berumur kurang dari 2 tahun
+  - "Pendanaan kurang dari $5 juta"
+  - Akun PostHog dengan email domain perusahaan
+requires: Email domain perusahaan
+type: credits
+source: https://posthog.com/startups
+checked: 2026-12-12
+tags: [analitik, product-analytics]
+local: false

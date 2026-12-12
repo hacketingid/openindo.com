@@ -1,0 +1,13 @@
+name: Zed
+url: https://zed.dev
+category: dev-tools
+summary: Editor kode open-source dengan paket Personal gratis, fitur AI dipakai lewat API key sendiri atau agen eksternal.
+highlight: "Personal $0"
+limits:
+  - Paket Personal $0
+  - AI tanpa batas dengan API key sendiri atau agen eksternal seperti Claude Agent dan Codex CLI
+  - Model AI yang di-host Zed hanya di paket Pro
+type: free
+source: https://zed.dev/pricing
+checked: 2026-12-12
+tags: [editor, ide, open-source]

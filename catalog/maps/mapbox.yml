@@ -1,0 +1,16 @@
+name: Mapbox
+url: https://www.mapbox.com
+category: maps
+summary: Platform peta, geocoding, dan rute dengan kuota gratis bulanan per produk.
+highlight: "50.000 map load/bln"
+limits:
+  - 50.000 map load web per bulan (Mapbox GL JS)
+  - 25.000 pengguna aktif bulanan untuk SDK mobile
+  - 100.000 request Temporary Geocoding API per bulan
+  - 100.000 request Directions API per bulan
+  - Permanent Geocoding tidak punya kuota gratis
+type: free-tier
+source: https://www.mapbox.com/pricing
+checked: 2026-12-12
+tags: [peta, geocoding, rute]
+local: false

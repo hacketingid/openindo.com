@@ -1,0 +1,12 @@
+name: Elasticsearch
+url: https://www.elastic.co/elasticsearch
+category: search
+summary: Mesin pencari dan analitik terdistribusi yang juga berfungsi sebagai vector database, bisa dijalankan sendiri.
+highlight: "AGPLv3"
+limits:
+  - Tiga pilihan lisensi, AGPLv3, SSPL 1, atau Elastic License 2.0
+  - Kode di folder x-pack hanya berlisensi Elastic License 2.0
+type: open-source
+source: https://github.com/elastic/elasticsearch/blob/main/LICENSE.txt
+checked: 2026-12-12
+tags: [search, full-text, vector, self-hosted]

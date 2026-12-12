@@ -1,0 +1,13 @@
+name: Modal
+url: https://modal.com
+category: ai
+summary: Platform serverless untuk menjalankan kode dan model AI di GPU, dengan kredit bulanan di paket Starter.
+highlight: "$30/bulan"
+limits:
+  - $30 kredit gratis per bulan
+  - 3 kursi workspace
+  - 250 container dan 10 GPU berjalan bersamaan
+type: free-tier
+source: https://modal.com/pricing
+checked: 2026-12-12
+tags: [gpu, serverless, inference]

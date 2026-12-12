@@ -1,0 +1,13 @@
+name: Flutter
+url: https://flutter.dev
+category: mobile
+summary: Framework UI open-source dari Google untuk membuat aplikasi mobile, web, dan desktop dari satu kode.
+highlight: "BSD 3-Clause"
+limits:
+  - Framework berlisensi BSD 3-Clause
+  - Engine memakai dependensi open-source dengan lisensi masing-masing
+  - Paket di pub.dev punya lisensi sendiri
+type: open-source
+source: https://docs.flutter.dev/resources/faq
+checked: 2026-12-12
+tags: [dart, cross-platform, ui]

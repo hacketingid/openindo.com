@@ -1,0 +1,15 @@
+name: Excalidraw
+url: https://excalidraw.com
+category: design
+summary: Papan tulis virtual bergaya sketsa tangan, versi gratis bisa dipakai bareng tanpa akun.
+highlight: "10 req AI/hari"
+limits:
+  - 1 scene tak berhingga
+  - Kolaborator tanpa batas
+  - 10 request AI generatif per hari
+  - Ekspor ke PNG, SVG, atau simpan ke berkas
+  - Perangkat lunaknya open-source
+type: free-tier
+source: https://plus.excalidraw.com/pricing
+checked: 2026-12-12
+tags: [whiteboard, diagram, wireframe]

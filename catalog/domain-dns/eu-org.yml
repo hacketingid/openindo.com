@@ -1,0 +1,11 @@
+name: EU.org
+url: https://nic.eu.org
+category: domain-dns
+summary: Registrasi subdomain gratis di bawah eu.org untuk pengguna dan organisasi nirlaba sejak 1996.
+limits:
+  - Subdomain di bawah eu.org atau subdomain negaranya
+  - Tanpa dukungan resmi, hanya milis pengguna
+type: free
+source: https://nic.eu.org/
+checked: 2026-12-12
+tags: [domain, subdomain]

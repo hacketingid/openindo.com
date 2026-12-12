@@ -1,0 +1,14 @@
+name: ImprovMX
+url: https://improvmx.com
+category: email
+summary: Forwarding email untuk domain sendiri ke kotak masuk yang sudah ada.
+highlight: "25 alias"
+limits:
+  - 1 domain
+  - 25 alias
+  - 500 email diteruskan per hari
+  - Kirim lewat SMTP tidak termasuk paket gratis
+type: free-tier
+source: https://improvmx.com/pricing
+checked: 2026-12-12
+tags: [forwarding, domain]

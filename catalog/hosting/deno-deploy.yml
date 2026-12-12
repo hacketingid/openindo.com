@@ -1,0 +1,15 @@
+name: Deno Deploy
+url: https://deno.com/deploy
+category: hosting
+summary: Platform serverless untuk JavaScript dan TypeScript dengan paket Free.
+highlight: 1 juta req/bulan
+limits:
+  - 1 juta request per bulan
+  - 20 GiB bandwidth keluar
+  - 10 jam CPU aktif
+  - 10 app, 5 custom domain
+  - 1 GiB penyimpanan KV
+type: free-tier
+source: https://deno.com/deploy/pricing
+checked: 2026-12-12
+tags: [serverless, edge, typescript]

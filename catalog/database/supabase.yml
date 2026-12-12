@@ -1,0 +1,15 @@
+name: Supabase
+url: https://supabase.com
+category: database
+summary: Postgres terkelola plus auth, storage, dan API, dengan paket Free.
+highlight: "500 MB"
+limits:
+  - 500 MB database per proyek
+  - 1 GB penyimpanan berkas, 5 GB egress
+  - 50.000 pengguna aktif bulanan
+  - Maksimal 2 proyek aktif
+  - Proyek dijeda setelah 1 minggu tidak aktif
+type: free-tier
+source: https://supabase.com/pricing
+checked: 2026-12-12
+tags: [postgres, auth, backend]

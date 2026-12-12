@@ -1,0 +1,16 @@
+name: Notion for Startups
+url: https://www.notion.com/startups
+category: startup-credits
+summary: Paket Business Notion beserta Notion AI gratis 1 sampai 6 bulan untuk startup yang belum jadi pelanggan berbayar.
+highlight: "s.d. 6 bulan gratis"
+limits:
+  - 6 bulan gratis untuk startup di bawah 100 karyawan yang terafiliasi mitra
+  - 3 bulan gratis dengan situs bisnis dan email domain perusahaan
+  - 1 bulan gratis untuk tim di bawah 10 karyawan
+  - Belum pernah menerima promosi Notion
+requires: Email kerja (bukan Gmail atau Outlook)
+type: credits
+source: https://www.notion.com/startups
+checked: 2026-12-12
+tags: [produktivitas, dokumen, ai]
+local: false

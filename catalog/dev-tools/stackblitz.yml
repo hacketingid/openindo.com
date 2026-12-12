@@ -1,0 +1,13 @@
+name: StackBlitz
+url: https://stackblitz.com
+category: dev-tools
+summary: IDE web di browser untuk proyek JavaScript, paket Personal gratis untuk proyek publik.
+highlight: "Personal gratis"
+limits:
+  - Proyek StackBlitz publik dan repo GitHub publik tanpa batas
+  - Perlu akun GitHub untuk menyimpan dan berkolaborasi
+  - Repo privat dan repo organisasi GitHub butuh paket Teams
+type: free-tier
+source: https://stackblitz.com/pricing
+checked: 2026-12-12
+tags: [cloud-ide, javascript, browser]

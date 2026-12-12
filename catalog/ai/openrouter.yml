@@ -1,0 +1,14 @@
+name: OpenRouter
+url: https://openrouter.ai
+category: ai
+summary: Satu API untuk banyak model, termasuk model gratis.
+highlight: "25+ model"
+limits:
+  - 25+ model gratis
+  - Model gratis dibatasi 20 request per menit dan 50 request per hari
+  - Batas harian naik ke 1.000 request setelah membeli kredit minimal $10
+  - Request gagal ikut dihitung ke batas harian
+type: free-tier
+source: https://openrouter.ai/pricing
+checked: 2026-12-12
+tags: [llm, api, router]

@@ -1,0 +1,11 @@
+name: React Native
+url: https://reactnative.dev
+category: mobile
+summary: Framework open-source dari Meta untuk membuat aplikasi Android dan iOS dengan React.
+highlight: "MIT"
+limits:
+  - Lisensi MIT
+type: open-source
+source: https://github.com/facebook/react-native
+checked: 2026-12-12
+tags: [react, javascript, cross-platform]

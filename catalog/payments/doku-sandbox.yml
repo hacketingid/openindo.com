@@ -1,0 +1,15 @@
+name: DOKU Sandbox
+url: https://www.doku.com
+category: payments
+summary: Akun sandbox DOKU adalah akun demo terpisah untuk simulasi pembayaran di lingkungan uji.
+highlight: "Sandbox"
+limits:
+  - Akun sandbox terpisah dari akun bisnis produksi
+  - Pembayaran uji diselesaikan lewat simulator DOKU
+  - Transaksi live butuh akun bisnis dan dikenai biaya
+requires: Daftar akun sandbox dengan nama, nama bisnis, dan email bisnis
+type: free
+source: https://developers.doku.com/get-started-with-doku-api/user-registration
+checked: 2026-12-12
+tags: [sandbox, va, kartu]
+local: true

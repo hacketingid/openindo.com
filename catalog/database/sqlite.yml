@@ -1,0 +1,12 @@
+name: SQLite
+url: https://sqlite.org
+category: database
+summary: Mesin database SQL tertanam yang kode dan dokumentasinya didedikasikan ke domain publik.
+highlight: Domain publik
+limits:
+  - Kode dan dokumentasi berstatus domain publik
+  - Berjalan di dalam aplikasi, tanpa server terpisah
+type: open-source
+source: https://sqlite.org/copyright.html
+checked: 2026-12-12
+tags: [sql, embedded]

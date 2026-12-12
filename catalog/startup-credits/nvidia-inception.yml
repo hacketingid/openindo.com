@@ -1,0 +1,15 @@
+name: NVIDIA Inception
+url: https://www.nvidia.com/en-us/startups/
+category: startup-credits
+summary: Program startup NVIDIA tanpa biaya keanggotaan, memberi akses kredit cloud dari NVIDIA dan mitra serta harga khusus perangkat keras dan lunak.
+highlight: "Gratis bergabung"
+limits:
+  - Tanpa biaya aplikasi, keanggotaan, atau ekuitas
+  - Perusahaan berumur kurang dari 10 tahun dan sudah berbadan hukum
+  - Punya situs aktif dan kasus penggunaan NVIDIA yang jelas
+  - Konsultan, perusahaan kripto, penyedia cloud, dan perusahaan publik tidak bisa ikut
+type: free
+source: https://www.nvidia.com/en-us/startups/
+checked: 2026-12-12
+tags: [ai, gpu, kredit-cloud]
+local: false

@@ -1,0 +1,14 @@
+name: Umami
+url: https://umami.is
+category: monitoring
+summary: Analitik web dengan paket Hobby di cloud, atau dijalankan sendiri secara open source.
+highlight: "100.000 event/bln"
+limits:
+  - Hingga 100.000 event per bulan di cloud
+  - 1 situs
+  - Retensi data 6 bulan
+  - Versi self-host berlisensi MIT
+type: free-tier
+source: https://umami.is/pricing
+checked: 2026-12-12
+tags: [analytics, privacy, self-hosted]

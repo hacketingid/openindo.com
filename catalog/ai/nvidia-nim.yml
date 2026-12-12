@@ -1,0 +1,12 @@
+name: NVIDIA NIM API
+url: https://build.nvidia.com
+category: ai
+summary: Endpoint API NIM untuk prototipe, gratis bagi anggota NVIDIA Developer Program.
+limits:
+  - Akses gratis ke endpoint NIM API untuk prototipe
+  - Khusus anggota NVIDIA Developer Program
+requires: Akun NVIDIA Developer Program
+type: free-tier
+source: https://docs.api.nvidia.com/nim/docs/product
+checked: 2026-12-12
+tags: [llm, inference, api, nvidia]

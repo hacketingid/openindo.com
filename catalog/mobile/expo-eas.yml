@@ -1,0 +1,15 @@
+name: Expo EAS
+url: https://expo.dev
+category: mobile
+summary: Layanan build, submit, dan update aplikasi React Native dari Expo dengan paket Free.
+highlight: "15+15 build/bln"
+limits:
+  - 15 build Android dan 15 build iOS
+  - Antrean prioritas rendah
+  - 60 menit CI/CD Workflows
+  - Update OTA ke 1K MAU
+  - Submit ke app store
+type: free-tier
+source: https://expo.dev/pricing
+checked: 2026-12-12
+tags: [react-native, build, ota]

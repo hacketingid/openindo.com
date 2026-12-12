@@ -1,0 +1,16 @@
+name: Buildkite
+url: https://buildkite.com
+category: ci-cd
+summary: Platform CI/CD dengan paket Free untuk developer solo dan tim kecil, termasuk agen hosted Linux.
+highlight: "2.000 menit vCPU/bln"
+limits:
+  - Maksimal 5 pengguna
+  - 2.000 menit vCPU Linux hosted per bulan (ukuran Small)
+  - Maksimal 10 job berjalan bersamaan
+  - 250 ribu eksekusi tes per bulan di Test Engine
+  - Riwayat build disimpan 30 hari
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://buildkite.com/pricing
+checked: 2026-12-12
+tags: [ci, pipeline, agent]

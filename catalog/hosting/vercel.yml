@@ -1,0 +1,14 @@
+name: Vercel
+url: https://vercel.com
+category: hosting
+summary: Hosting frontend dan fungsi serverless dengan paket Hobby gratis.
+highlight: "100 GB/bln"
+limits:
+  - 100 GB Fast Data Transfer per bulan
+  - 1.000.000 function invocations dan 1.000.000 CDN requests per bulan
+  - 100 deployment per hari, 200 proyek
+  - Jika batas terlampaui, fitur bisa dipakai lagi setelah 30 hari
+type: free-tier
+source: https://vercel.com/docs/plans/hobby
+checked: 2026-12-12
+tags: [serverless, frontend, nextjs]

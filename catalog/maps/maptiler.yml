@@ -1,0 +1,17 @@
+name: MapTiler Cloud
+url: https://www.maptiler.com/cloud/
+category: maps
+summary: Layanan tile peta, pencarian lokasi, dan hosting data peta dengan paket Free untuk uji coba dan proyek non-komersial.
+highlight: "5.000 map session/bln"
+limits:
+  - 5.000 map session dan 1.000 search session per bulan
+  - 100.000 API request per bulan
+  - 5 GB penyimpanan, 1 API key, 5 gaya peta kustom
+  - Untuk testing, prototipe, pribadi, atau non-komersial
+  - Layanan berhenti sampai bulan berikutnya jika kuota habis
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://www.maptiler.com/cloud/pricing/
+checked: 2026-12-12
+tags: [tiles, geocoding, peta]
+local: false

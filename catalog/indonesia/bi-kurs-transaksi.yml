@@ -1,0 +1,14 @@
+name: Kurs Transaksi Bank Indonesia
+url: https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/default.aspx
+category: indonesia
+summary: Kurs jual dan kurs beli Bank Indonesia untuk 26 mata uang asing terhadap rupiah, tersedia harian dalam bentuk deret waktu.
+highlight: "26 mata uang"
+limits:
+  - Kurs jual dan beli untuk 26 mata uang
+  - Data harian dengan filter rentang tanggal
+  - Tombol unduh dan cetak tabel
+type: free
+source: https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/default.aspx
+checked: 2026-12-12
+tags: [kurs, rupiah, bank-indonesia]
+local: true

@@ -1,0 +1,12 @@
+name: CodeRabbit
+url: https://www.coderabbit.ai
+category: ci-cd
+summary: Review kode berbasis AI, gratis untuk pull request di repo publik.
+highlight: "Repo publik"
+limits:
+  - Review gratis untuk repo publik di GitHub atau GitLab
+  - Paket Free untuk review terbatas perubahan lokal lewat CLI
+type: free-tier
+source: https://www.coderabbit.ai/pricing
+checked: 2026-12-12
+tags: [code-review, ai, pull-request]

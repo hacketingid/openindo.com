@@ -1,0 +1,15 @@
+name: Novu
+url: https://novu.co
+category: realtime
+summary: Infrastruktur notifikasi multi-kanal berbasis workflow dengan paket Free.
+highlight: 10.000 run/bln
+limits:
+  - 10.000 workflow run per bulan
+  - 5 workflow
+  - 3 anggota tim
+  - Retensi activity feed 24 jam
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://novu.co/pricing
+checked: 2026-12-12
+tags: [notifikasi, workflow]

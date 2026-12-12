@@ -1,0 +1,16 @@
+name: Liveblocks
+url: https://liveblocks.io
+category: realtime
+summary: Infrastruktur kolaborasi realtime (presence, storage, komentar) dengan paket Free.
+highlight: 500 room/bln
+limits:
+  - 500 room aktif per bulan
+  - Maks 10 koneksi bersamaan per room
+  - 1 GB data realtime tersimpan
+  - 10 proyek dan 3 kursi dashboard
+  - Wajib branding Liveblocks
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://liveblocks.io/pricing
+checked: 2026-12-12
+tags: [kolaborasi, websocket, multiplayer]

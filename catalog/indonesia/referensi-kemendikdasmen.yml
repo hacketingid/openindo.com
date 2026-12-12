@@ -1,0 +1,13 @@
+name: Data Referensi Kemendikdasmen
+url: https://referensi.data.kemendikdasmen.go.id
+category: indonesia
+summary: Pencarian data satuan pendidikan dari PAUD sampai pendidikan tinggi berdasarkan nama, NPSN, atau wilayah, bisa diakses publik tanpa login.
+highlight: "Cari via NPSN"
+limits:
+  - Cari sekolah berdasarkan nama, NPSN, atau wilayah
+  - Data per jenjang, yayasan, program, dan kebahasaan
+type: free
+source: https://referensi.data.kemendikdasmen.go.id/
+checked: 2026-12-12
+tags: [sekolah, npsn, pendidikan]
+local: true

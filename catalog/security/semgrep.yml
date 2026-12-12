@@ -1,0 +1,14 @@
+name: Semgrep
+url: https://semgrep.dev
+category: security
+summary: Edisi Free untuk analisis kode statis (SAST) dan pemindaian dependensi (SCA).
+highlight: 10 kontributor
+limits:
+  - Maksimal 10 kontributor
+  - Hingga 10 repositori privat
+  - Semgrep Code dan Supply Chain
+  - 60 kredit AI
+type: free-tier
+source: https://semgrep.dev/pricing
+checked: 2026-12-12
+tags: [sast, sca]

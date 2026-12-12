@@ -1,0 +1,14 @@
+name: Aiven
+url: https://aiven.io
+category: database
+summary: Layanan data terkelola dengan paket gratis untuk PostgreSQL, Valkey, OpenSearch, dan Kafka.
+highlight: 1 GB
+limits:
+  - PostgreSQL gratis 1 VM dengan 1 CPU dan 1 GB RAM
+  - 1 GB total penyimpanan
+  - Cloud dan region tidak bisa dipilih
+  - Tanpa connection pooling
+type: free-tier
+source: https://aiven.io/pricing
+checked: 2026-12-12
+tags: [postgres, valkey, managed]

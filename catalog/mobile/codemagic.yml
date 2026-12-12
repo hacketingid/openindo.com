@@ -1,0 +1,12 @@
+name: Codemagic
+url: https://codemagic.io
+category: mobile
+summary: CI/CD untuk aplikasi Flutter, React Native, iOS, dan Android, gratis untuk perorangan dengan kuota menit build.
+highlight: "500 menit/bln"
+limits:
+  - 500 menit build gratis per bulan untuk perorangan
+  - Mendukung Flutter, React Native, iOS, Android, Ionic, dan Unity
+type: free-tier
+source: https://codemagic.io/pricing/
+checked: 2026-12-12
+tags: [ci, flutter, build]

@@ -1,0 +1,12 @@
+name: Database Peraturan JDIH BPK
+url: https://peraturan.bpk.go.id
+category: indonesia
+summary: Basis data peraturan perundang-undangan dan dokumen hukum Indonesia yang dikelola BPK, bisa diakses gratis tanpa syarat.
+highlight: "Gratis tanpa syarat"
+limits:
+  - Akses gratis dan tanpa syarat
+type: free
+source: https://peraturan.bpk.go.id/
+checked: 2026-12-12
+tags: [hukum, peraturan, pemerintah]
+local: true

@@ -1,0 +1,16 @@
+name: Geoapify
+url: https://www.geoapify.com
+category: maps
+summary: API peta, geocoding, rute, dan isoline berbasis kredit, paket Free boleh dipakai untuk proyek komersial dengan atribusi.
+highlight: "3.000 kredit/hari"
+limits:
+  - 3.000 kredit per hari
+  - Maksimal 5 request per detik
+  - Isochrone sampai 15 menit, isodistance sampai 10 km
+  - Boleh komersial dan produksi, wajib atribusi
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://www.geoapify.com/pricing/
+checked: 2026-12-12
+tags: [geocoding, rute, peta]
+local: false

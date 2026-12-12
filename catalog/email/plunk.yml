@@ -1,0 +1,13 @@
+name: Plunk
+url: https://www.useplunk.com
+category: email
+summary: Platform email open source (AGPL-3.0) dengan paket Free di versi cloud.
+highlight: 1.000 email/bln
+limits:
+  - 1.000 email per bulan di cloud
+  - Email memuat branding Plunk
+  - Kode sumber berlisensi AGPL-3.0
+type: free-tier
+source: https://www.useplunk.com/pricing
+checked: 2026-12-12
+tags: [open-source, transaksional, marketing]

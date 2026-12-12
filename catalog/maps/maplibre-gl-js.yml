@@ -1,0 +1,14 @@
+name: MapLibre GL JS
+url: https://maplibre.org
+category: maps
+summary: Library open source untuk menampilkan peta vector tile di web dengan render GPU, turunan mapbox-gl-js sebelum lisensinya berubah.
+highlight: "BSD-3-Clause"
+limits:
+  - Lisensi BSD-3-Clause
+  - Render vector tile dengan akselerasi GPU
+  - Butuh sumber tile peta terpisah
+type: open-source
+source: https://github.com/maplibre/maplibre-gl-js
+checked: 2026-12-12
+tags: [javascript, vector-tiles, library]
+local: false

@@ -1,0 +1,13 @@
+name: Coolify
+url: https://coolify.io
+category: hosting
+summary: PaaS open source untuk deploy situs statis, database, dan app full-stack di server sendiri.
+highlight: Apache-2.0
+limits:
+  - Self-hosted gratis dengan akses semua fitur
+  - Lisensi Apache-2.0
+  - Server dan biaya infrastruktur ditanggung sendiri
+type: open-source
+source: https://coolify.io/pricing/
+checked: 2026-12-12
+tags: [paas, self-hosted, docker]

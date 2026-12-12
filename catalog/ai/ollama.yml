@@ -1,0 +1,14 @@
+name: Ollama
+url: https://ollama.com
+category: ai
+summary: Alat open-source untuk menjalankan model AI di komputer sendiri.
+highlight: "MIT"
+limits:
+  - Lisensi MIT
+  - Tersedia untuk macOS, Windows, Linux, dan Docker
+  - Menjalankan model di perangkat sendiri tanpa batas pemakaian
+  - Model cloud dibayar per token
+type: open-source
+source: https://ollama.com/pricing
+checked: 2026-12-12
+tags: [llm, lokal, self-hosted]

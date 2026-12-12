@@ -1,0 +1,14 @@
+name: Insomnia
+url: https://insomnia.rest
+category: dev-tools
+summary: API client untuk REST, GraphQL, gRPC, dan WebSocket dengan paket Essentials gratis.
+highlight: "1.000 mock req/bln"
+limits:
+  - Proyek Git Sync tanpa batas untuk sampai 3 pengguna
+  - Proyek Cloud dan Local tanpa batas
+  - 1.000 request mock server per bulan
+  - Akses Inso CLI untuk CI/CD
+type: free-tier
+source: https://insomnia.rest/pricing
+checked: 2026-12-12
+tags: [api-client, rest, graphql, grpc]

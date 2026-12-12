@@ -1,0 +1,14 @@
+name: HubSpot for Startups
+url: https://www.hubspot.com/startups
+category: startup-credits
+summary: Diskon CRM HubSpot tahun pertama untuk founder tahap Seed dan Seri A, plus penawaran dari mitra.
+highlight: "Diskon 90% tahun 1"
+limits:
+  - Diskon 90% untuk tahun pertama
+  - "Seed: pendanaan di bawah $2 juta"
+  - "Seri A: pendanaan di atas $2 juta"
+type: credits
+source: https://www.hubspot.com/startups
+checked: 2026-12-12
+tags: [crm, marketing, sales]
+local: false

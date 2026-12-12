@@ -1,0 +1,13 @@
+name: vLLM
+url: https://github.com/vllm-project/vllm
+category: ai
+summary: Mesin inferensi dan serving LLM dengan server API yang kompatibel OpenAI.
+highlight: "Apache-2.0"
+limits:
+  - Lisensi Apache-2.0
+  - Server API kompatibel OpenAI
+  - GPU NVIDIA, AMD, dan Intel, serta CPU x86, ARM, dan PowerPC
+type: open-source
+source: https://github.com/vllm-project/vllm
+checked: 2026-12-12
+tags: [llm, inference, self-hosted]

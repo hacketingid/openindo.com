@@ -1,0 +1,13 @@
+name: Unsplash
+url: https://unsplash.com
+category: design
+summary: Foto gratis yang boleh dipakai untuk komersial maupun nonkomersial tanpa izin.
+highlight: "Unsplash License"
+limits:
+  - Unsplash License, atribusi tidak wajib
+  - Foto tidak boleh dijual tanpa modifikasi berarti
+  - Tidak boleh mengumpulkan foto untuk membuat layanan serupa
+type: free
+source: https://unsplash.com/license
+checked: 2026-12-12
+tags: [foto, stok]

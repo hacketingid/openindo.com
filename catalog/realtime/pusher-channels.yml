@@ -1,0 +1,12 @@
+name: Pusher Channels
+url: https://pusher.com/channels/
+category: realtime
+summary: Layanan pub/sub WebSocket terkelola dengan paket Sandbox gratis.
+highlight: 200.000 pesan/hari
+limits:
+  - 200.000 pesan per hari
+  - 100 koneksi bersamaan
+type: free-tier
+source: https://pusher.com/channels/pricing/
+checked: 2026-12-12
+tags: [websocket, pubsub]

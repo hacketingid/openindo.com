@@ -1,0 +1,14 @@
+name: Surge
+url: https://surge.sh
+category: hosting
+summary: Publikasi situs statis dari command line dengan paket $0, termasuk custom domain dan sertifikat otomatis.
+highlight: 450 MB/proyek
+limits:
+  - Proyek dan domain tanpa batas jumlah
+  - Maksimal 450 MB dan 10.100 berkas per proyek
+  - 200 publish per hari per domain
+  - Custom domain dengan sertifikat otomatis
+type: free-tier
+source: https://surge.sh/pricing
+checked: 2026-12-12
+tags: [static, cli]

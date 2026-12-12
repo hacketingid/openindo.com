@@ -1,0 +1,15 @@
+name: GitHub Copilot Free
+url: https://github.com/features/copilot
+category: ai
+summary: Asisten coding AI di editor dengan kuota completion bulanan dan chat terbatas.
+highlight: "2.000 completion/bulan"
+limits:
+  - 2.000 completion per bulan
+  - Chat dan agent terbatas
+  - Model tingkat awal, misalnya Haiku 4.5 dan GPT-5 mini
+  - Dukungan lewat komunitas
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://github.com/features/copilot/plans
+checked: 2026-12-12
+tags: [coding, asisten, editor]

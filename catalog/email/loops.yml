@@ -1,0 +1,14 @@
+name: Loops
+url: https://loops.so
+category: email
+summary: Email marketing dan transaksional untuk SaaS, paket gratis untuk daftar kontak kecil.
+highlight: 1.000 kontak
+limits:
+  - Hingga 1.000 kontak berlangganan
+  - 4.000 kiriman marketing dan transaksional per 30 hari bergulir
+  - Hingga 10 email per detik
+  - Email memuat footer Powered by Loops
+type: free-tier
+source: https://loops.so/pricing
+checked: 2026-12-12
+tags: [marketing, transaksional, saas]

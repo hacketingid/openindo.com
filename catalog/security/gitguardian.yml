@@ -1,0 +1,14 @@
+name: GitGuardian
+url: https://www.gitguardian.com
+category: security
+summary: Paket Starter gratis untuk mendeteksi secret yang bocor di repositori tim.
+highlight: 25 developer
+limits:
+  - Hingga 25 developer
+  - Pemindaian real-time
+  - Hingga 500 deteksi pemindaian historis
+  - 10.000 panggilan API per bulan
+type: free-tier
+source: https://www.gitguardian.com/pricing
+checked: 2026-12-12
+tags: [secrets, git]

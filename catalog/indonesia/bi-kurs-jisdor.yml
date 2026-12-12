@@ -1,0 +1,13 @@
+name: Kurs JISDOR Bank Indonesia
+url: https://www.bi.go.id/id/statistik/informasi-kurs/jisdor/default.aspx
+category: indonesia
+summary: Kurs referensi JISDOR rupiah terhadap dolar AS yang diterbitkan harian oleh Bank Indonesia, bisa difilter per periode dan diunduh.
+highlight: "Harian"
+limits:
+  - Tabel kurs JISDOR harian dengan filter periode
+  - Tombol unduh dan cetak tabel
+type: free
+source: https://www.bi.go.id/id/statistik/informasi-kurs/jisdor/default.aspx
+checked: 2026-12-12
+tags: [kurs, rupiah, bank-indonesia]
+local: true

@@ -1,0 +1,14 @@
+name: Honeybadger
+url: https://www.honeybadger.io
+category: monitoring
+summary: Paket Developer gratis untuk error tracking dan pemantauan uptime.
+highlight: "5.000 error/bln"
+limits:
+  - 5.000 error per bulan
+  - 1 pengguna
+  - Retensi data error 15 hari
+  - 1 monitor uptime
+type: free-tier
+source: https://www.honeybadger.io/plans/
+checked: 2026-12-12
+tags: [error-tracking, uptime]

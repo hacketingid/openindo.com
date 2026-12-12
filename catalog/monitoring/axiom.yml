@@ -1,0 +1,15 @@
+name: Axiom
+url: https://axiom.co
+category: monitoring
+summary: Paket Personal gratis untuk menyimpan dan mengkueri log, event, dan trace.
+highlight: "500 GB/bln"
+limits:
+  - 500 GB data loading per bulan
+  - 25 GB penyimpanan
+  - 10 GB-jam compute kueri
+  - Retensi 30 hari
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://axiom.co/pricing
+checked: 2026-12-12
+tags: [logs, tracing]

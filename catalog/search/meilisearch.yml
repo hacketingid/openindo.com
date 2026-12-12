@@ -1,0 +1,13 @@
+name: Meilisearch
+url: https://www.meilisearch.com
+category: search
+summary: Mesin pencari open-source dengan toleransi salah ketik dan hybrid search.
+highlight: "MIT"
+limits:
+  - Community Edition berlisensi MIT, boleh dipakai komersial
+  - Enterprise Edition memakai lisensi komersial atau BUSL 1.1
+  - Toleransi salah ketik dan hybrid search (semantik dan full-text)
+type: open-source
+source: https://github.com/meilisearch/meilisearch
+checked: 2026-12-12
+tags: [search, full-text, self-hosted]

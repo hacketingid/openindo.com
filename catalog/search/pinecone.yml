@@ -1,0 +1,14 @@
+name: Pinecone
+url: https://www.pinecone.io
+category: search
+summary: Vector database terkelola dengan paket Starter gratis untuk uji coba dan aplikasi kecil.
+highlight: "2 GB"
+limits:
+  - Penyimpanan hingga 2 GB
+  - Hingga 2 juta write unit dan 1 juta read unit per bulan
+  - Egress hingga 1 GB per bulan
+  - 1 proyek, hingga 2 pengguna
+type: free-tier
+source: https://www.pinecone.io/pricing/
+checked: 2026-12-12
+tags: [vector, rag, serverless]

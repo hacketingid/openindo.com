@@ -1,0 +1,14 @@
+name: Netlify
+url: https://www.netlify.com
+category: hosting
+summary: Hosting web dan fungsi dengan paket Free berbasis kredit.
+highlight: "300 kredit/bln"
+limits:
+  - 300 kredit per bulan dengan batas keras, tidak bisa isi ulang
+  - Bandwidth 20 kredit per GB, deploy produksi 15 kredit per deploy
+  - Deploy preview tanpa batas
+  - Domain kustom dengan SSL
+type: free-tier
+source: https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/credit-based-pricing-plans/
+checked: 2026-12-12
+tags: [jamstack, frontend, serverless]

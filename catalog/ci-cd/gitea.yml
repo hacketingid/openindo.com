@@ -1,0 +1,14 @@
+name: Gitea
+url: https://about.gitea.com
+category: ci-cd
+summary: Layanan Git self-hosted all-in-one dengan package registry dan CI/CD, berlisensi MIT.
+highlight: "MIT"
+limits:
+  - Lisensi MIT
+  - Dijalankan di server sendiri
+  - Termasuk package registry dan CI/CD
+  - Runner untuk Gitea Actions dipasang terpisah
+type: open-source
+source: https://about.gitea.com/products/gitea/
+checked: 2026-12-12
+tags: [git, self-hosted, ci]

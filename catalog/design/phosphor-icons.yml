@@ -1,0 +1,12 @@
+name: Phosphor Icons
+url: https://phosphoricons.com
+category: design
+summary: Keluarga ikon fleksibel untuk antarmuka, diagram, dan presentasi dalam 6 bobot.
+highlight: "MIT"
+limits:
+  - Lisensi MIT
+  - 6 bobot, Thin, Light, Regular, Bold, Fill, dan Duotone
+type: open-source
+source: https://github.com/phosphor-icons/homepage
+checked: 2026-12-12
+tags: [ikon, svg]

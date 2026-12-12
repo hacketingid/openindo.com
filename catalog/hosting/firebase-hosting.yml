@@ -1,0 +1,12 @@
+name: Firebase Hosting
+url: https://firebase.google.com/products/hosting
+category: hosting
+summary: Hosting web statis dan dinamis dari Google lewat paket Spark tanpa biaya.
+highlight: 10 GB
+limits:
+  - 10 GB penyimpanan
+  - 360 MB transfer data per hari
+type: free-tier
+source: https://firebase.google.com/pricing
+checked: 2026-12-12
+tags: [static, google, cdn]

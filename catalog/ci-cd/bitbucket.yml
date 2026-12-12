@@ -1,0 +1,14 @@
+name: Bitbucket
+url: https://bitbucket.org
+category: ci-cd
+summary: Paket Free untuk repo Git dan CI lewat Bitbucket Pipelines, untuk tim kecil.
+highlight: "5 pengguna"
+limits:
+  - Hingga 5 pengguna
+  - Repo publik dan privat tanpa batas
+  - 50 menit build Pipelines
+  - 1 GB penyimpanan LFS
+type: free-tier
+source: https://www.atlassian.com/software/bitbucket/pricing
+checked: 2026-12-12
+tags: [git, ci, pipelines]

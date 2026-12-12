@@ -1,0 +1,13 @@
+name: Fonnte
+url: https://fonnte.com
+category: mobile
+summary: WhatsApp API gateway tidak resmi dari Indonesia dengan paket Free untuk pesan teks.
+highlight: "1.000 pesan/bln"
+limits:
+  - Paket Free (Text Only) 1.000 pesan per bulan
+  - API tidak resmi, bukan WhatsApp Business API dari Meta
+type: free-tier
+source: https://fonnte.com/
+checked: 2026-12-12
+tags: [whatsapp, notifikasi, api]
+local: true

@@ -1,0 +1,15 @@
+name: Snyk
+url: https://snyk.io
+category: security
+summary: Paket Free untuk memindai kerentanan dependensi, kode, kontainer, dan IaC.
+highlight: 200 tes Open Source
+limits:
+  - 200 tes Open Source (dependensi)
+  - 100 tes Snyk Code per bulan
+  - 100 tes Container
+  - 300 tes IaC
+  - 5 proyek
+type: free-tier
+source: https://snyk.io/plans/
+checked: 2026-12-12
+tags: [sca, sast, container]

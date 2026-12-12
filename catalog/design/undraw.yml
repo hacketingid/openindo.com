@@ -1,0 +1,13 @@
+name: unDraw
+url: https://undraw.co
+category: design
+summary: Ilustrasi SVG yang boleh dipakai untuk proyek komersial maupun pribadi tanpa atribusi.
+highlight: "Tanpa atribusi"
+limits:
+  - Boleh untuk komersial, tanpa izin dan tanpa atribusi
+  - Tidak boleh dikumpulkan untuk membuat layanan serupa atau dijual ulang dalam paket
+  - Tidak boleh dipakai untuk melatih model AI
+type: free
+source: https://undraw.co/license
+checked: 2026-12-12
+tags: [ilustrasi, svg]

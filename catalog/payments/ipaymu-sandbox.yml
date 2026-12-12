@@ -1,0 +1,16 @@
+name: iPaymu Sandbox
+url: https://ipaymu.com
+category: payments
+summary: Akun sandbox terpisah untuk pengembangan dan uji API pembayaran iPaymu.
+highlight: "Sandbox"
+limits:
+  - Sandbox tidak perlu tahap verifikasi
+  - Tanpa validasi IP dan domain di sandbox
+  - API key dan VA sandbox berbeda dari produksi
+  - Transaksi live dikenai biaya
+requires: Daftar di sandbox.ipaymu.com
+type: free
+source: https://docs.ipaymu.com/en/docs/getting-started
+checked: 2026-12-12
+tags: [sandbox, va]
+local: true

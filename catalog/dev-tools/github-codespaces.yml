@@ -1,0 +1,12 @@
+name: GitHub Codespaces
+url: https://github.com/features/codespaces
+category: dev-tools
+summary: Lingkungan dev di cloud dari GitHub, akun pribadi GitHub Free dapat kuota bulanan gratis.
+highlight: "120 jam/bln"
+limits:
+  - 120 jam compute per bulan untuk akun pribadi GitHub Free
+  - 15 GB-bulan penyimpanan per bulan
+type: free-tier
+source: https://docs.github.com/en/billing/concepts/product-billing/github-codespaces
+checked: 2026-12-12
+tags: [cloud-ide, devcontainer]

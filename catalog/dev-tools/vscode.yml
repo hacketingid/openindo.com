@@ -1,0 +1,14 @@
+name: Visual Studio Code
+url: https://code.visualstudio.com
+category: dev-tools
+summary: Editor kode dari Microsoft yang bisa dipakai gratis untuk mengembangkan dan menguji aplikasi.
+highlight: "Gratis"
+limits:
+  - Boleh memakai berapa pun salinan untuk mengembangkan dan menguji aplikasi
+  - Kode sumber tersedia di GitHub dengan lisensi MIT
+  - Ekstensi dari marketplace mengikuti lisensinya masing-masing
+  - Mengumpulkan data penggunaan, sebagian bisa dimatikan
+type: free
+source: https://code.visualstudio.com/license
+checked: 2026-12-12
+tags: [editor, ide]

@@ -1,0 +1,14 @@
+name: Upstash Redis
+url: https://upstash.com
+category: database
+summary: Redis serverless dengan paket Free.
+highlight: "250 MB"
+limits:
+  - 1 database
+  - 250 MB data
+  - 500K perintah per bulan
+  - 10 GB bandwidth per bulan
+type: free-tier
+source: https://upstash.com/pricing/redis
+checked: 2026-12-12
+tags: [redis, cache, serverless]

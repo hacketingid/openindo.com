@@ -1,0 +1,14 @@
+name: Tigris
+url: https://www.tigrisdata.com
+category: storage
+summary: Object storage kompatibel S3 yang tersebar global, dengan jatah gratis bulanan dan egress tanpa biaya.
+highlight: 5 GB/bln
+limits:
+  - 5 GB penyimpanan standar per bulan
+  - 10.000 request Class A (PUT, COPY, POST, LIST) per bulan
+  - 100.000 request Class B (GET, SELECT, dll.) per bulan
+  - Egress tidak dikenai biaya
+type: free-tier
+source: https://tigrisdata.com/pricing.md
+checked: 2026-12-12
+tags: [s3, objek]

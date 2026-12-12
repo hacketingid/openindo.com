@@ -1,0 +1,14 @@
+name: Uptime Kuma
+url: https://github.com/louislam/uptime-kuma
+category: monitoring
+summary: Alat pemantau uptime open source yang dijalankan sendiri, misalnya lewat Docker.
+highlight: MIT
+limits:
+  - Lisensi MIT
+  - Pantau HTTP(s), TCP, ping, DNS, WebSocket, dan kontainer Docker
+  - Lebih dari 90 layanan notifikasi
+requires: Server sendiri untuk menjalankannya
+type: open-source
+source: https://github.com/louislam/uptime-kuma
+checked: 2026-12-12
+tags: [uptime, self-hosted, docker]

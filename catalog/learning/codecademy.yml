@@ -1,0 +1,14 @@
+name: Codecademy
+url: https://www.codecademy.com
+category: learning
+summary: Platform belajar coding interaktif dengan paket Basic gratis yang berisi sebagian kursus dan pelajaran adaptif.
+highlight: "Paket Basic"
+limits:
+  - Akses kursus mandiri dan AI Learning Assistant terbatas
+  - Tanpa jalur skill, karier, dan sertifikasi
+  - Tanpa sertifikat kelulusan dan proyek portofolio
+type: free-tier
+source: https://www.codecademy.com/pricing
+checked: 2026-12-12
+tags: [kursus, interaktif]
+local: false

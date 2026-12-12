@@ -1,0 +1,14 @@
+name: PetaBencana.id
+url: https://petabencana.id
+category: indonesia
+summary: Platform peta laporan bencana secara langsung dengan API dan kode sumber terbuka, gratis untuk respon darurat dan penanggulangan bencana.
+highlight: "Open source"
+limits:
+  - Data disajikan lewat API dengan endpoint publik dan privat
+  - Kode sumber terbuka di GitHub
+  - Dokumentasi tidak menyebut lisensi data
+type: open-source
+source: https://docs.petabencana.id/
+checked: 2026-12-12
+tags: [bencana, banjir, peta]
+local: true

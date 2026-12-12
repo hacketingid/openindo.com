@@ -1,0 +1,14 @@
+name: AWS Free Tier
+url: https://aws.amazon.com/free/
+category: hosting
+summary: Paket Free AWS untuk akun baru berisi kredit, plus layanan yang selalu gratis dalam batas bulanan.
+highlight: "$100 kredit"
+limits:
+  - $100 kredit saat daftar
+  - Tambahan hingga $100 kredit dari menjelajah layanan
+  - Akun paket Free tutup setelah 6 bulan atau saat kredit habis
+  - 30+ layanan selalu gratis dalam batas pemakaian bulanan
+type: credits
+source: https://aws.amazon.com/free/
+checked: 2026-12-12
+tags: [cloud, vps, serverless]

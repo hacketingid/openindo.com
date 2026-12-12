@@ -1,0 +1,15 @@
+name: Docker Desktop
+url: https://www.docker.com/products/docker-desktop/
+category: dev-tools
+summary: Docker Desktop, Engine, dan Docker Hub dengan paket Personal gratis untuk satu pengguna.
+highlight: "100 pull/jam"
+limits:
+  - 1 pengguna
+  - 100 pull Docker Hub per jam
+  - 1 repo privat di Docker Hub
+  - Termasuk Docker Desktop, Engine, Kubernetes, Scout, dan Debug
+requires: Docker Desktop gratis hanya untuk usaha kecil atau proyek open-source nonkomersial
+type: free-tier
+source: https://www.docker.com/pricing/
+checked: 2026-12-12
+tags: [container, docker, kubernetes]

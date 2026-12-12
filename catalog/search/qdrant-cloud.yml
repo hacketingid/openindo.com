@@ -1,0 +1,13 @@
+name: Qdrant Cloud
+url: https://qdrant.tech
+category: search
+summary: Vector database terkelola dengan Free Tier satu node untuk uji coba dan prototipe.
+highlight: "1 GB RAM"
+limits:
+  - Cluster satu node
+  - 0,5 vCPU, 1 GB RAM, 4 GB disk
+  - Cloud Inference gratis untuk model yang di-host Qdrant
+type: free-tier
+source: https://qdrant.tech/pricing/
+checked: 2026-12-12
+tags: [vector, rag]

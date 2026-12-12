@@ -1,0 +1,14 @@
+name: Microsoft Learn
+url: https://learn.microsoft.com/training/
+category: learning
+summary: Learning path dan modul gratis untuk produk Microsoft seperti Azure, .NET, dan Power BI, bisa diakses tanpa profil.
+highlight: "Pelatihan gratis"
+limits:
+  - Semua pelatihan gratis, bisa diakses tanpa membuat profil
+  - Profil diperlukan untuk progres, badge, dan daftar ujian sertifikasi
+  - Sandbox Azure sudah tidak tersedia, latihan butuh langganan Azure
+type: free
+source: https://learn.microsoft.com/en-us/training/support/faq
+checked: 2026-12-12
+tags: [kursus, azure, dotnet, microsoft]
+local: false

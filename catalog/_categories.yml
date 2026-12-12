@@ -1,0 +1,61 @@
+# Kategori katalog. `slug` jadi URL (/free/<slug>/), `label` tampil di layar.
+- slug: ai
+  label: AI & model
+  desc: Kredit API model, inferensi, dan alat AI untuk developer.
+- slug: hosting
+  label: Hosting & deploy
+  desc: Tempat menjalankan web, API, dan aplikasi.
+- slug: database
+  label: Database
+  desc: Database SQL, NoSQL, vector, dan cache.
+- slug: search
+  label: Search & vector
+  desc: Mesin pencari, full-text search, dan vector database.
+- slug: storage
+  label: Storage & CDN
+  desc: Penyimpanan berkas, objek, gambar, dan CDN.
+- slug: realtime
+  label: Realtime, antrean & cron
+  desc: WebSocket, pub/sub, antrean pesan, workflow, dan jadwal.
+- slug: domain-dns
+  label: Domain & DNS
+  desc: Domain, DNS, dan sertifikat.
+- slug: email
+  label: Email
+  desc: Kirim, terima, dan uji email.
+- slug: auth
+  label: Auth & identitas
+  desc: Login, SSO, dan manajemen pengguna.
+- slug: payments
+  label: Pembayaran
+  desc: Payment gateway dan sandbox untuk uji transaksi.
+- slug: monitoring
+  label: Monitoring & log
+  desc: Error tracking, uptime, log, dan analitik.
+- slug: security
+  label: Keamanan
+  desc: Pemindai kerentanan, secret, WAF, dan proteksi bot.
+- slug: ci-cd
+  label: CI/CD & kode
+  desc: Repo, CI, review, dan otomasi.
+- slug: dev-tools
+  label: Alat developer
+  desc: Editor, API client, tunnel, dan alat harian lain.
+- slug: mobile
+  label: Mobile & notifikasi
+  desc: Build aplikasi mobile, push notification, dan SMS.
+- slug: design
+  label: Desain & aset
+  desc: Desain UI, ikon, font, dan gambar.
+- slug: maps
+  label: Peta & lokasi
+  desc: Peta, geocoding, rute, dan data lokasi.
+- slug: learning
+  label: Belajar
+  desc: Kursus, dokumentasi, dan sertifikasi gratis.
+- slug: startup-credits
+  label: Kredit startup
+  desc: Program kredit cloud dan alat untuk startup.
+- slug: indonesia
+  label: Data & API Indonesia
+  desc: Data dan API publik yang relevan untuk produk di Indonesia.

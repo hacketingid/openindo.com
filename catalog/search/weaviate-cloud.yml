@@ -1,0 +1,15 @@
+name: Weaviate Cloud
+url: https://weaviate.io
+category: search
+summary: Database AI terkelola dengan paket Free untuk mencoba fitur Weaviate.
+highlight: "100.000 objek"
+limits:
+  - 1 database per pengguna
+  - 100.000 objek, 1 GB memori, 10 GB disk
+  - 1 collection, hingga 3 tenant
+  - Embeddings 2.000 request per hari, Query Agent 1.000 request per bulan
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://weaviate.io/pricing
+checked: 2026-12-12
+tags: [vector, hybrid-search, rag]

@@ -1,0 +1,14 @@
+name: fastlane
+url: https://fastlane.tools
+category: mobile
+summary: Alat open-source untuk mengotomasi build, rilis, dan screenshot aplikasi iOS dan Android.
+highlight: "MIT"
+limits:
+  - Lisensi MIT
+  - Lebih dari 400 integrasi
+  - Berjalan di komputer atau server sendiri
+  - Mendukung aplikasi iOS, Mac, dan Android
+type: open-source
+source: https://docs.fastlane.tools/
+checked: 2026-12-12
+tags: [otomasi, rilis, ios, android]

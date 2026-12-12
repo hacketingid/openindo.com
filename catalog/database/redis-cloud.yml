@@ -1,0 +1,13 @@
+name: Redis Cloud
+url: https://redis.io/cloud/
+category: database
+summary: Redis terkelola dengan paket Free di deployment cloud bersama.
+highlight: 30 MB
+limits:
+  - 1 database berukuran 30 MB
+  - Deployment cloud bersama
+  - SLA best-effort, dukungan komunitas
+type: free-tier
+source: https://redis.io/pricing/
+checked: 2026-12-12
+tags: [redis, cache, key-value]

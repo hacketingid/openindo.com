@@ -1,0 +1,15 @@
+name: Gemini API (Google AI Studio)
+url: https://aistudio.google.com
+category: ai
+summary: API model Gemini dari Google dengan tier gratis untuk sejumlah model Flash dan Flash-Lite.
+highlight: "Model Flash"
+limits:
+  - Tier gratis untuk model tertentu, misalnya keluarga Flash dan Flash-Lite
+  - Sebagian model, termasuk model gambar dan Pro, tidak tersedia di tier gratis
+  - Batas rate lebih rendah daripada tier berbayar
+  - Konten di tier gratis dipakai untuk meningkatkan produk Google
+requires: Akun Google
+type: free-tier
+source: https://aistudio.google.com/docs/pricing
+checked: 2026-12-12
+tags: [llm, gemini, api]

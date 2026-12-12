@@ -1,0 +1,14 @@
+name: Full Stack Open
+url: https://fullstackopen.com/en/
+category: learning
+summary: Kursus web modern dari University of Helsinki tentang React, Node.js, MongoDB, GraphQL, dan TypeScript, gratis dengan sertifikat.
+highlight: "Gratis + sertifikat"
+limits:
+  - Kursus sepenuhnya gratis
+  - Sertifikat bisa diunduh setelah menyelesaikan cukup latihan
+  - Kredit ECTS University of Helsinki butuh ujian 120 menit dan pendaftaran Open University
+type: free
+source: https://fullstackopen.com/en/part0/general_info
+checked: 2026-12-12
+tags: [kursus, react, nodejs, sertifikat]
+local: false

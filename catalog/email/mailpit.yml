@@ -1,0 +1,13 @@
+name: Mailpit
+url: https://mailpit.axllent.org
+category: email
+summary: Alat uji email open source yang menangkap email lewat SMTP lokal dan menampilkannya di antarmuka web.
+highlight: "MIT"
+limits:
+  - Lisensi MIT
+  - Server SMTP, antarmuka web, dan API untuk uji integrasi
+  - Satu binary statis atau image Docker
+type: open-source
+source: https://github.com/axllent/mailpit
+checked: 2026-12-12
+tags: [testing, smtp, self-hosted]

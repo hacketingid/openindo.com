@@ -1,0 +1,15 @@
+name: Descope
+url: https://www.descope.com
+category: auth
+summary: Paket Free Forever untuk semua metode login, MFA, dan RBAC dengan batas pengguna dan tenant.
+highlight: "7.500 MAU"
+limits:
+  - 7.500 pengguna aktif bulanan
+  - 10 tenant aktif bulanan
+  - 3 koneksi SSO
+  - Email lewat Descope hingga 1.000 per hari
+  - Retensi audit 1 minggu
+type: free-tier
+source: https://www.descope.com/pricing
+checked: 2026-12-12
+tags: [mfa, sso, rbac]

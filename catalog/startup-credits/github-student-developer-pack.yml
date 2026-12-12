@@ -1,0 +1,16 @@
+name: GitHub Student Developer Pack
+url: https://education.github.com/pack
+category: startup-credits
+summary: Kumpulan penawaran alat developer dari GitHub dan mitranya untuk pelajar terverifikasi, mulai dari GitHub Pro sampai kredit cloud.
+highlight: "Paket pelajar"
+limits:
+  - Termasuk GitHub Pro dan Copilot Student untuk pelajar terverifikasi
+  - "Kredit Azure $100 dan kredit MongoDB Atlas $50"
+  - Banyak penawaran berlaku selama masih berstatus pelajar
+  - Sebagian penawaran berupa diskon atau berbatas waktu
+requires: Verifikasi status pelajar
+type: free
+source: https://education.github.com/pack
+checked: 2026-12-12
+tags: [pelajar, github, kredit]
+local: false

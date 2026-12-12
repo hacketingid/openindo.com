@@ -1,0 +1,15 @@
+name: LocationIQ
+url: https://locationiq.com
+category: maps
+summary: API geocoding, rute, dan peta statis dengan paket Free, boleh komersial asal ada tautan balik ke LocationIQ.
+highlight: "5.000 req/hari"
+limits:
+  - 5.000 request per hari
+  - 2 request per detik, 60 request per menit
+  - 2 access token
+  - Pemakaian komersial wajib tautan "Search by LocationIQ.com"
+type: free-tier
+source: https://locationiq.com/pricing
+checked: 2026-12-12
+tags: [geocoding, rute, peta-statis]
+local: false

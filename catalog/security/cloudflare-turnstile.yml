@@ -1,0 +1,14 @@
+name: Cloudflare Turnstile
+url: https://www.cloudflare.com/application-services/products/turnstile/
+category: security
+summary: Pengganti CAPTCHA dari Cloudflare dengan paket Free.
+highlight: 20 widget
+limits:
+  - Hingga 20 widget per akun
+  - 10 hostname per widget
+  - Challenge tanpa batas
+  - Analitik maksimal 7 hari
+type: free-tier
+source: https://developers.cloudflare.com/turnstile/plans/
+checked: 2026-12-12
+tags: [captcha, bot]

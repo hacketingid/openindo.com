@@ -1,0 +1,13 @@
+name: Cloudflare DNS
+url: https://www.cloudflare.com/application-services/products/dns/
+category: domain-dns
+summary: DNS authoritative gratis untuk domain sendiri, bisa diatur lewat API, termasuk SSL, CDN, dan proteksi DDoS di paket Free.
+highlight: "DNS + SSL"
+limits:
+  - DNS gratis, dikelola lewat dashboard atau API
+  - Mendukung DNSSEC
+  - Paket Free mencakup SSL, CDN, dan proteksi DDoS
+type: free-tier
+source: https://www.cloudflare.com/application-services/products/dns/
+checked: 2026-12-12
+tags: [dns, dnssec, ssl, cdn]

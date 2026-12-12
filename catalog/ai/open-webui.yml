@@ -1,0 +1,13 @@
+name: Open WebUI
+url: https://github.com/open-webui/open-webui
+category: ai
+summary: Antarmuka chat AI self-hosted yang terhubung ke Ollama dan API kompatibel OpenAI.
+highlight: "Open WebUI License"
+limits:
+  - Open WebUI License, branding Open WebUI harus dipertahankan
+  - Bisa dipasang lewat Docker, pip, atau aplikasi desktop
+  - Terhubung ke Ollama dan API kompatibel OpenAI
+type: open-source
+source: https://github.com/open-webui/open-webui
+checked: 2026-12-12
+tags: [llm, chat, self-hosted]

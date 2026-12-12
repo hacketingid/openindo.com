@@ -1,0 +1,15 @@
+name: Spline
+url: https://spline.design
+category: design
+summary: Editor desain 3D dan 2D interaktif di browser dengan paket Free.
+highlight: "20 MCP call/hari"
+limits:
+  - Tanpa kredit AI
+  - 20 panggilan MCP tool per hari
+  - Jumlah file pribadi terbatas
+  - Ekspor web memakai watermark
+  - Akses ke Spline Library
+type: free-tier
+source: https://spline.design/pricing
+checked: 2026-12-12
+tags: [3d, desain, interaktif]

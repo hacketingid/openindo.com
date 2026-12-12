@@ -1,0 +1,14 @@
+name: Wasabi
+url: https://wasabi.com
+category: storage
+summary: Object storage kompatibel S3 dengan uji coba gratis, kapasitasnya tergantung jenis email pendaftar.
+highlight: 100 GB, 30 hari
+limits:
+  - Email domain perusahaan, 100 GB selama 30 hari
+  - Email gratisan (Gmail, Yahoo, Outlook.com), 10 GB selama 14 hari
+  - Tidak ada tagihan otomatis saat uji coba berakhir
+requires: Tanpa kartu kredit
+type: trial
+source: https://wasabi.com/try-free
+checked: 2026-12-12
+tags: [s3, objek]

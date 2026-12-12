@@ -1,0 +1,14 @@
+name: Ably
+url: https://ably.com
+category: realtime
+summary: Platform pub/sub dan pesan realtime dengan paket Free untuk eksperimen dan proof of concept.
+highlight: 500 MAU/bln
+limits:
+  - 500 MAU per bulan
+  - Retensi pesan 1 bulan
+  - Dukungan komunitas dan email
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://ably.com/docs/platform/pricing
+checked: 2026-12-12
+tags: [websocket, pubsub]

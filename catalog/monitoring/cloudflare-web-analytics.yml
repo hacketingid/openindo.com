@@ -1,0 +1,13 @@
+name: Cloudflare Web Analytics
+url: https://www.cloudflare.com/web-analytics/
+category: monitoring
+summary: Analitik web gratis dari Cloudflare tanpa cookie, bisa dipasang lewat satu baris JavaScript.
+highlight: Tanpa cookie
+limits:
+  - Tidak memakai cookie atau localStorage
+  - Tidak melakukan fingerprinting pengunjung
+  - Bisa lewat beacon JavaScript tanpa proxy Cloudflare
+type: free
+source: https://www.cloudflare.com/web-analytics/
+checked: 2026-12-12
+tags: [analytics, privacy]

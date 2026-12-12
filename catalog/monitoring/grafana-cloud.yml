@@ -1,0 +1,16 @@
+name: Grafana Cloud
+url: https://grafana.com
+category: monitoring
+summary: Paket Free untuk metrik, log, trace, dan dashboard Grafana terkelola.
+highlight: "50 GB log"
+limits:
+  - 10k active series metrik per bulan
+  - 50 GB log, 50 GB trace, dan 50 GB profil per bulan
+  - Retensi 14 hari
+  - 3 pengguna aktif per bulan
+  - 500 virtual user hours k6 per bulan
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://grafana.com/pricing/
+checked: 2026-12-12
+tags: [metrics, logs, tracing, dashboard]

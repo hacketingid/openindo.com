@@ -1,0 +1,11 @@
+name: Statically
+url: https://statically.io
+category: storage
+summary: CDN untuk berkas dari GitHub, GitLab, Bitbucket, Gist, dan paket npm, ditujukan untuk proyek open source.
+limits:
+  - Tanpa kuota yang disebut di halaman
+  - Endpoint /img/ dinonaktifkan
+type: free
+source: https://statically.io/
+checked: 2026-12-12
+tags: [cdn, open-source, npm]

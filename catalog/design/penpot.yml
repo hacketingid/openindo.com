@@ -1,0 +1,13 @@
+name: Penpot
+url: https://penpot.app
+category: design
+summary: Platform desain dan prototipe open-source yang bisa di-host sendiri.
+highlight: "MPL-2.0"
+limits:
+  - Lisensi Mozilla Public License 2.0 (MPL-2.0)
+  - Bisa di-host sendiri dengan Docker atau Kubernetes
+  - Mode inspect menghasilkan kode SVG, CSS, dan HTML
+type: open-source
+source: https://github.com/penpot/penpot
+checked: 2026-12-12
+tags: [ui, prototipe, self-host]

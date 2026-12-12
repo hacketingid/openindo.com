@@ -1,0 +1,13 @@
+name: Bruno
+url: https://www.usebruno.com
+category: dev-tools
+summary: API client open-source yang menyimpan koleksi request sebagai berkas di folder proyek.
+highlight: "MIT"
+limits:
+  - Lisensi MIT
+  - Bekerja offline, tanpa sinkronisasi cloud
+  - Koleksi disimpan dalam format OpenCollection YAML, mudah dimasukkan ke git
+type: open-source
+source: https://github.com/usebruno/bruno
+checked: 2026-12-12
+tags: [api-client, rest]

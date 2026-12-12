@@ -1,0 +1,16 @@
+name: Logto
+url: https://logto.io
+category: auth
+summary: Layanan identitas dengan paket Free di cloud dan kode sumber terbuka berlisensi MPL-2.0.
+highlight: "50.000 MAU"
+limits:
+  - Hingga 50.000 pengguna aktif bulanan
+  - 3 aplikasi dan 1 aplikasi machine-to-machine
+  - 3 konektor login sosial
+  - 1 custom domain
+  - Retensi log audit 3 hari
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://logto.io/pricing
+checked: 2026-12-12
+tags: [oidc, open-source]

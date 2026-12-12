@@ -1,0 +1,15 @@
+name: Keycloak
+url: https://www.keycloak.org
+category: auth
+summary: Manajemen identitas dan akses open source yang bisa dijalankan di server sendiri.
+highlight: "Apache 2.0"
+limits:
+  - Lisensi Apache 2.0
+  - SSO dengan OpenID Connect, OAuth 2.0, dan SAML
+  - Login sosial dan identity brokering
+  - Terhubung ke LDAP atau Active Directory
+requires: Server sendiri untuk menjalankannya
+type: open-source
+source: https://www.keycloak.org/
+checked: 2026-12-12
+tags: [sso, oidc, saml, self-hosted]

@@ -1,0 +1,15 @@
+name: Coolors
+url: https://coolors.co
+category: design
+summary: Generator palet warna dengan paket Free berisi fitur dasar dan iklan.
+highlight: "10 palet tersimpan"
+limits:
+  - Generate palet sampai 5 warna
+  - Simpan sampai 10 palet warna
+  - 1 proyek dan 1 koleksi
+  - Ambil warna dari gambar
+  - Ada iklan di halaman
+type: free-tier
+source: https://coolors.co/pricing
+checked: 2026-12-12
+tags: [warna, palet]

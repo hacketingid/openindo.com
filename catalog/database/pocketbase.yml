@@ -1,0 +1,13 @@
+name: PocketBase
+url: https://pocketbase.io
+category: database
+summary: Backend open source dalam satu berkas berisi database realtime, autentikasi, penyimpanan berkas, dan dashboard admin.
+highlight: MIT
+limits:
+  - Lisensi MIT
+  - Satu berkas executable, dijalankan sendiri
+  - Bisa diperluas dengan Go dan JavaScript
+type: open-source
+source: https://github.com/pocketbase/pocketbase
+checked: 2026-12-12
+tags: [sqlite, backend, self-hosted]

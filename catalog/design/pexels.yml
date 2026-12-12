@@ -1,0 +1,14 @@
+name: Pexels
+url: https://www.pexels.com
+category: design
+summary: Foto dan video stok yang boleh diunduh, diubah, dan dipakai gratis tanpa atribusi.
+highlight: "Tanpa atribusi"
+limits:
+  - Atribusi tidak wajib
+  - Tidak boleh menjual salinan foto atau video tanpa diubah
+  - Tidak boleh diunggah ulang ke platform stok foto atau wallpaper lain
+  - Tidak boleh dipakai sebagai merek dagang
+type: free
+source: https://www.pexels.com/license/
+checked: 2026-12-12
+tags: [foto, video, stok]

@@ -1,0 +1,14 @@
+name: Mailtrap
+url: https://mailtrap.io
+category: email
+summary: Pengiriman email plus sandbox untuk menguji email sebelum dikirim ke pengguna sungguhan.
+highlight: "4.000 email/bln"
+limits:
+  - Kirim 4.000 email per bulan, maks 150 per hari
+  - Sandbox uji 50 email per bulan
+  - 1 sandbox, 1 pengguna, 10 email tersimpan per sandbox
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://mailtrap.io/pricing/
+checked: 2026-12-12
+tags: [smtp, testing, sandbox]

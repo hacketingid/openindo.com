@@ -1,0 +1,14 @@
+name: Azure free account
+url: https://azure.microsoft.com/free/
+category: hosting
+summary: Akun gratis Azure dengan kredit 30 hari, layanan populer gratis 12 bulan, dan layanan yang selalu gratis.
+highlight: "$200 kredit"
+limits:
+  - $200 kredit untuk dipakai dalam 30 hari
+  - Jatah bulanan 20+ layanan populer selama 12 bulan
+  - Jatah bulanan 65+ layanan yang selalu gratis
+requires: Kartu kredit atau debit (bukan prabayar)
+type: credits
+source: https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account
+checked: 2026-12-12
+tags: [cloud, vps, serverless]

@@ -1,0 +1,16 @@
+name: BPS WebAPI
+url: https://webapi.bps.go.id
+category: indonesia
+summary: API data statistik resmi Badan Pusat Statistik, mencakup tabel statis dan dinamis, publikasi, dan berita resmi.
+highlight: "API key"
+limits:
+  - Gratis untuk penggunaan sesuai ketentuan layanan
+  - Penggunaan komersial harus mendapat izin BPS
+  - Ada pembatasan laju permintaan
+  - Aplikasi wajib menampilkan atribusi BPS
+requires: Registrasi pengguna untuk mendapat API key
+type: free
+source: https://webapi.bps.go.id/developer/
+checked: 2026-12-12
+tags: [statistik, json, pemerintah]
+local: true

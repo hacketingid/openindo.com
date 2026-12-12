@@ -1,0 +1,14 @@
+name: Figma
+url: https://www.figma.com
+category: design
+summary: Paket Starter memberi akses gratis terbatas ke Figma untuk desain UI dan prototipe.
+highlight: "3 file"
+limits:
+  - Draf tanpa batas
+  - 1 tim dengan 1 folder dan 3 file
+  - Riwayat versi 30 hari
+  - 150 kredit AI per hari, maksimal 500 per bulan
+type: free-tier
+source: https://help.figma.com/hc/en-us/articles/360040328273-Figma-plans-and-features
+checked: 2026-12-12
+tags: [ui, prototipe]

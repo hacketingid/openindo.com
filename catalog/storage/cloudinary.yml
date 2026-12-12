@@ -1,0 +1,14 @@
+name: Cloudinary
+url: https://cloudinary.com
+category: storage
+summary: Penyimpanan, transformasi, dan pengiriman gambar serta video lewat CDN dengan 25 kredit gratis per bulan.
+highlight: "25 kredit/bln"
+limits:
+  - 25 kredit per bulan
+  - 1 kredit = 1.000 transformasi, 1 GB penyimpanan, atau 1 GB bandwidth gambar
+  - 3 pengguna, 1 akun
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://cloudinary.com/pricing
+checked: 2026-12-12
+tags: [gambar, video, cdn]

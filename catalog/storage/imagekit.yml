@@ -1,0 +1,15 @@
+name: ImageKit
+url: https://imagekit.io
+category: storage
+summary: CDN dan optimasi gambar serta video real-time dengan paket gratis permanen.
+highlight: "20 GB/bln"
+limits:
+  - 20 GB bandwidth per bulan
+  - 3 GB penyimpanan DAM
+  - 500 unit pemrosesan video per bulan
+  - Upload gambar maks 25 MB, video maks 100 MB
+  - 2 pengguna
+type: free-tier
+source: https://imagekit.io/plans/
+checked: 2026-12-12
+tags: [gambar, video, cdn]

@@ -1,0 +1,15 @@
+name: Infisical
+url: https://infisical.com
+category: security
+summary: Manajemen secret dengan paket Free di cloud, inti platformnya open source berlisensi MIT.
+highlight: 5 identitas
+limits:
+  - 5 identitas (pengguna dan mesin)
+  - Proyek tanpa batas
+  - 3 environment
+  - 10 secret sync
+  - Self-host inti platform berlisensi MIT
+type: free-tier
+source: https://infisical.com/pricing
+checked: 2026-12-12
+tags: [secrets, self-hosted]

@@ -1,0 +1,13 @@
+name: Cloudflare Email Routing
+url: https://developers.cloudflare.com/email-routing/
+category: email
+summary: Terima email di alamat domain sendiri dan teruskan ke kotak masuk yang sudah ada, gratis.
+highlight: "200 aturan"
+limits:
+  - 200 aturan routing per domain
+  - 200 alamat tujuan per akun
+  - Ukuran pesan masuk maks 25 MiB
+type: free
+source: https://developers.cloudflare.com/email-routing/limits/
+checked: 2026-12-12
+tags: [forwarding, domain]

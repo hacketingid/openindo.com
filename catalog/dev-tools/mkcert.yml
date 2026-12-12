@@ -1,0 +1,14 @@
+name: mkcert
+url: https://github.com/FiloSottile/mkcert
+category: dev-tools
+summary: Alat sederhana untuk membuat sertifikat HTTPS lokal yang dipercaya browser, tanpa konfigurasi.
+highlight: "BSD-3-Clause"
+limits:
+  - Lisensi BSD-3-Clause
+  - Membuat CA lokal dan memasangnya ke trust store sistem
+  - Sertifikat untuk localhost, 127.0.0.1, dan domain uji
+  - Tidak mengatur server secara otomatis
+type: open-source
+source: https://github.com/FiloSottile/mkcert
+checked: 2026-12-12
+tags: [https, sertifikat, localhost]

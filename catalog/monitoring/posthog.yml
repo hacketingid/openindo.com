@@ -1,0 +1,16 @@
+name: PostHog
+url: https://posthog.com
+category: monitoring
+summary: Kuota gratis bulanan untuk analitik produk, session replay, feature flag, dan error tracking.
+highlight: "1 juta event"
+limits:
+  - 1.000.000 event analitik produk per bulan
+  - 5.000 rekaman session replay per bulan
+  - 1.000.000 request feature flag per bulan
+  - 100.000 exception error tracking per bulan
+  - Data event disimpan 1 tahun
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://posthog.com/pricing
+checked: 2026-12-12
+tags: [analytics, session-replay, feature-flags]

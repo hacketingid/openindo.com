@@ -1,0 +1,16 @@
+name: Google Maps Platform
+url: https://mapsplatform.google.com
+category: maps
+summary: API peta, rute, dan tempat dari Google dengan kuota panggilan gratis bulanan per SKU, pengganti kredit $200 per bulan.
+highlight: "10.000 panggilan/SKU"
+limits:
+  - "Essentials: 10.000 panggilan gratis per SKU per bulan"
+  - "Pro: 5.000 panggilan gratis per SKU per bulan"
+  - "Enterprise: 1.000 panggilan gratis per SKU per bulan"
+  - Map Tiles API Essentials sampai 100.000 panggilan per SKU per bulan
+  - "Pelanggan baru dapat kredit uji coba $300"
+type: free-tier
+source: https://mapsplatform.google.com/pricing/
+checked: 2026-12-12
+tags: [peta, places, rute]
+local: false

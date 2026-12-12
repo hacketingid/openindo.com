@@ -1,0 +1,16 @@
+name: Google for Startups Cloud Program
+url: https://cloud.google.com/startup
+category: startup-credits
+summary: Kredit Google Cloud untuk startup, dari tier Start $2.000 sampai tier Scale hingga $350.000 selama dua tahun.
+highlight: "s.d. $350.000"
+limits:
+  - "Start ($2.000): berdiri dalam 2 tahun terakhir, sudah punya MVP"
+  - "Scale: $200.000 sampai $350.000, pendanaan Pre-Seed sampai Seri A"
+  - Pendanaan non-venture tidak memenuhi syarat tier Scale
+  - Kredit hanya untuk pendaftar, tidak bisa dibagi atau dijual
+requires: Pengajuan dan persetujuan Google Cloud
+type: credits
+source: https://cloud.google.com/startup
+checked: 2026-12-12
+tags: [cloud, gcp, ai]
+local: false

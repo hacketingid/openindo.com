@@ -1,0 +1,14 @@
+name: Supabase Storage
+url: https://supabase.com/storage
+category: storage
+summary: Penyimpanan berkas Supabase yang ikut di paket Free, lengkap dengan aturan akses dari database.
+highlight: 1 GB
+limits:
+  - 1 GB penyimpanan berkas
+  - Maks 50 MB per unggahan
+  - 5 GB egress
+  - 5 GB cached egress
+type: free-tier
+source: https://supabase.com/pricing
+checked: 2026-12-12
+tags: [s3, objek, supabase]

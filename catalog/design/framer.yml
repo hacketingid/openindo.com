@@ -1,0 +1,14 @@
+name: Framer
+url: https://www.framer.com
+category: design
+summary: Alat desain dan pembuat situs web dengan paket Free yang memakai domain Framer.
+highlight: "500 kredit AI/bln"
+limits:
+  - 500 kredit AI per bulan
+  - Domain gratis dari Framer
+  - 5 GB bandwidth
+  - 1 otomasi
+type: free-tier
+source: https://www.framer.com/pricing
+checked: 2026-12-12
+tags: [website-builder, desain, no-code]

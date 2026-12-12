@@ -1,0 +1,12 @@
+name: Centrifugo
+url: https://centrifugal.dev
+category: realtime
+summary: Server pesan realtime open source untuk dijalankan sendiri, mendukung WebSocket, SSE, dan GRPC.
+highlight: Apache-2.0
+limits:
+  - Lisensi Apache-2.0
+  - Dijalankan di server sendiri
+type: open-source
+source: https://github.com/centrifugal/centrifugo
+checked: 2026-12-12
+tags: [websocket, sse, self-hosted]

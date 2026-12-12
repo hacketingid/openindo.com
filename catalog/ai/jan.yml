@@ -1,0 +1,13 @@
+name: Jan
+url: https://jan.ai
+category: ai
+summary: Aplikasi chat AI open-source yang berjalan offline di komputer sendiri.
+highlight: "Apache 2.0"
+limits:
+  - Lisensi Apache 2.0
+  - Windows 10+, macOS 13.6+, dan Linux
+  - Server lokal kompatibel OpenAI di localhost:1337
+type: open-source
+source: https://github.com/janhq/jan
+checked: 2026-12-12
+tags: [llm, lokal, desktop]

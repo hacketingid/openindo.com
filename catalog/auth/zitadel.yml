@@ -1,0 +1,14 @@
+name: ZITADEL
+url: https://zitadel.com
+category: auth
+summary: Paket cloud gratis untuk manajemen identitas dengan batas pengguna aktif harian.
+highlight: "100 DAU"
+limits:
+  - 100 pengguna aktif harian
+  - Penyimpanan pengguna dan organisasi tanpa batas
+  - 3 identity provider
+  - Pilihan lokasi data EU, US, Swiss, Australia
+type: free-tier
+source: https://zitadel.com/pricing
+checked: 2026-12-12
+tags: [sso, multi-tenant]

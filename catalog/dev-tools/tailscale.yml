@@ -1,0 +1,15 @@
+name: Tailscale
+url: https://tailscale.com
+category: dev-tools
+summary: Jaringan privat berbasis WireGuard untuk menghubungkan perangkat dan server, paket Personal gratis.
+highlight: "6 pengguna"
+limits:
+  - Perangkat pengguna tanpa batas
+  - Sampai 6 pengguna
+  - Sampai 3 grup ACL
+  - Sampai 50 tagged resource
+  - 1.000 menit per bulan untuk resource ephemeral
+type: free-tier
+source: https://tailscale.com/pricing
+checked: 2026-12-12
+tags: [vpn, wireguard, jaringan]

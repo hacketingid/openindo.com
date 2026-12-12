@@ -1,0 +1,12 @@
+name: hCaptcha
+url: https://www.hcaptcha.com
+category: security
+summary: Paket Basic gratis untuk proteksi bot pada formulir dan halaman login.
+highlight: Paket Basic
+limits:
+  - Proteksi bot paket Basic
+  - Mematuhi GDPR, CCPA, LGPD, PIPL
+type: free-tier
+source: https://www.hcaptcha.com/pricing
+checked: 2026-12-12
+tags: [captcha, bot]

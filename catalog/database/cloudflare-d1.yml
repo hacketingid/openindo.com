@@ -1,0 +1,14 @@
+name: Cloudflare D1
+url: https://developers.cloudflare.com/d1/
+category: database
+summary: Database SQL serverless berbasis SQLite untuk Cloudflare Workers.
+highlight: "5 GB"
+limits:
+  - 5 juta rows read per hari
+  - 100.000 rows written per hari
+  - 5 GB penyimpanan total
+requires: Akun Cloudflare (paket Workers Free)
+type: free-tier
+source: https://developers.cloudflare.com/d1/platform/pricing/
+checked: 2026-12-12
+tags: [sqlite, serverless, edge]

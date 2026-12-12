@@ -1,0 +1,15 @@
+name: Cloudflare Quick Tunnels
+url: https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/do-more-with-tunnels/trycloudflare/
+category: dev-tools
+summary: Membuka layanan lokal ke internet lewat alamat sementara trycloudflare.com, khusus untuk uji coba dan development.
+highlight: "Tanpa akun"
+limits:
+  - Maksimal 200 request in-flight per tunnel, kelebihannya dapat respons 429
+  - Tidak mendukung Server-Sent Events (SSE)
+  - Hostname berganti tiap tunnel dibuat, tanpa jaminan uptime
+  - Untuk produksi pakai Cloudflare Tunnel biasa
+requires: Tanpa akun Cloudflare dan tanpa domain
+type: free
+source: https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/do-more-with-tunnels/trycloudflare/
+checked: 2026-12-12
+tags: [tunnel, cloudflared]

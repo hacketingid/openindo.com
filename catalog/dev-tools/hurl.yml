@@ -1,0 +1,13 @@
+name: Hurl
+url: https://hurl.dev
+category: dev-tools
+summary: Alat baris perintah untuk menjalankan dan menguji request HTTP yang ditulis dalam format teks biasa.
+highlight: "Apache-2.0"
+limits:
+  - Lisensi Apache-2.0
+  - Bisa merangkai request, menangkap nilai, dan menguji respons
+  - Mendukung REST, SOAP, GraphQL, dan HTML
+type: open-source
+source: https://github.com/Orange-OpenSource/hurl
+checked: 2026-12-12
+tags: [cli, http, testing]

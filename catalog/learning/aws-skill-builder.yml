@@ -1,0 +1,14 @@
+name: AWS Skill Builder
+url: https://skillbuilder.aws
+category: learning
+summary: Pusat pelatihan AWS dengan lebih dari 1.000 materi belajar gratis, termasuk lebih dari 900 kursus digital mandiri.
+highlight: "1.000+ materi gratis"
+limits:
+  - Lebih dari 1.000 materi belajar gratis
+  - Lebih dari 900 kursus digital mandiri
+  - Persiapan ujian dan Digital Classroom butuh langganan berbayar
+type: free-tier
+source: https://aws.amazon.com/training/digital/
+checked: 2026-12-12
+tags: [kursus, aws, cloud]
+local: false

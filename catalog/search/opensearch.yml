@@ -1,0 +1,12 @@
+name: OpenSearch
+url: https://opensearch.org
+category: search
+summary: Mesin pencari dan analitik terdistribusi open-source dengan API RESTful.
+highlight: "Apache-2.0"
+limits:
+  - Lisensi Apache-2.0
+  - Mesin pencari terdistribusi dengan API RESTful
+type: open-source
+source: https://github.com/opensearch-project/OpenSearch
+checked: 2026-12-12
+tags: [search, full-text, analitik, self-hosted]

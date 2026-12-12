@@ -1,0 +1,12 @@
+name: SSL Labs Server Test
+url: https://www.ssllabs.com/ssltest/
+category: security
+summary: Layanan online gratis dari Qualys untuk menganalisis konfigurasi SSL/TLS server publik.
+highlight: Gratis
+limits:
+  - Analisis konfigurasi SSL server publik
+  - Nama domain dan hasil tes tidak dipakai Qualys
+type: free
+source: https://www.ssllabs.com/ssltest/
+checked: 2026-12-12
+tags: [tls, ssl]

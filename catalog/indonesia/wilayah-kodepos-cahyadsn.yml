@@ -1,0 +1,14 @@
+name: Kode Pos Indonesia (cahyadsn/wilayah_kodepos)
+url: https://github.com/cahyadsn/wilayah_kodepos
+category: indonesia
+summary: Kode pos 5 digit untuk 83.762 desa/kelurahan di Indonesia, dipetakan ke kode wilayah Kepmendagri, dalam format SQL, CSV, dan JSON.
+highlight: "MIT"
+limits:
+  - 83.762 desa/kelurahan (level 4)
+  - Format SQL, CSV, dan JSON
+  - Lisensi MIT
+type: open-source
+source: https://github.com/cahyadsn/wilayah_kodepos
+checked: 2026-12-12
+tags: [kode-pos, wilayah, json]
+local: true

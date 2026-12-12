@@ -1,0 +1,12 @@
+name: Cronitor
+url: https://cronitor.io
+category: monitoring
+summary: Paket Hacker untuk memantau cron job dan uptime proyek kecil.
+highlight: 5 monitor
+limits:
+  - 5 monitor
+  - 1 pengguna
+type: free-tier
+source: https://cronitor.io/pricing
+checked: 2026-12-12
+tags: [cron, uptime]

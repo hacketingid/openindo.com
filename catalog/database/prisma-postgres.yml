@@ -1,0 +1,14 @@
+name: Prisma Postgres
+url: https://www.prisma.io/postgres
+category: database
+summary: Postgres terkelola dari Prisma dengan paket Free.
+highlight: 2 GB
+limits:
+  - 200 ribu operasi per bulan
+  - 2 GB penyimpanan
+  - 50 database
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://www.prisma.io/pricing
+checked: 2026-12-12
+tags: [postgres, serverless, orm]

@@ -1,0 +1,13 @@
+name: myQuran API
+url: https://api.myquran.com
+category: indonesia
+summary: API gratis untuk jadwal sholat, Al-Quran, hadis, dan kalender Hijriah, dengan jadwal sholat bersumber dari Bimas Islam Kemenag RI.
+highlight: "API gratis"
+limits:
+  - Jadwal sholat, Al-Quran, hadis, kalender Hijriah, arah kiblat
+  - Sumber jadwal sholat dari Bimas Islam Kementerian Agama RI
+type: free
+source: https://api.myquran.com/
+checked: 2026-12-12
+tags: [jadwal-sholat, quran, hijriah]
+local: true

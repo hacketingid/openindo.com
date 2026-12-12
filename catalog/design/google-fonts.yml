@@ -1,0 +1,13 @@
+name: Google Fonts
+url: https://fonts.google.com
+category: design
+summary: Koleksi font berlisensi terbuka yang bisa dipakai lewat CDN atau diunduh.
+highlight: "OFL 1.1"
+limits:
+  - Sebagian besar font memakai SIL Open Font License 1.1
+  - Sebagian memakai lisensi Apache 2, font Ubuntu memakai Ubuntu Font License 1.0
+  - Cek berkas lisensi di folder tiap keluarga font sebelum memodifikasi
+type: open-source
+source: https://github.com/google/fonts
+checked: 2026-12-12
+tags: [font, tipografi]

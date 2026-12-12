@@ -1,0 +1,13 @@
+name: Bunny.net
+url: https://bunny.net
+category: storage
+summary: CDN, storage, dan streaming dengan uji coba 14 hari tanpa kartu kredit.
+highlight: Trial 14 hari
+limits:
+  - Uji coba 14 hari
+  - Sesudahnya minimum tagihan $1 per bulan
+requires: Tanpa kartu kredit
+type: trial
+source: https://bunny.net/pricing/
+checked: 2026-12-12
+tags: [cdn, storage, video]

@@ -1,0 +1,12 @@
+name: PostgreSQL
+url: https://www.postgresql.org
+category: database
+summary: Database relasional open source yang bisa dijalankan sendiri di server atau laptop.
+highlight: PostgreSQL License
+limits:
+  - Lisensi PostgreSQL License, mirip BSD atau MIT
+  - Dijalankan dan dikelola sendiri
+type: open-source
+source: https://www.postgresql.org/about/licence/
+checked: 2026-12-12
+tags: [postgres, sql, self-hosted]

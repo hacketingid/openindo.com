@@ -1,0 +1,15 @@
+name: Better Stack
+url: https://betterstack.com
+category: monitoring
+summary: Paket Free untuk proyek pribadi, berisi uptime monitor, status page, log, dan error tracking.
+highlight: "10 monitor"
+limits:
+  - 10 monitor dan heartbeat
+  - 1 status page
+  - 3 GB log, disimpan 3 hari
+  - 100.000 exception per bulan
+  - Notifikasi lewat Slack dan email
+type: free-tier
+source: https://betterstack.com/pricing
+checked: 2026-12-12
+tags: [uptime, logs, status-page, error-tracking]

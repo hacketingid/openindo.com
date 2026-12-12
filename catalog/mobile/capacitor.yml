@@ -1,0 +1,13 @@
+name: Capacitor
+url: https://capacitorjs.com
+category: mobile
+summary: Runtime native open-source untuk membuat aplikasi iOS, Android, dan PWA dari JavaScript, HTML, dan CSS.
+highlight: "MIT"
+limits:
+  - Lisensi MIT
+  - Target iOS, Android, dan Progressive Web App
+  - Bisa ditambahkan ke aplikasi web yang sudah ada
+type: open-source
+source: https://github.com/ionic-team/capacitor
+checked: 2026-12-12
+tags: [hybrid, ionic, pwa]

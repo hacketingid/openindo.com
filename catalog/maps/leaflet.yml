@@ -1,0 +1,14 @@
+name: Leaflet
+url: https://leafletjs.com
+category: maps
+summary: Library JavaScript open source untuk peta interaktif di web, ukurannya sekitar 40 KB.
+highlight: "BSD-2-Clause"
+limits:
+  - Lisensi BSD-2-Clause
+  - Sekitar 40 KB JavaScript
+  - Butuh sumber tile peta terpisah
+type: open-source
+source: https://github.com/Leaflet/Leaflet
+checked: 2026-12-12
+tags: [javascript, peta-web, library]
+local: false

@@ -1,0 +1,13 @@
+name: Brevo
+url: https://www.brevo.com
+category: email
+summary: Platform email marketing dan transaksional dengan paket gratis permanen.
+highlight: "300 email/hari"
+limits:
+  - Hingga 300 email per hari
+  - Pengiriman aktif setelah akun disetujui
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://www.brevo.com/pricing/
+checked: 2026-12-12
+tags: [smtp, api, marketing]

@@ -1,0 +1,14 @@
+name: authentik
+url: https://goauthentik.io
+category: auth
+summary: Penyedia identitas edisi Open Source yang bisa dijalankan di server sendiri.
+highlight: Open source
+limits:
+  - Mendukung OIDC, SAML, LDAP, SCIM, RADIUS
+  - Proxy provider dan akses RDP/SSH lewat web
+  - Tanpa dukungan resmi, bantuan komunitas lewat GitHub dan Discord
+requires: Server sendiri untuk menjalankannya
+type: open-source
+source: https://goauthentik.io/pricing/
+checked: 2026-12-12
+tags: [sso, self-hosted]

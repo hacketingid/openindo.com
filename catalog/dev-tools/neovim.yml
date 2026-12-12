@@ -1,0 +1,13 @@
+name: Neovim
+url: https://neovim.io
+category: dev-tools
+summary: Editor teks turunan Vim yang bisa diperluas dengan Lua, mendukung LSP dan Tree-sitter.
+highlight: "Apache 2.0"
+limits:
+  - Lisensi Apache 2.0, bagian dari Vim memakai lisensi Vim
+  - Plugin dan konfigurasi dengan Lua
+  - LSP dan Tree-sitter bawaan
+type: open-source
+source: https://github.com/neovim/neovim/blob/master/LICENSE.txt
+checked: 2026-12-12
+tags: [editor, vim, terminal]

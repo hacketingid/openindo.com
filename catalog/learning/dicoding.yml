@@ -1,0 +1,15 @@
+name: Dicoding Academy
+url: https://www.dicoding.com
+category: learning
+summary: Platform belajar pemrograman asal Indonesia yang menyediakan kelas gratis selain kelas berbayar.
+highlight: "Kelas gratis"
+limits:
+  - Kelas gratis berisi materi saja tidak memberi sertifikat
+  - Kelas gratis berisi materi dan exam memberi sertifikat lulus
+  - Kelas berbayar semuanya memberi sertifikat
+requires: Akun Dicoding
+type: free-tier
+source: https://help.dicoding.com/academy-dicoding/sistem-belajar-di-dicoding-academy/
+checked: 2026-12-12
+tags: [kursus, sertifikat, bahasa-indonesia]
+local: true

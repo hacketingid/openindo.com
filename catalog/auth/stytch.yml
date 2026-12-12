@@ -1,0 +1,14 @@
+name: Stytch
+url: https://stytch.com
+category: auth
+summary: Paket gratis untuk autentikasi, SSO, sesi, dan RBAC dengan kuota pengguna aktif bulanan.
+highlight: "10.000 MAU"
+limits:
+  - 10.000 pengguna aktif bulanan dan agen AI
+  - 5 koneksi SSO atau SCIM
+  - 1.000 token M2M
+  - Pemakaian di atas kuota ditagih sesuai tarif
+type: free-tier
+source: https://stytch.com/pricing
+checked: 2026-12-12
+tags: [sso, scim, rbac]

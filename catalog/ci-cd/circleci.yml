@@ -1,0 +1,15 @@
+name: CircleCI
+url: https://circleci.com
+category: ci-cd
+summary: Paket Free untuk menjalankan CI/CD di Docker, Linux, Arm, Windows, dan macOS.
+highlight: "30.000 kredit/bln"
+limits:
+  - 30.000 kredit per bulan (hingga 6.000 menit build di resource class kecil)
+  - Hingga 5 pengguna aktif per bulan
+  - 30 job berjalan bersamaan (macOS 1)
+  - 2 GB storage dan 1 GB network
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://circleci.com/pricing/
+checked: 2026-12-12
+tags: [ci, docker]

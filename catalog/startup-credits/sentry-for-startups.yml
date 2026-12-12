@@ -1,0 +1,15 @@
+name: Sentry for Startups
+url: https://sentry.io/for/startups/
+category: startup-credits
+summary: Kredit Sentry untuk hampir semua fitur error tracking dan monitoring, ditambah dukungan prioritas, bagi startup baru.
+highlight: "$5.000 kredit"
+limits:
+  - "$5.000 kredit"
+  - Kredit kedaluwarsa satu tahun setelah bergabung
+  - Kredit tidak berlaku untuk Seer
+  - Pemakaian di atas kredit ditagih ke kartu kredit yang terdaftar
+type: credits
+source: https://sentry.io/for/startups/
+checked: 2026-12-12
+tags: [error-tracking, monitoring]
+local: false

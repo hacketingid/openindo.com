@@ -1,0 +1,12 @@
+name: WorkOS AuthKit
+url: https://workos.com
+category: auth
+summary: Login dan manajemen pengguna AuthKit gratis sampai 1 juta pengguna aktif bulanan.
+highlight: "1 juta MAU"
+limits:
+  - 1 juta pengguna aktif bulanan pertama gratis
+  - Koneksi SSO enterprise berbayar, mulai $125 per koneksi
+type: free-tier
+source: https://workos.com/pricing
+checked: 2026-12-12
+tags: [login, sso, user-management]

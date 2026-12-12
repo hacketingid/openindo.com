@@ -1,0 +1,12 @@
+name: Codeberg Pages
+url: https://codeberg.page
+category: hosting
+summary: Hosting situs statis gratis dari repositori publik di Codeberg, cocok untuk halaman proyek open source dan blog.
+limits:
+  - Publikasi dari branch pages di repositori publik
+  - Deploy lewat Forgejo Actions atau webhook
+  - Mendukung custom domain lewat DNS
+type: free
+source: https://codeberg.page/
+checked: 2026-12-12
+tags: [static, git, open-source]

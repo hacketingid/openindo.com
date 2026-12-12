@@ -1,0 +1,14 @@
+name: Groq
+url: https://groq.com
+category: ai
+summary: API inferensi model terbuka dengan Free Plan berbatas request dan token.
+highlight: "1.000 req/hari"
+limits:
+  - "gpt-oss-120b: 30 request per menit, 1.000 request per hari"
+  - "gpt-oss-120b: 8.000 token per menit, 200.000 token per hari"
+  - "whisper-large-v3: 2.000 request per hari, 28.800 detik audio per hari"
+  - Batas lebih tinggi di Developer Plan
+type: free-tier
+source: https://console.groq.com/docs/rate-limits
+checked: 2026-12-12
+tags: [llm, inference, api]

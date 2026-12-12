@@ -1,0 +1,13 @@
+name: Hurricane Electric Free DNS
+url: https://dns.he.net
+category: domain-dns
+summary: Hosting DNS gratis dengan dukungan IPv6, dynamic DNS, dan slave.
+highlight: "IPv6"
+limits:
+  - Beberapa domain per akun
+  - Query lewat IPv4 dan IPv6
+  - Dynamic DNS dan dukungan slave
+type: free
+source: https://dns.he.net/
+checked: 2026-12-12
+tags: [dns, ipv6, ddns]

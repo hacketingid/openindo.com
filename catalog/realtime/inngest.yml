@@ -1,0 +1,16 @@
+name: Inngest
+url: https://www.inngest.com
+category: realtime
+summary: Platform workflow dan background job berbasis event dengan paket Free bulanan.
+highlight: 50.000 eksekusi/bln
+limits:
+  - 50.000 eksekusi per bulan (tiap run dan step dihitung)
+  - 5 step bersamaan
+  - 500.000 event masuk per bulan
+  - 5 kursi pengguna
+  - Riwayat trace 24 jam
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://www.inngest.com/pricing
+checked: 2026-12-12
+tags: [workflow, antrean, cron]

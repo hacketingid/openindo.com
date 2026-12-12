@@ -1,0 +1,13 @@
+name: SMTP2GO
+url: https://www.smtp2go.com
+category: email
+summary: Relay SMTP dan API email dengan paket gratis bulanan.
+highlight: 1.000 email/bln
+limits:
+  - 1.000 email per bulan
+  - Dukungan telepon dan live chat hanya 14 hari di paket gratis
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://www.smtp2go.com/pricing/
+checked: 2026-12-12
+tags: [smtp, api, transaksional]

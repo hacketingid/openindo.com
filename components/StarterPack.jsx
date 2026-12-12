@@ -1,0 +1,222 @@
+'use client';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { Logo } from './Logo';
+import { IkonGoogle, IkonKeluar, IkonPlus } from './Ikon';
+import TombolTema from './TombolTema';
+import { NavLinks } from './SiteNav';
+import Overlay from './Overlay';
+import DialogDomain from './DialogDomain';
+import Salin from './Salin';
+import { PACK, api, simpanRef, urlMasuk } from '@/lib/api';
+import { utm } from '@/lib/site';
+
+const TUTUP_AWAL = Date.parse('2026-12-13T23:00:00+07:00');
+const masuk = () => { location.href = urlMasuk(); };
+
+function TombolMasuk({ besar }) {
+  return (
+    <button className={`btn btn-primary ${besar ? 'btn-lg' : 'btn-nav'} perluMasuk`} type="button" onClick={masuk}>
+      <IkonGoogle size={besar ? 16 : 14} />
+      Masuk untuk klaim
+    </button>
+  );
+}
+
+function KartuPartner() {
+  return (
+    <div className="card" id="kartuPartner">
+      <div className="kepala">
+        <div className="logo"><IkonPlus /></div>
+        <div className="judul"><h3>Produk kamu</h3></div>
+        <a className="btn btn-outline btn-sm" href="mailto:halo@openindo.com?subject=Perk%20Starter%20Pack%20Vol.%201">Ajukan</a>
+      </div>
+      <p className="desc">Punya produk buat pembuat di Indonesia? Taruh kredit, masa gratis, atau potongan harga di Vol. 1.</p>
+      <div className="strip redup">Slot partner</div>
+    </div>
+  );
+}
+
+/** Seluruh bagian halaman yang bergantung pada sesi dan data pack. `children` = konten statis di bawah kartu (FAQ). */
+export default function StarterPack({ children }) {
+  const [data, setData] = useState(null);
+  const [gagal, setGagal] = useState(false);
+  const [dialog, setDialog] = useState(null); // 'why' | 'domain' | 'kode'
+  const [perkKode, setPerkKode] = useState(null);
+  const [menu, setMenu] = useState(false);
+  const [sibuk, setSibuk] = useState(null);
+  const akunRef = useRef(null);
+
+  const me = data?.me || null;
+  const buka = data?.pack?.status === 'buka';
+  const tutupAt = data?.pack?.tutup_at || TUTUP_AWAL;
+
+  const muat = useCallback(async () => {
+    const r = await api(`/api/pack/${PACK}`);
+    if (!r.ok || !r.perks) { setGagal(true); return null; }
+    setGagal(false); setData(r);
+    return r;
+  }, []);
+
+  useEffect(() => { simpanRef(); muat(); }, [muat]);
+
+  useEffect(() => { document.body.classList.toggle('masuk', !!me); }, [me]);
+
+  useEffect(() => {
+    const esc = (e) => { if (e.key === 'Escape') { setDialog(null); setMenu(false); } };
+    const luar = (e) => { if (akunRef.current && !akunRef.current.contains(e.target)) setMenu(false); };
+    document.addEventListener('keydown', esc);
+    document.addEventListener('click', luar);
+    return () => { document.removeEventListener('keydown', esc); document.removeEventListener('click', luar); };
+  }, []);
+
+  async function keluar() {
+    await api('/api/openindo/logout', { method: 'POST' });
+    location.reload();
+  }
+
+  function tampilKode(p) { setPerkKode(p); setDialog('kode'); }
+
+  async function klaim(p) {
+    setSibuk(p.slug);
+    const r = await api(`/api/pack/${PACK}/perks/${encodeURIComponent(p.slug)}/claim`, { method: 'POST' });
+    setSibuk(null);
+    if (r.status === 401) { masuk(); return; }
+    if (!r.ok) { alert(r.message || 'Klaim gagal. Coba lagi.'); await muat(); return; }
+    const baru = { ...p, ...r.perk };
+    setData((d) => ({
+      ...d,
+      perks: d.perks.map((x) => (x.slug === p.slug ? baru : x)),
+      me: r.domain && d.me ? { ...d.me, domain: r.domain } : d.me,
+    }));
+    if (baru.jenis === 'domain') setDialog('domain');
+    else if (baru.jenis === 'code') tampilKode(baru);
+    else if (baru.jenis === 'link' && baru.url) window.open(baru.url, '_blank', 'noopener');
+  }
+
+  function tombolPerk(p) {
+    const mati = !me || !buka;
+    const label = sibuk === p.slug ? 'Sebentar…' : null;
+    const tombol = (teks, onClick, disabled) => (
+      <button className="btn btn-outline btn-sm" type="button" onClick={onClick} disabled={disabled || sibuk === p.slug}>{label || teks}</button>
+    );
+    if (p.jenis === 'soon') return tombol('Klaim', null, true);
+    if (p.jenis === 'code') {
+      if (p.diklaim) return tombol('Lihat kode', () => tampilKode(p));
+      if (p.habis) return tombol('Klaim', null, true);
+      return tombol('Lihat kode', () => klaim(p), mati);
+    }
+    if (p.jenis === 'link') return tombol('Ambil', () => klaim(p), mati && !p.diklaim);
+    if (p.jenis === 'domain') {
+      if (p.diklaim) {
+        return me?.domain?.sisa_slot > 0 && buka
+          ? tombol('Pilih domain', () => setDialog('domain'))
+          : <a className="btn btn-outline btn-sm" href={utm('https://app.indo.domains/domains/')} target="_blank" rel="noopener">Lihat domain</a>;
+      }
+      return tombol('Klaim', () => klaim(p), mati);
+    }
+    return null;
+  }
+
+  function kartu(p) {
+    const strip = p.jenis === 'domain' && p.diklaim && me?.domain
+      ? `Sisa ${me.domain.sisa_slot} domain gratis${me.domain.sisa_slot ? ', sampai 13 Des 23.00 WIB' : ''}`
+      : p.strip;
+    return (
+      <div className="card" key={p.slug}>
+        <div className="kepala">
+          <div className="logo">{p.logo ? <img src={p.logo} alt="" /> : <span style={{ fontWeight: 600 }}>{(p.brand || '?')[0]}</span>}</div>
+          <div className="judul">
+            <h3>{p.nama}</h3>
+            {p.jenis === 'code' && p.habis && !p.diklaim && <p className="habis">Jatah sudah habis</p>}
+          </div>
+          {tombolPerk(p)}
+        </div>
+        <p className="desc">{p.deskripsi || ''}</p>
+        <div className={`strip${p.jenis === 'soon' ? ' redup' : ''}`}>{strip || ''}</div>
+      </div>
+    );
+  }
+
+  const namaAkun = me ? me.nama || me.email : '';
+  const huruf = (namaAkun.trim()[0] || '?').toUpperCase();
+
+  return (
+    <>
+      <nav className="top">
+        <div className="kiri-nav">
+          <a className="merk" href="/" aria-label="OpenIndo"><Logo className="logo-svg" label="" /></a>
+          <NavLinks aktif="pack" />
+        </div>
+        <div className="kanan">
+          <TombolTema />
+          {!me && <TombolMasuk />}
+          <div className="akun" ref={akunRef}>
+            <button className="avatar" type="button" aria-haspopup="menu" aria-expanded={menu} aria-label="Akun" onClick={() => setMenu((m) => !m)}>
+              {me?.foto
+                ? <img src={me.foto} alt="" referrerPolicy="no-referrer" style={{ width: '100%', height: '100%', borderRadius: 999, objectFit: 'cover' }} />
+                : huruf}
+            </button>
+            <div className={`menu${menu ? ' buka' : ''}`} role="menu">
+              <div className="nama"><span className="mini">{huruf}</span><span>{namaAkun}</span></div>
+              <hr />
+              <button role="menuitem" type="button" onClick={keluar}><IkonKeluar />Keluar</button>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <main>
+        <div className="hero">
+          <div className="lockup">
+            <Logo className="logo-hero" />
+            <h1>Starter Pack</h1>
+            <span className="vol">Vol. 1 · Desember 2026</span>
+          </div>
+          <p className="lead">
+            {data?.pack?.status === 'tutup'
+              ? 'Vol. 1 sudah ditutup. Terima kasih sudah ikut. Vol. berikutnya diumumkan di sini.'
+              : 'Perk dari produk lokal buat pembuat di Indonesia. Masuk sekali, klaim semuanya.'}
+          </p>
+          {!me && (
+            <div className="aksi">
+              <TombolMasuk besar />
+              <button className="why perluMasuk" type="button" onClick={() => setDialog('why')}>Kenapa?</button>
+            </div>
+          )}
+        </div>
+
+        {data ? (
+          <div className="grid">{data.perks.map(kartu)}<KartuPartner /></div>
+        ) : gagal ? (
+          <div className="grid"><div className="kosong">Daftar perk gagal dimuat. Muat ulang halaman sebentar lagi.</div><KartuPartner /></div>
+        ) : (
+          <div className="grid skeleton" aria-busy="true"><div className="card" /><div className="card" /><div className="card" /><KartuPartner /></div>
+        )}
+
+        {children}
+      </main>
+
+      <footer>
+        <span>OpenIndo Starter Pack · Vol. 1</span>
+        <nav><a href="/free/">Katalog</a><a href={utm('https://indo.domains/terms/')}>Ketentuan</a><a href={utm('https://indo.domains/privacy/')}>Privasi</a></nav>
+      </footer>
+      <div className="raksasa" aria-hidden="true"><Logo label="" /></div>
+
+      <Overlay buka={dialog === 'why'} onTutup={() => setDialog(null)} labelId="whyJudul">
+        <h2 id="whyJudul">Kenapa harus masuk?</h2>
+        <p className="sub">Supaya satu orang satu jatah. Masuk dengan akun OpenIndo (Google atau akun indo.domains), dan perk masuk ke akun itu.</p>
+      </Overlay>
+
+      <DialogDomain buka={dialog === 'domain'} onTutup={() => setDialog(null)} me={me} tutupAt={tutupAt} muatUlang={muat} />
+
+      <Overlay buka={dialog === 'kode'} onTutup={() => setDialog(null)} labelId="kodeJudul" dialogStyle={{ maxWidth: 440 }}>
+        <h2 id="kodeJudul">Kode {perkKode?.brand}</h2>
+        <p className="sub">{perkKode?.strip || ''}</p>
+        <div className="isi">
+          <div className="kode"><code className="kupon">{perkKode?.kode || '–'}</code><Salin teks={perkKode?.kode || ''} style={{ alignSelf: 'center' }} /></div>
+          {perkKode?.url && <a className="btn btn-primary btn-lg" href={utm(perkKode.url)} target="_blank" rel="noopener" style={{ marginTop: 16, display: 'flex' }}>Pakai di situsnya</a>}
+        </div>
+      </Overlay>
+    </>
+  );
+}

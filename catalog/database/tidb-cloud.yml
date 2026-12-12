@@ -1,0 +1,14 @@
+name: TiDB Cloud Starter
+url: https://www.pingcap.com/tidb-cloud-starter/
+category: database
+summary: Database terdistribusi kompatibel MySQL dengan kuota gratis per instance Starter.
+highlight: 5 GiB
+limits:
+  - Hingga 5 instance gratis per organisasi
+  - 5 GiB penyimpanan row-based
+  - 5 GiB penyimpanan columnar
+  - 50 juta Request Unit per bulan
+type: free-tier
+source: https://docs.pingcap.com/tidbcloud/select-cluster-tier/
+checked: 2026-12-12
+tags: [mysql, distributed, serverless]

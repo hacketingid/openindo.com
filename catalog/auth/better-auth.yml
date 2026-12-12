@@ -1,0 +1,15 @@
+name: Better Auth
+url: https://www.better-auth.com
+category: auth
+summary: Framework autentikasi TypeScript open source yang dipasang langsung di aplikasi sendiri.
+highlight: MIT
+limits:
+  - Lisensi MIT
+  - Plugin 2FA dan passkey
+  - Organisasi dengan tim, role, dan undangan
+  - Login sosial seperti Google, GitHub, Apple, Discord
+requires: Dijalankan di aplikasi dan database sendiri
+type: open-source
+source: https://github.com/better-auth/better-auth
+checked: 2026-12-12
+tags: [typescript, self-hosted]

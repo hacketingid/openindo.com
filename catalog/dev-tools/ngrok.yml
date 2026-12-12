@@ -1,0 +1,16 @@
+name: ngrok
+url: https://ngrok.com
+category: dev-tools
+summary: Paket Free untuk membuka layanan lokal ke internet lewat tunnel, lengkap dengan 1 domain development.
+highlight: "1 GB"
+limits:
+  - 3 endpoint online, 1 domain development
+  - 1 GB transfer data keluar
+  - 20k request HTTP/S dan 5k koneksi TCP/TLS
+  - 3 agent bersamaan, 1 pengguna
+  - Kredit $5 sekali pakai, berlaku 1 tahun
+requires: TCP butuh verifikasi kartu kredit
+type: free-tier
+source: https://ngrok.com/pricing
+checked: 2026-12-12
+tags: [tunnel, webhook]

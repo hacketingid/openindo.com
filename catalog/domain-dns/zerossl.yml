@@ -1,0 +1,12 @@
+name: ZeroSSL
+url: https://zerossl.com
+category: domain-dns
+summary: Sertifikat SSL dengan paket Free berisi beberapa sertifikat 90 hari.
+highlight: 3 sertifikat 90 hari
+limits:
+  - 3 sertifikat 90 hari
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://zerossl.com/pricing/
+checked: 2026-12-12
+tags: [ssl, tls, acme]

@@ -1,0 +1,15 @@
+name: BMKG Prakiraan Cuaca
+url: https://www.bmkg.go.id/data/prakiraan-cuaca
+category: indonesia
+summary: Data terbuka prakiraan cuaca 3 hari untuk seluruh kelurahan dan desa di Indonesia dalam format JSON.
+highlight: "60 req/menit"
+limits:
+  - Batas 60 permintaan per menit per IP
+  - Diperbarui 2 kali sehari
+  - Permintaan memakai kode wilayah tingkat IV (kelurahan/desa)
+  - Wajib mencantumkan BMKG sebagai sumber data
+type: free
+source: https://www.bmkg.go.id/data/prakiraan-cuaca
+checked: 2026-12-12
+tags: [cuaca, json, pemerintah]
+local: true

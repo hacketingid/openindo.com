@@ -1,0 +1,15 @@
+name: GitHub Pages
+url: https://pages.github.com
+category: hosting
+summary: Hosting situs statis langsung dari repository GitHub.
+highlight: "100 GB/bln"
+limits:
+  - Situs yang dipublikasikan maksimal 1 GB
+  - Batas lunak bandwidth 100 GB per bulan
+  - Batas lunak 10 build per jam (tidak berlaku untuk workflow GitHub Actions kustom)
+  - Hanya situs statis (HTML, CSS, JavaScript)
+requires: Akun GitHub
+type: free
+source: https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
+checked: 2026-12-12
+tags: [static, github]

@@ -1,0 +1,12 @@
+name: Firebase Cloud Messaging
+url: https://firebase.google.com/products/cloud-messaging
+category: mobile
+summary: Layanan push notification dari Firebase, tanpa biaya di paket Spark.
+highlight: "No-cost"
+limits:
+  - Tanpa biaya di paket Spark maupun Blaze
+  - Paket Spark tanpa metode pembayaran
+type: free
+source: https://firebase.google.com/pricing
+checked: 2026-12-12
+tags: [push-notification, firebase, android, ios]

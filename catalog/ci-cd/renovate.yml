@@ -1,0 +1,13 @@
+name: Renovate
+url: https://docs.renovatebot.com
+category: ci-cd
+summary: Bot open-source yang membuat pull request otomatis untuk memperbarui dependensi.
+highlight: "AGPL-3.0"
+limits:
+  - Lisensi AGPL-3.0-only
+  - Bisa dijalankan sendiri lewat paket npm atau image Docker
+  - Mendukung GitHub, GitLab, Bitbucket, Azure DevOps, Gitea, Forgejo, dan lainnya
+type: open-source
+source: https://docs.renovatebot.com/
+checked: 2026-12-12
+tags: [dependency, bot, automation]

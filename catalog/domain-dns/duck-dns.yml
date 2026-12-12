@@ -1,0 +1,14 @@
+name: Duck DNS
+url: https://www.duckdns.org
+category: domain-dns
+summary: Dynamic DNS gratis yang mengarahkan subdomain duckdns.org ke IP pilihanmu.
+highlight: "Dynamic DNS"
+limits:
+  - Subdomain di bawah duckdns.org
+  - Update IP lewat permintaan HTTP sederhana
+  - Mendukung record TXT
+requires: Login dengan akun Google, GitHub, Reddit, atau Twitter
+type: free
+source: https://www.duckdns.org/about.jsp
+checked: 2026-12-12
+tags: [ddns, dns]

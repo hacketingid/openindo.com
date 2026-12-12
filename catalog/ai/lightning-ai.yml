@@ -1,0 +1,15 @@
+name: Lightning AI
+url: https://lightning.ai
+category: ai
+summary: Studio cloud untuk coding dan melatih model AI, satu Studio CPU bisa jalan gratis.
+highlight: "1 Studio CPU"
+limits:
+  - Satu Studio CPU berjalan gratis dalam satu waktu
+  - Studio gratis perlu restart tiap 4 jam
+  - Pemakaian GPU dibayar sesuai pemakaian
+  - Hingga 2 kursi
+requires: Tanpa kartu kredit, nomor telepon diminta saat daftar
+type: free-tier
+source: https://lightning.ai/pricing
+checked: 2026-12-12
+tags: [gpu, notebook, studio]

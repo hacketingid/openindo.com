@@ -1,0 +1,14 @@
+name: Portal Satu Data Indonesia
+url: https://data.go.id
+category: indonesia
+summary: Portal data resmi pemerintah Indonesia berisi ratusan ribu dataset dari kementerian, lembaga, dan pemerintah daerah.
+highlight: "CSV, JSON"
+limits:
+  - Sebagian dataset terbuka, sebagian terbatas
+  - Format berkas antara lain CSV, XLSX, dan JSON
+  - Dataset sedang dalam proses kurasi
+type: free
+source: https://data.go.id/
+checked: 2026-12-12
+tags: [open-data, pemerintah, csv]
+local: true

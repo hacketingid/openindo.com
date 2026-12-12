@@ -1,0 +1,16 @@
+name: Railway
+url: https://railway.com
+category: hosting
+summary: Platform deploy app, database, dan layanan dengan trial kredit lalu paket Free berisi kredit bulanan.
+highlight: "$5 kredit/bulan"
+limits:
+  - Trial $5 kredit sekali, berlaku 30 hari
+  - Paket Free $5 kredit pemakaian per bulan
+  - Maksimal 1 vCPU dan 0,5 GB per layanan di paket Free
+  - 1 proyek dan 3 layanan di paket Free
+  - Layanan container tidur setelah 5 sampai 10 menit tanpa trafik keluar
+requires: Trial tanpa kartu kredit
+type: free-tier
+source: https://railway.com/pricing
+checked: 2026-12-12
+tags: [paas, container, database]

@@ -1,0 +1,12 @@
+name: ZAP
+url: https://www.zaproxy.org
+category: security
+summary: Pemindai keamanan aplikasi web yang gratis dan open source.
+highlight: Open source
+limits:
+  - Gratis dan open source
+  - Dijalankan sendiri di komputer atau pipeline CI
+type: open-source
+source: https://www.zaproxy.org/
+checked: 2026-12-12
+tags: [dast, web]

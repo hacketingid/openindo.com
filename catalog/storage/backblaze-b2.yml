@@ -1,0 +1,14 @@
+name: Backblaze B2
+url: https://www.backblaze.com/cloud-storage
+category: storage
+summary: Object storage kompatibel S3 dengan 10 GB pertama gratis.
+highlight: "10 GB"
+limits:
+  - 10 GB penyimpanan pertama gratis
+  - Egress gratis sampai 3x rata-rata penyimpanan bulanan
+  - Panggilan API Kelas A, B, dan C gratis
+  - 2.500 panggilan Kelas D gratis per hari
+type: free-tier
+source: https://www.backblaze.com/cloud-storage/pricing
+checked: 2026-12-12
+tags: [s3, object-storage, backup]

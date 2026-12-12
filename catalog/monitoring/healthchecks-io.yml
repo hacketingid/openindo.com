@@ -1,0 +1,12 @@
+name: Healthchecks.io
+url: https://healthchecks.io
+category: monitoring
+summary: Paket Hobbyist untuk memantau cron job dan tugas terjadwal.
+highlight: "20 job"
+limits:
+  - Pantau 20 job
+  - 100 entri log per job
+type: free-tier
+source: https://healthchecks.io/pricing/
+checked: 2026-12-12
+tags: [cron, heartbeat]

@@ -1,0 +1,13 @@
+name: Cloudflare Workers AI
+url: https://developers.cloudflare.com/workers-ai/
+category: ai
+summary: Inferensi model AI di jaringan Cloudflare dengan jatah gratis harian.
+highlight: "10.000 Neurons/hari"
+limits:
+  - 10.000 Neurons per hari
+  - Di paket Workers Free tidak ada pemakaian lebih, harus upgrade untuk menambah
+requires: Akun Cloudflare
+type: free-tier
+source: https://developers.cloudflare.com/workers-ai/platform/pricing/
+checked: 2026-12-12
+tags: [inference, llm, serverless]

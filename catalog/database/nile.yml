@@ -1,0 +1,14 @@
+name: Nile
+url: https://www.thenile.dev
+category: database
+summary: Postgres untuk aplikasi B2B multi-tenant dengan paket Free.
+highlight: 1 GB
+limits:
+  - 1 GB penyimpanan
+  - 50 juta query token
+  - 500 koneksi
+  - Jumlah database dan tenant tanpa batas
+type: free-tier
+source: https://www.thenile.dev/pricing
+checked: 2026-12-12
+tags: [postgres, multi-tenant, saas]

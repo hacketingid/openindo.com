@@ -1,0 +1,15 @@
+name: Atlassian for Startups
+url: https://www.atlassian.com/software/startups
+category: startup-credits
+summary: Edisi Premium produk Atlassian Cloud seperti Jira dan Confluence gratis 12 bulan untuk startup yang memenuhi syarat.
+highlight: "50 pengguna, 12 bulan"
+limits:
+  - Edisi Premium gratis 12 bulan untuk sampai 50 pengguna
+  - Belum menjadi pelanggan berbayar Atlassian
+  - Didanai VC atau terafiliasi akselerator/inkubator mitra
+  - "Pendanaan luar tidak lebih dari $10 juta"
+type: credits
+source: https://www.atlassian.com/software/startups
+checked: 2026-12-12
+tags: [jira, confluence, manajemen-proyek]
+local: false

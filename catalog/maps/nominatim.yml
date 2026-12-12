@@ -1,0 +1,16 @@
+name: Nominatim (API publik OSM)
+url: https://nominatim.org
+category: maps
+summary: Geocoding dan reverse geocoding dari data OpenStreetMap lewat server publik OSMF dengan kebijakan pemakaian ketat.
+highlight: "1 req/detik"
+limits:
+  - Maksimal 1 request per detik per aplikasi
+  - Wajib User-Agent atau Referer yang mengenali aplikasi
+  - Hasil wajib di-cache di sisi kamu
+  - Bulk geocoding tidak dianjurkan
+  - Wajib atribusi OpenStreetMap
+type: free
+source: https://operations.osmfoundation.org/policies/nominatim/
+checked: 2026-12-12
+tags: [geocoding, osm]
+local: false

@@ -1,0 +1,14 @@
+name: Stadia Maps
+url: https://stadiamaps.com
+category: maps
+summary: Basemap dan API lokasi dasar dengan paket Free berbasis kredit bulanan, khusus non-komersial.
+highlight: "200.000 kredit/bln"
+limits:
+  - 200.000 kredit per bulan tanpa tambahan pemakaian
+  - Basemap standar dan API dasar saja
+  - Tidak boleh untuk penggunaan komersial
+type: free-tier
+source: https://stadiamaps.com/pricing/
+checked: 2026-12-12
+tags: [basemap, tiles, geocoding]
+local: false

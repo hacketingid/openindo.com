@@ -1,0 +1,14 @@
+name: Wablas
+url: https://wablas.com
+category: mobile
+summary: WhatsApp API dari Indonesia dengan paket uji coba gratis 15 hari.
+highlight: "Trial 15 hari"
+limits:
+  - Uji coba gratis 15 hari
+  - Semua pesan dari perangkat uji coba diberi watermark
+  - Perangkat diklaim setelah verifikasi akun
+type: trial
+source: https://wablas.com/pricing
+checked: 2026-12-12
+tags: [whatsapp, notifikasi, api]
+local: true

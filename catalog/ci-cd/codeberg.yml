@@ -1,0 +1,16 @@
+name: Codeberg
+url: https://codeberg.org
+category: ci-cd
+summary: Hosting repo Git nirlaba berbasis Forgejo, gratis untuk proyek free/libre dan open-source.
+highlight: "750 MiB Git"
+limits:
+  - Ajukan permintaan dulu kalau butuh lebih dari 750 MiB penyimpanan Git
+  - Ajukan permintaan dulu kalau butuh lebih dari 1,5 GiB packages, LFS, dan lampiran
+  - Batas bawaan 100 repo per pengguna atau organisasi
+  - Konten privat sampai 100 MB untuk kontributor proyek free/libre
+  - CI lewat Woodpecker CI, akses diminta terpisah
+requires: Proyek publik berlisensi bebas
+type: free
+source: https://docs.codeberg.org/getting-started/faq/
+checked: 2026-12-12
+tags: [git, forgejo, open-source]

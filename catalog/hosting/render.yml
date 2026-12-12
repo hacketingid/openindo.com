@@ -1,0 +1,15 @@
+name: Render
+url: https://render.com
+category: hosting
+summary: Hosting web service, database, dan worker dengan instance gratis.
+highlight: "750 jam/bln"
+limits:
+  - 750 jam instance gratis per bulan per workspace
+  - Web service gratis berhenti setelah 15 menit tanpa trafik
+  - Postgres gratis kedaluwarsa 30 hari setelah dibuat
+  - 5 GB bandwidth dan 500 menit build per bulan
+requires: Tanpa metode pembayaran, layanan gratis ditangguhkan sampai akhir bulan jika bandwidth terlampaui
+type: free-tier
+source: https://render.com/docs/free
+checked: 2026-12-12
+tags: [paas, docker, nodejs]

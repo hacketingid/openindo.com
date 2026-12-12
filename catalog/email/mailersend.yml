@@ -1,0 +1,15 @@
+name: MailerSend
+url: https://www.mailersend.com
+category: email
+summary: API dan SMTP email transaksional dengan paket Free bulanan.
+highlight: 500 email/bln
+limits:
+  - 500 email per bulan
+  - 100 request API per hari
+  - 1 domain pengirim
+  - 1 kursi pengguna
+requires: Kartu kredit untuk verifikasi, tidak ditagih di paket Free
+type: free-tier
+source: https://www.mailersend.com/pricing
+checked: 2026-12-12
+tags: [smtp, api, transaksional]

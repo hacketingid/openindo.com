@@ -1,0 +1,13 @@
+name: Rollbar
+url: https://rollbar.com
+category: monitoring
+summary: Paket Free untuk error tracking dan session replay.
+highlight: "5.000 occurrence/bln"
+limits:
+  - 5.000 occurrence per bulan
+  - 1.000 replay per bulan
+  - Retensi data maksimal 30 hari
+type: free-tier
+source: https://rollbar.com/pricing/
+checked: 2026-12-12
+tags: [error-tracking]

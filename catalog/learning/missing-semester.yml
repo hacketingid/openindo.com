@@ -1,0 +1,13 @@
+name: The Missing Semester of Your CS Education
+url: https://missing.csail.mit.edu
+category: learning
+summary: Kelas MIT tentang alat kerja programmer seperti shell, editor, Git, debugging, dan agentic coding, materi dan video terbuka untuk umum.
+highlight: "CC BY-NC-SA"
+limits:
+  - Materi berlisensi CC BY-NC-SA
+  - Rekaman kuliah tersedia di YouTube
+type: free
+source: https://missing.csail.mit.edu/
+checked: 2026-12-12
+tags: [kursus, shell, git, mit]
+local: false

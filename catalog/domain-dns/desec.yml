@@ -1,0 +1,13 @@
+name: deSEC
+url: https://desec.io
+category: domain-dns
+summary: Hosting DNS gratis berbasis perangkat lunak open source, dengan DNSSEC dan API REST.
+highlight: "DNSSEC"
+limits:
+  - Gratis untuk semua pengguna
+  - Kelola record lewat API REST
+  - Jumlah domain per akun dibatasi; hubungi support kalau butuh lebih
+type: free
+source: https://desec.io/
+checked: 2026-12-12
+tags: [dns, dnssec, api]

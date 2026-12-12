@@ -1,0 +1,14 @@
+name: BMKG Data Gempa Bumi
+url: https://www.bmkg.go.id/data/gempabumi
+category: indonesia
+summary: Data terbuka gempa bumi terbaru, gempa M 5,0+, dan gempa dirasakan di seluruh Indonesia.
+highlight: "60 req/menit"
+limits:
+  - Format JSON, XML, dan gambar shakemap JPG
+  - Batas 60 permintaan per menit per IP
+  - Wajib mencantumkan BMKG sebagai sumber data
+type: free
+source: https://www.bmkg.go.id/data/gempabumi
+checked: 2026-12-12
+tags: [gempa, json, xml, pemerintah]
+local: true

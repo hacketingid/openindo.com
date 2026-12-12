@@ -1,0 +1,16 @@
+name: Neon
+url: https://neon.com
+category: database
+summary: Postgres serverless dengan paket Free.
+highlight: "1 GB/proyek"
+limits:
+  - 100 proyek
+  - 1 GB penyimpanan per proyek, total 20 GB per akun
+  - 100 CU-jam compute per proyek
+  - 10 branch per proyek
+  - 5 GB transfer jaringan publik per proyek
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://neon.com/pricing
+checked: 2026-12-12
+tags: [postgres, serverless]

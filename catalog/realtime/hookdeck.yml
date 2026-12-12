@@ -1,0 +1,15 @@
+name: Hookdeck
+url: https://hookdeck.com
+category: realtime
+summary: Gateway webhook untuk menerima, mengantrekan, dan meneruskan event dengan paket Developer gratis.
+highlight: 10.000 event/bln
+limits:
+  - 10.000 event per bulan
+  - Retensi 3 hari
+  - 5 event per detik per tujuan
+  - 1 pengguna
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://hookdeck.com/pricing
+checked: 2026-12-12
+tags: [webhook, antrean]

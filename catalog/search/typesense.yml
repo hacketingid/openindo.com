@@ -1,0 +1,12 @@
+name: Typesense
+url: https://typesense.org
+category: search
+summary: Mesin pencari open-source yang cepat dan toleran salah ketik, bisa dijalankan sendiri.
+highlight: "GPL-3.0"
+limits:
+  - Lisensi GPL-3.0
+  - Toleransi salah ketik, sinonim, dan vector search
+type: open-source
+source: https://github.com/typesense/typesense
+checked: 2026-12-12
+tags: [search, full-text, self-hosted]

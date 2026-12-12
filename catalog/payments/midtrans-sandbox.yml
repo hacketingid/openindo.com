@@ -1,0 +1,16 @@
+name: Midtrans Sandbox
+url: https://midtrans.com
+category: payments
+summary: Lingkungan sandbox gratis yang otomatis dibuat saat daftar akun, untuk uji integrasi pembayaran tanpa uang sungguhan.
+highlight: "Sandbox"
+limits:
+  - Kartu uji, e-wallet, QRIS, virtual account, gerai ritel, dan paylater lewat simulator
+  - Simulator berbasis web, deeplink aplikasi asli hanya di Production
+  - Kredensial sandbox tidak berlaku di Production
+  - Transaksi live dikenai biaya
+requires: Daftar akun Midtrans
+type: free
+source: https://docs.midtrans.com/docs/testing-payment-on-sandbox
+checked: 2026-12-12
+tags: [sandbox, qris, va, kartu, e-wallet]
+local: true

@@ -1,0 +1,16 @@
+name: Duitku Sandbox
+url: https://www.duitku.com
+category: payments
+summary: Lingkungan sandbox untuk uji API pembayaran Duitku, lengkap dengan kartu uji dan simulasi virtual account.
+highlight: "Sandbox"
+limits:
+  - Kartu kredit uji untuk transaksi 3D Secure
+  - Demo transaksi virtual account dan uji QRIS ShopeePay
+  - Kredensial sandbox berbeda dari produksi
+  - Transaksi live dikenai biaya
+requires: Daftar akun dan buat proyek di portal merchant Duitku
+type: free
+source: https://docs.duitku.com/api/en/
+checked: 2026-12-12
+tags: [sandbox, va, qris, kartu]
+local: true

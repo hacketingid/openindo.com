@@ -1,0 +1,12 @@
+name: MDN Web Docs
+url: https://developer.mozilla.org
+category: learning
+summary: Dokumentasi gratis dari Mozilla untuk HTML, CSS, JavaScript, Web API, plus materi belajar untuk pemula.
+highlight: "CC-BY-SA"
+limits:
+  - Konten berlisensi CC-BY-SA 2.5 atau versi lebih baru
+  - Contoh kode sejak 20 Agustus 2010 berstatus domain publik (CC0)
+type: free
+source: https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license
+checked: 2026-12-12
+tags: [dokumentasi, web, javascript]

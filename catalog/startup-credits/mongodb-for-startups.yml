@@ -1,0 +1,16 @@
+name: MongoDB for Startups
+url: https://www.mongodb.com/solutions/startups
+category: startup-credits
+summary: Kredit MongoDB Atlas hingga $15.000 untuk startup, besarnya tergantung tahap dan mitra investor.
+highlight: "Kredit Atlas"
+limits:
+  - Startup berusia maksimal 7 tahun, Seri B atau lebih awal
+  - Kode promo harus diaktifkan dalam 30 hari
+  - Kredit $500 berlaku 6 bulan, di atas $500 berlaku 12 bulan
+  - Hanya untuk produk MongoDB Atlas
+requires: Satu produk software, situs dan profil LinkedIn perusahaan aktif
+type: credits
+source: https://www.mongodb.com/solutions/startups
+checked: 2026-12-12
+tags: [database, mongodb]
+local: false

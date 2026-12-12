@@ -1,0 +1,14 @@
+name: Cerebras Inference
+url: https://www.cerebras.ai
+category: ai
+summary: API inferensi model dengan kredit promosi sekali di awal.
+highlight: "$5 kredit"
+limits:
+  - $5 kredit promosi, sekali saja
+  - Kredit kedaluwarsa 30 hari setelah aktivasi
+  - Akses API dan Playground berhenti saat kredit habis atau kedaluwarsa
+requires: Metode pembayaran valid untuk mendapat kredit (tidak ditagih otomatis)
+type: credits
+source: https://www.cerebras.ai/pricing
+checked: 2026-12-12
+tags: [llm, inference, api]

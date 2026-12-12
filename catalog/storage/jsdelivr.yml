@@ -1,0 +1,13 @@
+name: jsDelivr
+url: https://www.jsdelivr.com
+category: storage
+summary: CDN publik gratis untuk berkas dari paket npm dan repo GitHub open source.
+highlight: "Open source"
+limits:
+  - Untuk proyek open source
+  - Sumber berkas dari npm dan GitHub
+  - Sematkan versi paket di URL untuk produksi
+type: free
+source: https://www.jsdelivr.com/
+checked: 2026-12-12
+tags: [cdn, npm, github]

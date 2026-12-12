@@ -1,0 +1,15 @@
+name: Clerk
+url: https://clerk.com
+category: auth
+summary: Paket Hobby gratis untuk login, pendaftaran, dan manajemen pengguna siap pakai.
+highlight: "50.000 MRU"
+limits:
+  - 50.000 MRU (pengguna aktif yang kembali) per aplikasi
+  - Aplikasi tanpa batas
+  - Hingga 3 koneksi login sosial
+  - Sesi tetap 7 hari, log aplikasi disimpan 1 hari
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://clerk.com/pricing
+checked: 2026-12-12
+tags: [login, user-management, oauth]

@@ -1,0 +1,14 @@
+name: Svix
+url: https://www.svix.com
+category: realtime
+summary: Layanan pengiriman webhook untuk produk kamu dengan paket Free bulanan.
+highlight: 50.000 pesan/bln
+limits:
+  - 50.000 pesan per bulan
+  - 50 pesan per detik
+  - Retensi payload 7 hari
+requires: Tanpa kartu kredit
+type: free-tier
+source: https://www.svix.com/pricing/
+checked: 2026-12-12
+tags: [webhook]
