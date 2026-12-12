@@ -7,6 +7,8 @@ import { NavLinks } from './SiteNav';
 import Overlay from './Overlay';
 import DialogDomain from './DialogDomain';
 import TrackerPerk from './TrackerPerk';
+import Notif from './Notif';
+import { notif } from '@/lib/notif';
 import KartuBagikan from './KartuBagikan';
 import Salin from './Salin';
 import { PACK, api, simpanRef, urlMasukGoogle } from '@/lib/api';
@@ -62,6 +64,7 @@ export default function StarterPack({ children }) {
   const [perkKode, setPerkKode] = useState(null);
   const [menu, setMenu] = useState(false);
   const [sibuk, setSibuk] = useState(null);
+  const [kilau, setKilau] = useState(null);
   const akunRef = useRef(null);
 
   const me = data?.me || null;
@@ -92,6 +95,7 @@ export default function StarterPack({ children }) {
     location.reload();
   }
 
+  const jamTutup = () => new Date(tutupAt).toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Jakarta' }).replace(':', '.');
   function tampilKode(p) { setPerkKode(p); setDialog('kode'); }
 
   async function klaim(p) {
@@ -99,8 +103,14 @@ export default function StarterPack({ children }) {
     const r = await api(`/api/pack/${PACK}/perks/${encodeURIComponent(p.slug)}/claim`, { method: 'POST' });
     setSibuk(null);
     if (r.status === 401 || r.error === 'wajib_google') { masuk(); return; }
-    if (!r.ok) { alert(r.message || 'Klaim gagal. Coba lagi.'); await muat(); return; }
+    if (!r.ok) { notif({ jenis: 'gagal', judul: 'Klaim belum berhasil', isi: r.message || 'Coba lagi sebentar.' }); await muat(); return; }
     const baru = { ...p, ...r.perk };
+    setKilau(p.slug); setTimeout(() => setKilau(null), 1400);
+    if (baru.jenis === 'domain') {
+      const slot = r.domain?.sisa_slot ?? baru.slot;
+      notif({ judul: r.sudah ? 'Sudah kamu klaim' : 'Jatah domain masuk', isi: `Pilih nama sekarang, berlaku sampai ${jamTutup()} WIB`, angka: !r.sudah && slot ? `+${slot}` : null });
+    } else if (baru.jenis === 'code') notif({ judul: `Kode ${p.brand || p.nama} siap`, isi: 'Salin dan pakai di situs mereka' });
+    else notif({ judul: `${p.brand || p.nama} dibuka`, isi: 'Tautan perk terbuka di tab baru' });
     setData((d) => ({
       ...d,
       perks: d.perks.map((x) => (x.slug === p.slug ? baru : x)),
@@ -141,7 +151,7 @@ export default function StarterPack({ children }) {
       ? `Sisa ${me.domain.sisa_slot} domain gratis${me.domain.sisa_slot ? ', sampai 13 Des 23.00 WIB' : ''}`
       : p.strip;
     return (
-      <div className="card" key={p.slug}>
+      <div className={`card${kilau === p.slug ? ' kilau' : ''}`} key={p.slug}>
         <div className="kepala">
           <div className="logo">{p.logo ? <img src={p.logo} alt="" /> : <span style={{ fontWeight: 600 }}>{(p.brand || '?')[0]}</span>}</div>
           <div className="judul">
@@ -223,7 +233,7 @@ export default function StarterPack({ children }) {
           </section>
         )}
 
-        {me && buka && <TrackerPerk key={`${me.domain?.sisa_slot ?? ''}`} />}
+        {me && buka && <TrackerPerk versi={`${me.domain?.sisa_slot ?? ''}:${me.domain?.terpakai ?? ''}`} />}
 
         {me && buka && (
           <section className="tambah-jatah" aria-label="Tambah jatah domain">
@@ -246,6 +256,7 @@ export default function StarterPack({ children }) {
         <p className="sub">Supaya satu orang satu jatah. Masuk dengan akun Google, perk masuk ke akun OpenIndo kamu. Sudah punya akun indo.domains? Masuk dengan Google pakai email yang sama, akunnya tersambung otomatis.</p>
       </Overlay>
 
+      <Notif />
       <DialogDomain buka={dialog === 'domain'} onTutup={() => setDialog(null)} me={me} tutupAt={tutupAt} muatUlang={muat} />
 
       <Overlay buka={dialog === 'kode'} onTutup={() => setDialog(null)} labelId="kodeJudul" dialogStyle={{ maxWidth: 440 }}>

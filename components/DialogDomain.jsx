@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Overlay, { NamaDomain } from './Overlay';
 import Salin from './Salin';
+import { notif } from '@/lib/notif';
 import KartuBagikan from './KartuBagikan';
 import { TLD, api, urlMasukGoogle } from '@/lib/api';
 import { utm } from '@/lib/site';
@@ -94,6 +95,7 @@ export default function DialogDomain({ buka, onTutup, me, tutupAt, muatUlang }) 
       return;
     }
     setMendaftar(false); setPilihan([]);
+    notif({ judul: ok.length > 1 ? `${ok.length} domain terdaftar` : `${ok[0]} terdaftar`, isi: 'Aktif dalam hitungan menit. Atur DNS di indo.domains', angka: `−${ok.length}` });
     await muatUlang();
     setBerhasil(ok);
   }

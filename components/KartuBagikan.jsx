@@ -2,6 +2,7 @@
 import { useMemo, useState } from 'react';
 import Salin from './Salin';
 import { api } from '@/lib/api';
+import { notif } from '@/lib/notif';
 import { templateUntuk, tautanBagikan } from '@/lib/template-posting';
 
 const PLATFORM = [
@@ -47,6 +48,8 @@ export default function KartuBagikan({ me, domain, onBonus }) {
     if (!r.ok) { setStatus({ jenis: 'galat', teks: r.message || 'Gagal mengirim. Coba lagi.' }); return; }
     setUrl('');
     setStatus({ jenis: 'ok', teks: r.slot ? `Jatah kamu nambah ${r.slot}.` : 'Tautan diterima.' });
+    const label = { threads: 'Threads', x: 'X', fb: 'Facebook' }[r.platform] || 'postingan';
+    notif(r.slot ? { judul: `Bonus dari ${label} masuk`, isi: 'Terima kasih sudah bagikan OpenIndo', angka: `+${r.slot}` } : { judul: 'Tautan diterima', isi: `Bonus ${label} sudah pernah kamu ambil` });
     onBonus?.(r);
   }
 
