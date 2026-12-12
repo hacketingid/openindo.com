@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 process.chdir(ROOT); // lib/catalog.mjs membaca relatif ke cwd
 const { loadCatalog, TYPES } = await import('../lib/catalog.mjs');
+const { loadWall } = await import('../lib/wall.mjs');
 
 const SITE = 'https://openindo.com/free';
 const KOLOM = 6;
@@ -91,6 +92,18 @@ const katalog = [
   bagian.join('\n\n'),
 ].join('\n');
 
+// Dinding: foto anggota (dari GitHub) + satu kotak kosong ajakan.
+const { orang } = loadWall();
+const kotaWall = new Set(orang.map((o) => o.kota).filter(Boolean));
+const dinding = [
+  '<p align="center">',
+  ...orang.map((o) => `  <a href="https://openindo.com/@${o.user}"><img src="https://github.com/${o.user}.png?size=112" width="56" height="56" alt="${esc(o.nama)}" title="${esc(o.nama)}${o.kota ? ', ' + esc(o.kota) : ''}"></a>`),
+  `  <a href="wall/README.md"><img src=".github/assets/dinding-tambah.svg" width="56" height="56" alt="Tambah namamu"></a>`,
+  '</p>',
+  '',
+  `<p align="center"><sub>${orang.length} developer dari ${kotaWall.size} kota · <a href="https://openindo.com/wall/">lihat peta di openindo.com/wall</a></sub></p>`,
+].join('\n');
+
 function ganti(teks, nama, isi) {
   const re = new RegExp(`(<!-- ${nama}:start -->)[\\s\\S]*?(<!-- ${nama}:end -->)`);
   if (!re.test(teks)) { console.error(`Penanda <!-- ${nama}:start --> / <!-- ${nama}:end --> tidak ada di README.md`); process.exit(1); }
@@ -99,7 +112,7 @@ function ganti(teks, nama, isi) {
 
 const file = path.join(ROOT, 'README.md');
 const lama = fs.readFileSync(file, 'utf8');
-const baru = ganti(ganti(lama, 'stats', stats), 'catalog', katalog);
+const baru = ganti(ganti(ganti(lama, 'stats', stats), 'catalog', katalog), 'wall', dinding);
 
 // Pastikan semua gambar lokal yang dirujuk ada.
 const hilang = [...baru.matchAll(/src="(?!https?:)([^"]+)"/g)].map((m) => m[1]).filter((p) => !fs.existsSync(path.join(ROOT, p)));

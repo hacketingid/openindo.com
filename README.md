@@ -1,23 +1,29 @@
+<p align="center"><sub>Didukung oleh</sub></p>
 <p align="center">
-  <a href="https://openindo.com/free/">
+  <a href="https://indo.domains/?utm_source=openindo-github"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/sponsor-indo-domains-gelap.svg"><img alt="indo.domains" src=".github/assets/sponsor-indo-domains-terang.svg" height="56"></picture></a>&nbsp;&nbsp;
+  <a href="https://pulaudomain.com/?utm_source=openindo-github"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/sponsor-pulaudomain-gelap.svg"><img alt="pulaudomain" src=".github/assets/sponsor-pulaudomain-terang.svg" height="56"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://openindo.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-gelap.svg">
       <source media="(prefers-color-scheme: light)" srcset=".github/assets/banner-terang.svg">
-      <img alt="OpenIndo: free tier, kredit, dan alat gratis untuk developer" src=".github/assets/banner-terang.svg" width="100%">
+      <img alt="OpenIndo: free tier, kredit, dan alat gratis untuk developer Indonesia" src=".github/assets/banner-terang.svg" width="100%">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  Batas tiap layanan diambil dari halaman resminya dan diberi tanggal cek.<br>
-  Dirawat terbuka oleh komunitas developer Indonesia.
+  <a href="https://openindo.com/free/"><strong>Katalog</strong></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://openindo.com"><strong>Starter Pack</strong></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://openindo.com/wall/"><strong>Dinding</strong></a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#kontribusi"><strong>Kontribusi</strong></a>
 </p>
 
 <p align="center">
-  <a href="https://openindo.com/free/"><strong>Buka katalog</strong></a> ·
-  <a href="#katalog">Kategori</a> ·
-  <a href="CONTRIBUTING.md">Kontribusi</a> ·
-  <a href="https://github.com/openindo/openindo.com/issues/new?template=add-service.yml">Usulkan layanan</a>
+  <a href="https://github.com/kwkuh"><img src="https://github.com/kwkuh.png?size=48" width="20" height="20" alt="" align="center"></a>
+  <sub>Dibuat dan dirawat oleh <a href="https://github.com/kwkuh"><strong>@kwkuh</strong></a> bersama komunitas</sub>
 </p>
 
 <!-- stats:start -->
@@ -29,11 +35,26 @@
 </p>
 <!-- stats:end -->
 
-## Cara kerjanya
+OpenIndo adalah tempat developer Indonesia mencari **free tier, kredit, dan alat gratis** yang masih berlaku. Tiap batas disalin dari halaman resmi layanannya, diberi tanggal cek, dan dirawat terbuka di repo ini.
 
-- **Sumber resmi.** Tiap layanan punya tautan ke halaman harga atau dokumentasinya, plus tanggal terakhir dicek. Item yang lewat 6 bulan ditandai perlu dicek ulang.
-- **Satu berkas per layanan.** YAML pendek di `catalog/<kategori>/`, divalidasi otomatis di tiap pull request.
-- **Ada produk lokal.** Layanan buatan Indonesia ditandai, dan data serta API publik Indonesia punya kategori sendiri.
+| Bagian | Isinya |
+| :-- | :-- |
+| **[Katalog](https://openindo.com/free/)** | Ratusan layanan dalam 20 kategori, dari AI, hosting, sampai data publik Indonesia. Bisa dicari dan difilter. |
+| **[Starter Pack](https://openindo.com)** | Perk dari produk lokal. Masuk sekali dengan Google, klaim semuanya. |
+| **[Dinding](https://openindo.com/wall/)** | Peta developer Indonesia. Tiap anggota menyalakan titik kotanya dan punya profil `openindo.com/@username`. |
+
+## Dinding Developer Indonesia
+
+<!-- wall:start -->
+<p align="center">
+  <a href="https://openindo.com/@kwkuh"><img src="https://github.com/kwkuh.png?size=112" width="56" height="56" alt="Kukuh Laksana" title="Kukuh Laksana, Jakarta"></a>
+  <a href="wall/README.md"><img src=".github/assets/dinding-tambah.svg" width="56" height="56" alt="Tambah namamu"></a>
+</p>
+
+<p align="center"><sub>1 developer dari 1 kota · <a href="https://openindo.com/wall/">lihat peta di openindo.com/wall</a></sub></p>
+<!-- wall:end -->
+
+Tambah namamu dengan satu berkas kecil `wall/<username-github>.yml`, atau isi form di [openindo.com/wall](https://openindo.com/wall/) dan GitHub membuatkan pull request-nya.
 
 ## Katalog
 
@@ -549,18 +570,22 @@ Data dan API publik yang relevan untuk produk di Indonesia. [Lihat batas lengkap
 
 ## Kontribusi
 
-Ada layanan yang belum masuk, atau angkanya sudah berubah? Pilih yang paling mudah:
+Semua isi situs dibangun dari repo ini. Pilih yang paling mudah:
 
-- **Tanpa kode:** [usulkan layanan](https://github.com/openindo/openindo.com/issues/new?template=add-service.yml) atau [laporkan data basi](https://github.com/openindo/openindo.com/issues/new?template=stale-data.yml).
-- **Lewat pull request:** tambah atau ubah satu berkas di `catalog/<kategori>/<id>.yml`, lalu jalankan:
+| Mau apa | Caranya |
+| :-- | :-- |
+| Masuk Dinding | Tambah `wall/<username-github>.yml` ([format](wall/README.md)) |
+| Tambah layanan | Berkas `catalog/<kategori>/<id>.yml` ([format](CONTRIBUTING.md)), atau [usulkan lewat issue](https://github.com/openindo/openindo.com/issues/new?template=add-service.yml) |
+| Benerin data basi | Ubah berkasnya, atau [laporkan lewat issue](https://github.com/openindo/openindo.com/issues/new?template=stale-data.yml) |
 
 ```bash
 npm ci
-npm run check    # validasi semua berkas katalog
-npm run readme   # perbarui daftar di README ini (opsional)
+npm run check    # validasi katalog dan Dinding
+npm run readme   # perbarui daftar di README ini
 ```
 
-Format berkas dan aturan isi ada di [CONTRIBUTING.md](CONTRIBUTING.md).
+> [!NOTE]
+> Hadiah hanya untuk kontribusi yang diterima. Star, follow, dan fork tidak pernah diberi hadiah.
 
 ## Kontributor
 
@@ -568,9 +593,18 @@ Format berkas dan aturan isi ada di [CONTRIBUTING.md](CONTRIBUTING.md).
   <img alt="Kontributor OpenIndo" src="https://contrib.rocks/image?repo=openindo/openindo.com&max=48">
 </a>
 
+## Riwayat
+
+<a href="https://www.star-history.com/#openindo/openindo.com&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=openindo/openindo.com&type=Date&theme=dark">
+    <img alt="Riwayat star OpenIndo" src="https://api.star-history.com/svg?repos=openindo/openindo.com&type=Date" width="100%">
+  </picture>
+</a>
+
 <br>
 <br>
 
 <p align="center">
-  <sub>Dirawat komunitas developer Indonesia · <a href="https://openindo.com">openindo.com</a></sub>
+  <sub>Dibuat oleh <a href="https://github.com/kwkuh">@kwkuh</a>, dirawat bersama komunitas developer Indonesia · <a href="https://openindo.com">openindo.com</a></sub>
 </p>
