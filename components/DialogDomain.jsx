@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Overlay, { NamaDomain } from './Overlay';
 import Salin from './Salin';
-import { TLD, api, urlMasuk } from '@/lib/api';
+import { TLD, api, urlMasukGoogle } from '@/lib/api';
 import { utm } from '@/lib/site';
 
 const AGEN = {
@@ -86,7 +86,7 @@ export default function DialogDomain({ buka, onTutup, me, tutupAt, muatUlang }) 
       const r = await api('/api/domains/register', { method: 'POST', body: JSON.stringify({ domain_name: d }) });
       if (r.ok) { ok.push(d); sisa = sisa.filter((x) => x !== d); continue; }
       setMendaftar(false); setPilihan(sisa);
-      if (r.status === 401) { location.href = urlMasuk(); return; }
+      if (r.status === 401) { location.href = urlMasukGoogle(); return; }
       if (r.error === 'missing_contact') { setKontak(true); setInfo({ jenis: 'teks', teks: '' }); return; }
       setInfo({ jenis: 'galat', teks: `${d}: ${r.message || 'gagal didaftarkan.'}` });
       await muatUlang();

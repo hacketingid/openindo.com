@@ -7,17 +7,17 @@ import { NavLinks } from './SiteNav';
 import Overlay from './Overlay';
 import DialogDomain from './DialogDomain';
 import Salin from './Salin';
-import { PACK, api, simpanRef, urlMasuk } from '@/lib/api';
+import { PACK, api, simpanRef, urlMasukGoogle } from '@/lib/api';
 import { utm } from '@/lib/site';
 
 const TUTUP_AWAL = Date.parse('2026-12-13T23:00:00+07:00');
-const masuk = () => { location.href = urlMasuk(); };
+const masuk = () => { location.href = urlMasukGoogle(); };
 
 function TombolMasuk({ besar }) {
   return (
     <button className={`btn btn-primary ${besar ? 'btn-lg' : 'btn-nav'} perluMasuk`} type="button" onClick={masuk}>
       <IkonGoogle size={besar ? 16 : 14} />
-      Masuk untuk klaim
+      Masuk dengan Google
     </button>
   );
 }
@@ -80,7 +80,7 @@ export default function StarterPack({ children }) {
     setSibuk(p.slug);
     const r = await api(`/api/pack/${PACK}/perks/${encodeURIComponent(p.slug)}/claim`, { method: 'POST' });
     setSibuk(null);
-    if (r.status === 401) { masuk(); return; }
+    if (r.status === 401 || r.error === 'wajib_google') { masuk(); return; }
     if (!r.ok) { alert(r.message || 'Klaim gagal. Coba lagi.'); await muat(); return; }
     const baru = { ...p, ...r.perk };
     setData((d) => ({
@@ -112,6 +112,7 @@ export default function StarterPack({ children }) {
           ? tombol('Pilih domain', () => setDialog('domain'))
           : <a className="btn btn-outline btn-sm" href={utm('https://app.indo.domains/domains/')} target="_blank" rel="noopener">Lihat domain</a>;
       }
+      if (me && me.google === false) return tombol('Sambungkan Google', masuk, !buka);
       return tombol('Klaim', () => klaim(p), mati);
     }
     return null;
@@ -204,7 +205,7 @@ export default function StarterPack({ children }) {
 
       <Overlay buka={dialog === 'why'} onTutup={() => setDialog(null)} labelId="whyJudul">
         <h2 id="whyJudul">Kenapa harus masuk?</h2>
-        <p className="sub">Supaya satu orang satu jatah. Masuk dengan akun OpenIndo (Google atau akun indo.domains), dan perk masuk ke akun itu.</p>
+        <p className="sub">Supaya satu orang satu jatah. Masuk dengan akun Google, perk masuk ke akun OpenIndo kamu. Sudah punya akun indo.domains? Masuk dengan Google pakai email yang sama, akunnya tersambung otomatis.</p>
       </Overlay>
 
       <DialogDomain buka={dialog === 'domain'} onTutup={() => setDialog(null)} me={me} tutupAt={tutupAt} muatUlang={muat} />
