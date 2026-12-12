@@ -29,7 +29,7 @@ function useHitung(nilai) {
   return tampil;
 }
 
-export default function TrackerPerk({ versi }) {
+export default function TrackerPerk({ versi, onKlaim }) {
   const [d, setD] = useState(null);
   const [gagal, setGagal] = useState(false);
   const [naik, setNaik] = useState({});
@@ -55,14 +55,14 @@ export default function TrackerPerk({ versi }) {
     <section className="tracker" aria-label="Rincian jatah domain">
       <header className="tracker-kepala">
         <div className="tracker-sisa">
-          <p className="tracker-eyebrow">Jatah domain kamu</p>
+          <p className="tracker-eyebrow">Rincian jatah</p>
           <p className={`tracker-besar mono${Object.keys(naik).length ? ' naik' : ''}`}>{sisa}<span>sisa</span></p>
-          <p className="tracker-sub">Berlaku sampai {jam(d.sampai)} WIB hari ini. Yang belum dipakai hangus.</p>
+          <p className="tracker-sub">Total yang belum dipakai. Berlaku sampai {jam(d.sampai)} WIB.</p>
         </div>
         <dl className="tracker-angka">
           <div><dt>Diperoleh</dt><dd className="mono">{diperoleh}</dd></div>
           <div><dt>Terpakai</dt><dd className="mono">{d.terpakai}</dd></div>
-          <div><dt title="Cara yang belum diambil">Belum diambil</dt><dd className="mono">{tersisa}</dd></div>
+          <div><dt>Cara tersisa</dt><dd className="mono">{tersisa}</dd></div>
         </dl>
       </header>
       <ul className="tracker-daftar">
@@ -79,7 +79,7 @@ export default function TrackerPerk({ versi }) {
               <span className="tracker-nilai mono">{angka}</span>
               <span className="tracker-aksi">
                 {penuh ? <span className="tracker-chip">Selesai</span>
-                  : i.kunci === 'pack' ? <a className="tracker-pil" href="#">Klaim</a>
+                  : i.kunci === 'pack' ? <button className="tracker-pil" type="button" onClick={onKlaim}>Klaim</button>
                   : <a className="tracker-pil" href={i.url}>{i.github ? 'Kontribusi' : 'Kerjakan'}</a>}
               </span>
             </li>

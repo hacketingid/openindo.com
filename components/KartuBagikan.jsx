@@ -1,15 +1,16 @@
 'use client';
 import { useMemo, useState } from 'react';
 import Salin from './Salin';
+import { IkonSosmed } from './IkonSosmed';
 import { api } from '@/lib/api';
 import { notif } from '@/lib/notif';
 import { templateUntuk, tautanBagikan } from '@/lib/template-posting';
 
 const PLATFORM = [
-  ['threads', 'Threads'],
-  ['x', 'X'],
-  ['fb', 'Facebook'],
-  ['wa', 'WhatsApp'],
+  ['threads', 'Threads', 'threads'],
+  ['x', 'X', 'x'],
+  ['fb', 'Facebook', 'facebook'],
+  ['wa', 'WhatsApp', 'whatsapp'],
 ];
 // Tautan postingan yang diterima untuk bonus (WhatsApp tidak punya tautan postingan publik).
 const POLA = {
@@ -62,8 +63,8 @@ export default function KartuBagikan({ me, domain, onBonus }) {
       <textarea className="bagikan-teks" value={isi} onChange={(e) => setTeks(e.target.value)} rows={6} aria-label="Teks postingan" />
       <div className="bagikan-aksi">
         <Salin teks={isi} />
-        {PLATFORM.map(([k, label]) => (
-          <button key={k} className="btn btn-outline btn-sm" type="button" onClick={() => bagikan(k)}>{label}</button>
+        {PLATFORM.map(([k, label, ikon]) => (
+          <button key={k} className="btn btn-outline btn-sm tombol-sosmed" type="button" onClick={() => bagikan(k)}><IkonSosmed nama={ikon} ukuran={18} />{label}</button>
         ))}
       </div>
       <p className="bagikan-catatan">Teks bisa kamu ubah sesukamu. Tiap orang dapat pilihan tulisan yang berbeda.</p>

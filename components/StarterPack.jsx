@@ -56,6 +56,62 @@ function KartuGithub() {
   );
 }
 
+// Hitung mundur ke jam tutup, diperbarui tiap menit.
+function useSisaWaktu(sampai) {
+  const [now, setNow] = useState(() => Date.now());
+  useEffect(() => { const t = setInterval(() => setNow(Date.now()), 30000); return () => clearInterval(t); }, []);
+  const ms = Math.max(0, sampai - now); const j = Math.floor(ms / 3600000); const m = Math.floor((ms % 3600000) / 60000);
+  return ms <= 0 ? 'sudah tutup' : j ? `${j} jam ${m} menit lagi` : `${m} menit lagi`;
+}
+
+// Dashboard user yang sudah masuk: tiga langkah berurutan, langkah yang sedang berjalan ditonjolkan.
+function PanelLangkah({ me, perkDomain, buka, tutupAt, jamTutup, onKlaim, onPilih, sibuk }) {
+  const sisaWaktu = useSisaWaktu(tutupAt);
+  const diklaim = !!perkDomain?.diklaim;
+  const sisa = me?.domain?.sisa_slot ?? 0;
+  const terpakai = me?.domain?.terpakai ?? 0;
+  const selesai2 = diklaim && sisa === 0 && terpakai > 0;
+  const aktif = !diklaim ? 1 : sisa > 0 ? 2 : 3;
+  const langkah = [
+    {
+      no: 1, judul: 'Klaim jatah domain', ok: diklaim,
+      isi: diklaim ? `${perkDomain.slot || 3} domain gratis masuk ke akunmu` : `${perkDomain?.slot || 3} domain .my.id, .web.id, atau .biz.id gratis tahun pertama`,
+      aksi: diklaim ? null : <button className="btn btn-primary btn-sm" type="button" onClick={onKlaim} disabled={!buka || sibuk}>{sibuk ? 'Sebentar…' : 'Klaim sekarang'}</button>,
+    },
+    {
+      no: 2, judul: 'Pilih nama domain', ok: selesai2,
+      isi: !diklaim ? 'Terbuka setelah jatah diklaim' : sisa > 0 ? `Masih ada ${sisa} domain yang bisa kamu daftarkan` : terpakai ? `${terpakai} domain sudah terdaftar atas namamu` : 'Jatah sudah habis',
+      aksi: diklaim && sisa > 0 ? <button className="btn btn-primary btn-sm" type="button" onClick={onPilih} disabled={!buka}>Pilih domain</button>
+        : terpakai ? <a className="btn btn-outline btn-sm" href="https://app.indo.domains/domains/" target="_blank" rel="noopener">Kelola domain</a> : null,
+    },
+    {
+      no: 3, judul: 'Tambah jatah', ok: false,
+      isi: 'Bagikan di sosmed, ajak teman, atau kontribusi di GitHub',
+      aksi: <a className={`btn btn-sm ${aktif === 3 ? 'btn-primary' : 'btn-outline'}`} href="#tambah">Lihat caranya</a>,
+    },
+  ];
+  return (
+    <section className="langkah" aria-label="Langkah Starter Pack">
+      <header className="langkah-kepala">
+        <div>
+          <h1>Starter Pack kamu</h1>
+          <p>{buka ? <>Tutup {jamTutup()} WIB, <b>{sisaWaktu}</b>. Domain yang belum dipilih hangus.</> : 'Vol. 1 sudah ditutup. Domain yang sudah terdaftar tetap milikmu.'}</p>
+        </div>
+        <div className="langkah-sisa"><b className="mono">{sisa}</b><span>domain siap dipilih</span></div>
+      </header>
+      <ol className="langkah-daftar">
+        {langkah.map((l) => (
+          <li key={l.no} className={`${l.ok ? 'ok' : ''}${aktif === l.no && buka ? ' aktif' : ''}`}>
+            <span className="langkah-no mono" aria-hidden="true">{l.ok ? '✓' : l.no}</span>
+            <span className="langkah-teks"><b>{l.judul}</b><span>{l.isi}</span></span>
+            <span className="langkah-aksi">{l.ok ? <span className="langkah-selesai">Selesai</span> : l.aksi}</span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
+
 /** Seluruh bagian halaman yang bergantung pada sesi dan data pack. `children` = konten statis di bawah kartu (FAQ). */
 export default function StarterPack({ children }) {
   const [data, setData] = useState(null);
@@ -70,6 +126,7 @@ export default function StarterPack({ children }) {
   const me = data?.me || null;
   const buka = data?.pack?.status === 'buka';
   const tutupAt = data?.pack?.tutup_at || TUTUP_AWAL;
+  const perkDomain = data?.perks?.find((p) => p.jenis === 'domain') || null;
 
   const muat = useCallback(async () => {
     const r = await api(`/api/pack/${PACK}`);
@@ -195,7 +252,11 @@ export default function StarterPack({ children }) {
       </nav>
 
       <main>
-        <div className="hero">
+        {me && data && (
+          <PanelLangkah me={me} perkDomain={perkDomain} buka={buka} tutupAt={tutupAt} jamTutup={jamTutup}
+            onKlaim={() => perkDomain && klaim(perkDomain)} onPilih={() => setDialog('domain')} sibuk={!!perkDomain && sibuk === perkDomain.slug} />
+        )}
+        {!me && <div className="hero">
           <div className="lockup">
             <Logo className="logo-hero" />
             <h1>Starter Pack</h1>
@@ -212,14 +273,16 @@ export default function StarterPack({ children }) {
               <button className="why perluMasuk" type="button" onClick={() => setDialog('why')}>Kenapa?</button>
             </div>
           )}
-        </div>
+        </div>}
 
-        {data ? (
+        {!me && (
+          data ? (
           <div className="grid">{data.perks.map(kartu)}<KartuPartner /></div>
         ) : gagal ? (
           <div className="grid"><div className="kosong">Daftar perk gagal dimuat. Muat ulang halaman sebentar lagi.</div><KartuPartner /></div>
         ) : (
           <div className="grid skeleton" aria-busy="true"><div className="card" /><div className="card" /><div className="card" /><KartuPartner /></div>
+        )
         )}
 
         {!me && data && (
@@ -233,6 +296,18 @@ export default function StarterPack({ children }) {
           </section>
         )}
 
+        {me && buka && (
+          <div id="tambah" className="tambah-blok">
+            <h2 className="blok-judul">Tambah jatah domain</h2>
+            <p className="blok-sub">Tiap cara di bawah menambah jatah sampai {jamTutup()} WIB. Angka di kanan menunjukkan berapa domain yang kamu dapat.</p>
+            <TrackerPerk versi={`${me.domain?.sisa_slot ?? ''}:${me.domain?.terpakai ?? ''}`} onKlaim={() => perkDomain && klaim(perkDomain)} />
+            <section className="tambah-jatah" id="bagikan" aria-label="Bagikan">
+              <KartuBagikan me={me} onBonus={muat} />
+              <KartuGithub />
+            </section>
+          </div>
+        )}
+
         {me && (
           <a className="ka-ajak" href="/card/">
             <span><b>Kartu anggota OpenIndo kamu sudah jadi</b><small>Nomor join, kotamu di peta, siap dibagikan ke sosmed</small></span>
@@ -240,13 +315,11 @@ export default function StarterPack({ children }) {
           </a>
         )}
 
-        {me && buka && <TrackerPerk versi={`${me.domain?.sisa_slot ?? ''}:${me.domain?.terpakai ?? ''}`} />}
-
-        {me && buka && (
-          <section className="tambah-jatah" id="bagikan" aria-label="Tambah jatah domain">
-            <KartuBagikan me={me} onBonus={muat} />
-            <KartuGithub />
-          </section>
+        {me && data && (
+          <>
+            <h2 className="blok-judul">Perk dari produk lokal</h2>
+            <div className="grid">{data.perks.map(kartu)}<KartuPartner /></div>
+          </>
         )}
 
         {children}

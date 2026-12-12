@@ -4,6 +4,7 @@ import { api, AUTH } from '@/lib/api';
 import { REPO } from '@/lib/site';
 import { KOTA } from '@/lib/kota.mjs';
 import PETA from '@/lib/peta-titik.json';
+import { IkonSosmed } from './IkonSosmed';
 import { LOGO } from '@/lib/logo-path';
 import { notif } from '@/lib/notif';
 import Notif from './Notif';
@@ -277,7 +278,7 @@ export default function KartuAnggota() {
             <button type="button" className="btn btn-outline btn-lg" onClick={unduh} disabled={sibuk || status !== 'siap'}>Unduh gambar</button>
           </div>
           <div className="ka-sosmed">
-            {Object.entries(tautan).map(([k, u]) => <a key={k} href={u} target="_blank" rel="noopener" onClick={() => { if (k !== 'Facebook') return; navigator.clipboard?.writeText(teks); }}>{k}</a>)}
+            {Object.entries(tautan).map(([k, u]) => <a key={k} className="tombol-sosmed" href={u} target="_blank" rel="noopener" onClick={() => { if (k !== 'Facebook') return; navigator.clipboard?.writeText(teks); }}><IkonSosmed nama={k === 'X' ? 'x' : k.toLowerCase()} ukuran={18} />{k}</a>)}
           </div>
           <p className="ka-catatan">Unggah gambarnya bersama tulisan. Setelah diposting, tempel tautan postinganmu di <a href="/#bagikan">Starter Pack</a> untuk bonus +1 domain per platform sampai 22.45 WIB.</p>
         </div>

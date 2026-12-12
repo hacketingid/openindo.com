@@ -501,3 +501,44 @@ main.kat{max-width:1120px}
 .ka-ajak>span:first-child{display:flex;flex-direction:column;gap:2px}
 .ka-ajak b{font-size:15px;font-weight:600}
 .ka-ajak small{font-size:13px;color:rgba(255,255,255,.6)}
+
+/* tombol sosmed dengan logo asli */
+.tombol-sosmed{display:inline-flex;align-items:center;gap:8px}
+.tombol-sosmed svg{flex:none;border-radius:5px}
+
+/* dashboard Starter Pack untuk yang sudah masuk (13 Des 2026) */
+.langkah{border:1px solid var(--border);border-radius:16px;background:var(--card,var(--bg));padding:28px;margin:32px 0 24px}
+.langkah-kepala{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:24px}
+.langkah-kepala h1{font-size:32px;line-height:40px;font-weight:600;letter-spacing:-.02em;margin:0 0 8px}
+.langkah-kepala p{margin:0;color:var(--muted-fg);font-size:14px;line-height:20px}
+.langkah-kepala p b{color:var(--fg);font-weight:500}
+.langkah-sisa{text-align:right;flex:none}
+.langkah-sisa b{display:block;font-size:48px;line-height:48px;font-weight:600;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.langkah-sisa span{font-size:13px;color:var(--muted-fg)}
+.langkah-daftar{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.langkah-daftar li{display:flex;flex-direction:column;gap:12px;padding:20px;border:1px solid var(--border);border-radius:12px;min-height:168px;transition:border-color .15s,background-color .15s}
+.langkah-daftar li.aktif{border-color:var(--fg);box-shadow:0 0 0 1px var(--fg)}
+.langkah-daftar li.ok{background:var(--muted,rgba(127,127,127,.06))}
+.langkah-no{width:28px;height:28px;border-radius:999px;display:grid;place-items:center;font-size:13px;font-weight:600;border:1px solid var(--border);color:var(--muted-fg)}
+.langkah-daftar li.aktif .langkah-no{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.langkah-daftar li.ok .langkah-no{background:#16a34a;color:#fff;border-color:#16a34a}
+.langkah-teks{display:flex;flex-direction:column;gap:4px;flex:1}
+.langkah-teks b{font-size:15px;line-height:20px;font-weight:600}
+.langkah-teks span{font-size:13px;line-height:18px;color:var(--muted-fg)}
+.langkah-aksi .btn{width:100%}
+.langkah-selesai{font-size:13px;font-weight:500;color:#16a34a}
+.blok-judul{font-size:20px;line-height:28px;font-weight:600;letter-spacing:-.01em;margin:40px 0 4px}
+.blok-sub{font-size:14px;line-height:20px;color:var(--muted-fg);margin:0 0 16px}
+.tambah-blok .tracker{margin-top:0}
+button.tracker-pil{font:inherit;font-size:13px;border:0;cursor:pointer}
+@media (max-width:720px){
+  .langkah{padding:20px}
+  .langkah-kepala{flex-direction:column;align-items:flex-start;gap:16px}
+  .langkah-kepala h1{font-size:26px;line-height:32px}
+  .langkah-sisa{text-align:left}
+  .langkah-daftar{grid-template-columns:1fr}
+  .langkah-daftar li{min-height:0;display:grid;grid-template-columns:28px 1fr;column-gap:12px;row-gap:12px}
+  .langkah-aksi{grid-column:2}
+}
+.tambah-blok .tracker-sisa{display:none}
+.tambah-blok .tracker-kepala{justify-content:flex-start}
