@@ -11,6 +11,7 @@ export default function sitemap() {
     { url: `${base}/`, changeFrequency: 'weekly', priority: 1 },
     { url: `${base}/free/`, changeFrequency: 'weekly', priority: 0.9 },
     { url: `${base}/wall/`, changeFrequency: 'daily', priority: 0.8 },
+    { url: `${base}/open-source/`, changeFrequency: 'daily', priority: 0.8 },
     ...loadWall().orang.map((o) => ({ url: `${base}/@${o.user}`, changeFrequency: 'monthly', priority: 0.5 })),
     ...kat.map((c) => ({ url: `${base}/free/${c.slug}/`, changeFrequency: 'weekly', priority: 0.7 })),
   ];

@@ -6,6 +6,7 @@ import TombolTema from './TombolTema';
 import { NavLinks } from './SiteNav';
 import Overlay from './Overlay';
 import DialogDomain from './DialogDomain';
+import KartuBagikan from './KartuBagikan';
 import Salin from './Salin';
 import { PACK, api, simpanRef, urlMasukGoogle } from '@/lib/api';
 import { utm } from '@/lib/site';
@@ -32,6 +33,22 @@ function KartuPartner() {
       </div>
       <p className="desc">Punya produk buat pembuat di Indonesia? Taruh kredit, masa gratis, atau potongan harga di Vol. 1.</p>
       <div className="strip redup">Slot partner</div>
+    </div>
+  );
+}
+
+// Cara kontribusi + bonusnya hari ini. Bonus diberikan saat PR diterima (kode ajakan di berkasnya).
+function KartuGithub() {
+  return (
+    <div className="kartu-github">
+      <p className="label">Bangun bareng di GitHub</p>
+      <p className="sub">Semua isi OpenIndo dirawat terbuka. Kontribusi yang diterima ikut menambah jatah domain kamu.</p>
+      <ul>
+        <li><a href="/wall/">Masuk Dinding Developer</a><b>+5</b></li>
+        <li><a href="/free/">Tambah layanan ke katalog</a><b>+2</b></li>
+        <li><a href="/open-source/">Tambah repo open source Indonesia</a><b>+1</b></li>
+      </ul>
+      <a className="btn btn-primary btn-sm" href="https://github.com/openindo/openindo.com" target="_blank" rel="noopener">Buka repo di GitHub</a>
     </div>
   );
 }
@@ -192,6 +209,24 @@ export default function StarterPack({ children }) {
           <div className="grid"><div className="kosong">Daftar perk gagal dimuat. Muat ulang halaman sebentar lagi.</div><KartuPartner /></div>
         ) : (
           <div className="grid skeleton" aria-busy="true"><div className="card" /><div className="card" /><div className="card" /><KartuPartner /></div>
+        )}
+
+        {!me && data && (
+          <section className="tambah-jatah" aria-label="Masuk dan kontribusi">
+            <div className="kartu-tamu">
+              <p className="label">Masuk, ikut kontribusi, kumpulkan perk</p>
+              <p className="sub">Tiap kontribusi ke OpenIndo dicatat di akunmu. Hari ini hadiahnya domain. Saat Starter Pack dibuka lagi, perknya beda lagi dari produk lokal lain.</p>
+              <TombolMasuk besar />
+            </div>
+            <KartuGithub />
+          </section>
+        )}
+
+        {me && buka && (
+          <section className="tambah-jatah" aria-label="Tambah jatah domain">
+            <KartuBagikan me={me} onBonus={muat} />
+            <KartuGithub />
+          </section>
         )}
 
         {children}

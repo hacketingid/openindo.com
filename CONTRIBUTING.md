@@ -9,11 +9,17 @@ Satu layanan = satu berkas YAML.
 
 ## Bonus kontributor
 
-Selama Starter Pack Vol. 1 berjalan (sampai 13 Des 2026 23.00 WIB), tiap layanan baru yang **diterima** dapat bonus 1 domain gratis .my.id, .web.id, atau .biz.id, maksimal 3 per akun.
+Kontribusi yang **diterima** dapat perk. Hari ini (13 Des 2026, sampai 22.45 WIB) perknya domain .my.id, .web.id, atau .biz.id:
 
-- Tulis kode ajakan OpenIndo kamu di issue atau PR. Kodenya ada di tautan ajakan `openindo.com/?ref=KODE`, sesudah masuk dengan Google dan klaim domain di [openindo.com](https://openindo.com).
+| Kontribusi | Bonus |
+| :-- | :-- |
+| Masuk [Dinding](wall/README.md) | 5 domain |
+| Layanan baru di katalog | 2 domain per layanan, maks 4 |
+| Repo [open source Indonesia](open-source/README.md) | 1 domain per repo |
+
+- Tulis kode ajakan OpenIndo kamu di berkas (kolom `code`) atau di deskripsi PR. Kodenya ada sesudah masuk dengan Google di [openindo.com](https://openindo.com).
 - Yang dinilai isi, bukan jumlah: sumber resmi, belum ada di katalog, tanpa tautan afiliasi. Usulan yang tidak memenuhi syarat ditutup tanpa bonus.
-- Maintainer yang menggabungkan layanan yang diterima ke katalog, jadi kamu cukup isi form.
+- Saat Starter Pack dibuka lagi, perknya bisa berbeda. Star, follow, dan fork tidak pernah diberi hadiah.
 
 ## Alur singkat
 

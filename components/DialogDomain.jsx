@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Overlay, { NamaDomain } from './Overlay';
 import Salin from './Salin';
+import KartuBagikan from './KartuBagikan';
 import { TLD, api, urlMasukGoogle } from '@/lib/api';
 import { utm } from '@/lib/site';
 
@@ -40,7 +41,6 @@ export default function DialogDomain({ buka, onTutup, me, tutupAt, muatUlang }) 
 
   const jatah = me?.domain?.sisa_slot || 0;
   const selesai = berhasil.length > 0;
-  const refLink = me?.ref ? `openindo.com/?ref=${me.ref}` : '–';
 
   useEffect(() => {
     if (!buka) return;
@@ -110,7 +110,6 @@ export default function DialogDomain({ buka, onTutup, me, tutupAt, muatUlang }) 
     daftarkan();
   }
 
-  const teksBagi = encodeURIComponent(`Aku baru ambil ${berhasil[0] || ''} gratis dari OpenIndo Starter Pack. Kamu juga bisa: https://${refLink}`);
 
   return (
     <Overlay buka={buka} onTutup={onTutup} labelId="domJudul" dialogClass={selesai ? 'selesai' : ''}>
@@ -182,12 +181,7 @@ export default function DialogDomain({ buka, onTutup, me, tutupAt, muatUlang }) 
           Domainnya sudah ada di <a href={utm('https://app.indo.domains/domains/')} target="_blank" rel="noopener" style={{ color: 'var(--fg)' }}>dashboard indo.domains</a>. DNS aktif dalam beberapa menit.
         </p>
         <ul>{berhasil.map((d) => <li key={d}><NamaDomain d={d} /><span>Terdaftar</span></li>)}</ul>
-        <p className="label">Ajak teman, jatah kamu nambah 3</p>
-        <div className="kode"><code>{refLink}</code><Salin teks={refLink} /></div>
-        <div className="bagi">
-          <a className="btn btn-outline" href={`https://wa.me/?text=${teksBagi}`} target="_blank" rel="noopener">WhatsApp</a>
-          <a className="btn btn-outline" href={`https://x.com/intent/post?text=${teksBagi}`} target="_blank" rel="noopener">X</a>
-        </div>
+        <KartuBagikan me={me} domain={berhasil[0]} onBonus={muatUlang} />
       </div>
     </Overlay>
   );

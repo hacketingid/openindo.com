@@ -42,6 +42,7 @@ OpenIndo adalah tempat developer Indonesia mencari **free tier, kredit, dan alat
 | **[Katalog](https://openindo.com/free/)** | Ratusan layanan dalam 20 kategori, dari AI, hosting, sampai data publik Indonesia. Bisa dicari dan difilter. |
 | **[Starter Pack](https://openindo.com)** | Perk dari produk lokal. Masuk sekali dengan Google, klaim semuanya. |
 | **[Dinding](https://openindo.com/wall/)** | Peta developer Indonesia. Tiap anggota menyalakan titik kotanya dan punya profil `openindo.com/@username`. |
+| **[Open Source](https://openindo.com/open-source/)** | Library, alat, dan data terbuka buatan developer Indonesia. |
 
 ## Dinding Developer Indonesia
 
@@ -576,11 +577,12 @@ Semua isi situs dibangun dari repo ini. Pilih yang paling mudah:
 | :-- | :-- |
 | Masuk Dinding | Tambah `wall/<username-github>.yml` ([format](wall/README.md)) |
 | Tambah layanan | Berkas `catalog/<kategori>/<id>.yml` ([format](CONTRIBUTING.md)), atau [usulkan lewat issue](https://github.com/openindo/openindo.com/issues/new?template=add-service.yml) |
+| Tambah repo open source Indonesia | Berkas `open-source/<owner>--<repo>.yml` ([format](open-source/README.md)), atau isi form di [openindo.com/open-source](https://openindo.com/open-source/) |
 | Benerin data basi | Ubah berkasnya, atau [laporkan lewat issue](https://github.com/openindo/openindo.com/issues/new?template=stale-data.yml) |
 
 ```bash
 npm ci
-npm run check    # validasi katalog dan Dinding
+npm run check    # validasi katalog, Dinding, dan open source
 npm run readme   # perbarui daftar di README ini
 ```
 

@@ -338,3 +338,52 @@ main.kat{max-width:1120px}
 .pf-tgl{font-size:12px;color:var(--muted-fg)}
 .pf-klaim li.pf-klaim-muat{background:var(--muted);border-color:transparent}
 .pf-kosong a{color:var(--fg)}
+
+/* kampanye bagikan + GitHub (13 Des 2026) */
+.bagikan{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.bagikan-kepala{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.bagikan-teks{width:100%;resize:vertical;border:1px solid var(--border);border-radius:8px;background:var(--muted);color:var(--fg);padding:12px;font:400 14px/20px inherit;font-family:inherit}
+.bagikan-teks:focus{outline:none;box-shadow:0 0 0 1px #52525b}
+.bagikan-aksi{display:flex;flex-wrap:wrap;gap:8px}
+.bagikan-form{display:flex;gap:8px;margin-top:8px}
+.bagikan-catatan{margin:0;font-size:12px;line-height:16px;color:var(--muted-fg)}
+.bagikan-status{margin:0;font-size:13px}
+.bagikan-status.ok{color:var(--ok)}.bagikan-status.galat{color:var(--bad)}
+.tambah-jatah{display:grid;grid-template-columns:3fr 2fr;gap:16px;margin-top:16px}
+.tambah-jatah>.bagikan,.kartu-github{margin:0;border:1px solid var(--border);border-radius:16px;padding:24px}
+.kartu-github .sub{margin:0 0 16px;font-size:14px;line-height:20px;color:var(--muted-fg)}
+.kartu-github ul{list-style:none;margin:0 0 16px;padding:0;border:1px solid var(--border);border-radius:8px}
+.kartu-github li{display:flex;justify-content:space-between;align-items:center;height:40px;padding:0 12px;border-bottom:1px solid var(--border);font-size:14px}
+.kartu-github li:last-child{border-bottom:0}
+.kartu-github li b{font:500 13px var(--mono);color:var(--ok)}
+@media (max-width:720px){.tambah-jatah{grid-template-columns:1fr}}
+
+/* open source Indonesia (13 Des 2026) */
+.os-saring{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin:0 0 16px}
+.os-saring .input{flex:0 1 320px}
+.os-topik{display:flex;flex-wrap:wrap;gap:4px}
+.os-topik button{height:32px;padding:0 12px;border:0;border-radius:8px;background:none;color:var(--muted-fg);font:400 14px var(--font);cursor:pointer;transition:background-color .15s,color .15s}
+.os-topik button:hover{color:var(--fg)}
+.os-topik button[aria-selected=true]{background:var(--muted);color:var(--fg)}
+.os-daftar{list-style:none;margin:0;padding:0;border-top:1px solid var(--border)}
+.os-daftar li{border-bottom:1px solid var(--border)}
+.os-daftar a{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:16px;align-items:center;padding:16px 8px;margin:0 -8px;border-radius:8px;color:var(--fg);text-decoration:none;transition:background-color .15s}
+.os-daftar a:hover{background:var(--muted)}
+.os-daftar img,.os-inisial{width:40px;height:40px;border-radius:8px;object-fit:cover;background:var(--muted)}
+.os-inisial{display:grid;place-items:center;font:500 15px var(--font);color:var(--muted-fg)}
+.os-isi{display:flex;flex-direction:column;gap:2px;min-width:0}
+.os-nama{font-size:15px;line-height:20px;font-weight:500}
+.os-owner{color:var(--muted-fg);font-weight:400}
+.os-ringkas{font-size:14px;line-height:20px;color:var(--muted-fg)}
+.os-meta{display:flex;flex-direction:column;align-items:flex-end;gap:2px;font-size:12px;line-height:16px;color:var(--muted-fg);font-variant-numeric:tabular-nums;white-space:nowrap}
+.os-meta span:first-child{color:var(--fg);font-size:13px}
+.os-kosong{padding:24px 0;color:var(--muted-fg);font-size:14px}
+.os-kosong button{border:0;background:none;color:var(--fg);text-decoration:underline;cursor:pointer;font:inherit}
+.dw-form select{display:block;width:100%;margin-top:4px;height:36px;border:1px solid var(--border);border-radius:6px;background:transparent;color:var(--fg);padding:0 8px;font:400 14px var(--font)}
+@media (max-width:640px){.os-daftar a{grid-template-columns:32px minmax(0,1fr)}.os-meta{grid-column:2;flex-direction:row;gap:12px;align-items:center}.os-daftar img,.os-inisial{width:32px;height:32px}}
+.kartu-tamu{border:1px solid var(--border);border-radius:16px;padding:24px;display:flex;flex-direction:column;align-items:flex-start}
+.kartu-tamu .sub{margin:0 0 20px;font-size:14px;line-height:20px;color:var(--muted-fg)}
+.kartu-github li a{color:var(--fg);text-decoration:none}
+.kartu-github li a:hover{text-decoration:underline}
+.os-masuk{margin:-24px 0 32px;font-size:13px;line-height:20px;color:var(--muted-fg)}
+.os-masuk a{color:var(--fg)}

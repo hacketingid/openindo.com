@@ -6,3 +6,4 @@ DEPLOY.local.md
 .env*
 public/avatars/
 lib/wall-joined.json
+lib/open-source-meta.json
