@@ -233,10 +233,17 @@ export default function StarterPack({ children }) {
           </section>
         )}
 
+        {me && (
+          <a className="ka-ajak" href="/card/">
+            <span><b>Kartu anggota OpenIndo kamu sudah jadi</b><small>Nomor join, kotamu di peta, siap dibagikan ke sosmed</small></span>
+            <span className="tracker-pil">Lihat kartu</span>
+          </a>
+        )}
+
         {me && buka && <TrackerPerk versi={`${me.domain?.sisa_slot ?? ''}:${me.domain?.terpakai ?? ''}`} />}
 
         {me && buka && (
-          <section className="tambah-jatah" aria-label="Tambah jatah domain">
+          <section className="tambah-jatah" id="bagikan" aria-label="Tambah jatah domain">
             <KartuBagikan me={me} onBonus={muat} />
             <KartuGithub />
           </section>
