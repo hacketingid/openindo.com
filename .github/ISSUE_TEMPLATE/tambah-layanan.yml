@@ -83,6 +83,12 @@ body:
       placeholder: https://contoh.com/pricing
     validations:
       required: true
+  - type: input
+    id: kode
+    attributes:
+      label: Kode ajakan OpenIndo
+      description: Opsional. Layanan yang diterima dapat bonus 1 domain gratis, maksimal 3 per akun, selama Starter Pack Vol. 1 berjalan (sampai 13 Des 2026 23.00 WIB). Kodenya ada di tautan ajakan kamu, openindo.com/?ref=KODE, sesudah masuk dengan Google dan klaim domain di openindo.com.
+      placeholder: ABC123
   - type: checkboxes
     id: confirm
     attributes:
@@ -91,5 +97,7 @@ body:
         - label: Layanan ini belum ada di openindo.com/free.
           required: true
         - label: Info diambil dari halaman resmi dan tidak berisi tautan afiliasi.
+          required: true
+        - label: Satu issue untuk satu layanan.
           required: true
         - label: Ini produk Indonesia.

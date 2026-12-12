@@ -7,6 +7,14 @@ Satu layanan = satu berkas YAML.
 > Tidak sempat bikin pull request? [Usulkan layanan](https://github.com/openindo/openindo.com/issues/new?template=tambah-layanan.yml)
 > atau [laporkan data basi](https://github.com/openindo/openindo.com/issues/new?template=data-basi.yml) lewat issue.
 
+## Bonus kontributor
+
+Selama Starter Pack Vol. 1 berjalan (sampai 13 Des 2026 23.00 WIB), tiap layanan baru yang **diterima** dapat bonus 1 domain gratis .my.id, .web.id, atau .biz.id, maksimal 3 per akun.
+
+- Tulis kode ajakan OpenIndo kamu di issue atau PR. Kodenya ada di tautan ajakan `openindo.com/?ref=KODE`, sesudah masuk dengan Google dan klaim domain di [openindo.com](https://openindo.com).
+- Yang dinilai isi, bukan jumlah: sumber resmi, belum ada di katalog, tanpa tautan afiliasi. Usulan yang tidak memenuhi syarat ditutup tanpa bonus.
+- Maintainer yang menggabungkan layanan yang diterima ke katalog, jadi kamu cukup isi form.
+
 ## Alur singkat
 
 1. Buat atau ubah `catalog/<kategori>/<id>.yml`. `<id>` berisi huruf kecil, angka, dan tanda minus, sama dengan nama berkas.

@@ -6,6 +6,10 @@
 
 <!-- Tautan halaman resmi tempat info diambil. -->
 
+## Kode ajakan OpenIndo
+
+<!-- Opsional. Layanan yang diterima dapat bonus 1 domain gratis, maks 3 per akun, selama Starter Pack berjalan. -->
+
 ## Cek
 
 - [ ] Satu berkas per layanan di `catalog/<kategori>/<id>.yml`, nama berkas sama dengan `<id>`.
