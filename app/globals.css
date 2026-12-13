@@ -705,7 +705,6 @@ footer span a{text-decoration:underline;text-underline-offset:3px}
 .kartu-tamu .masuk-lama{display:block}
 
 /* dialog domain: cek dan daftar banyak sekaligus (13 Des 2026) */
-.petunjuk{margin:6px 0 0;font-size:12px;color:var(--muted-fg)}
 .pilih-semua{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;font-size:13px;color:var(--muted-fg)}
 .pilih-semua .btn{margin:0}
 .hasil.gulir{max-height:min(44vh,360px);overflow-y:auto;overscroll-behavior:contain}
@@ -716,3 +715,68 @@ footer span a{text-decoration:underline;text-underline-offset:3px}
   .kaki .btn{flex:1 1 auto}
   .hasil.gulir{max-height:38vh}
 }
+
+/* kotak cek banyak nama (13 Des 2026) */
+.bulk{border:1px solid var(--border);border-radius:10px;background:var(--bg);transition:box-shadow .15s ease}
+.bulk:focus-within{box-shadow:0 0 0 1px #52525b}
+.bulk .bulk-isi{display:block;width:100%;min-height:112px;max-height:240px;resize:none;border:0;border-radius:10px 10px 0 0;box-shadow:none;background:transparent;color:var(--fg);padding:12px 14px;font:400 15px/24px var(--mono)}
+.bulk .bulk-isi:focus,.bulk .bulk-isi:focus-visible{outline:none;box-shadow:none;border:0}
+.bulk-isi::placeholder{color:#71717a}
+.bulk-kaki{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 14px;border-top:1px solid var(--border);font-size:12px;color:var(--muted-fg)}
+.bulk-kaki .redup{opacity:.7}
+.bulk-kaki .btn{margin:0;height:32px;padding:0 16px;font-size:14px;font-weight:500}
+@media (max-width:560px){.bulk-isi{min-height:96px;font-size:16px}}
+
+/* dialog daftar domain, dirombak 13 Des 2026: satu baris per nama, ekstensi sebagai pilihan */
+.dialog.dlg-daftar{max-width:600px;padding:24px 24px 0}
+.dlg-daftar .dd-meta{margin-top:4px;font-size:12px}
+.dlg-daftar .bulk{margin-top:20px}
+.dd-hasil{margin-top:16px}
+.dd-kepala{display:flex;align-items:center;justify-content:space-between;height:32px;font-size:13px;color:var(--muted-fg)}
+.dd-teks{border:0;background:none;padding:4px 0;font:500 13px var(--font);color:var(--fg);cursor:pointer;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--border)}
+.dd-teks:hover{text-decoration-color:var(--fg)}
+.dd-teks:disabled{color:var(--muted-fg);cursor:default}
+.dd-daftar{list-style:none;margin:4px 0 0;padding:0;border:1px solid var(--border);border-radius:10px;max-height:min(40vh,320px);overflow-y:auto;overscroll-behavior:contain}
+.dd-daftar li{display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 8px 8px 16px;border-bottom:1px solid var(--border)}
+.dd-daftar li:last-child{border-bottom:0}
+.dd-nama{flex:1;min-width:0;font:500 15px/20px var(--mono);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dd-ext{display:flex;gap:6px;flex:none}
+.dd-chip{display:inline-flex;align-items:center;justify-content:center;gap:4px;height:32px;min-width:72px;padding:0 10px;border:1px solid var(--border);border-radius:8px;background:transparent;color:var(--fg);font:400 13px var(--mono);cursor:pointer;transition:background-color .15s ease,border-color .15s ease,color .15s ease}
+.dd-chip:hover:not(:disabled){background:var(--muted)}
+.dd-chip:active:not(:disabled){transform:scale(.97)}
+.dd-chip.on{background:var(--primary);border-color:var(--primary);color:var(--primary-fg)}
+.dd-chip.on:hover:not(:disabled){background:var(--primary-hover)}
+.dd-chip.mati{color:var(--muted-fg);text-decoration:line-through;text-decoration-color:var(--muted-fg);opacity:.55;cursor:not-allowed}
+.dd-chip:disabled:not(.mati):not(.on){opacity:.45;cursor:not-allowed}
+.dd-chip.on:disabled{opacity:1;cursor:default}
+.dd-chip.antre{background:transparent;color:var(--muted-fg);border-color:var(--border)}
+.dd-chip.terdaftar{background:transparent;color:var(--ok);border-color:currentColor}
+.dd-chip.muat{color:transparent;background:var(--muted);border-color:transparent;cursor:default;animation:dd-redup 1.2s ease-in-out infinite alternate}
+@keyframes dd-redup{to{opacity:.5}}
+.dd-putar{width:12px;height:12px;border:1.5px solid currentColor;border-right-color:transparent;border-radius:50%;animation:dd-putar .7s linear infinite}
+@keyframes dd-putar{to{transform:rotate(360deg)}}
+.dlg-daftar .info{margin-top:12px}
+.dd-agen{margin-top:20px;font-size:13px}
+.dd-agen summary{list-style:none;cursor:pointer;color:var(--muted-fg);padding:4px 0}
+.dd-agen summary::-webkit-details-marker{display:none}
+.dd-agen summary:hover{color:var(--fg)}
+.dd-agen[open] summary{color:var(--fg);margin-bottom:12px}
+.dd-kaki{position:sticky;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:16px;margin:20px -24px 0;padding:16px 24px;background:var(--bg);border-top:1px solid var(--border)}
+.dd-jatah{position:relative;flex:1;min-width:0;display:flex;align-items:baseline;gap:8px;font-size:13px;color:var(--muted-fg);padding-bottom:10px}
+.dd-jatah p{margin:0;font-size:15px;color:var(--muted-fg);font-variant-numeric:tabular-nums}
+.dd-jatah p b{color:var(--fg);font-weight:500}
+.dd-jatah span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dd-jatah i{position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;background:var(--border)}
+.dd-jatah i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--isi);border-radius:2px;background:var(--fg);transition:width .3s cubic-bezier(.2,.8,.2,1)}
+.dd-kaki .btn{margin:0;height:40px;padding:0 20px;font-size:14px;font-weight:500;flex:none}
+@media (max-width:560px){
+  .dialog.dlg-daftar{padding:20px 16px 0}
+  .dd-daftar li{flex-wrap:wrap;gap:8px;padding:12px}
+  .dd-nama{flex-basis:100%}
+  .dd-ext{width:100%}
+  .dd-chip{flex:1;min-width:0}
+  .dd-kaki{margin:16px -16px 0;padding:12px 16px;flex-direction:column;align-items:stretch;gap:12px}
+  .dd-kaki .btn{width:100%}
+}
+.dlg-daftar details.dd-agen{border:0;padding:0}
+.dlg-daftar .dd-agen summary{border:0;font-size:13px;font-weight:400;justify-content:flex-start}
