@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useState } from 'react';
 import SalinTautan from './SalinTautan';
+import Verifikasi from './Verifikasi';
 
 const tgl = (ms, panjang) => new Date(ms).toLocaleDateString('id-ID', { day: 'numeric', month: panjang ? 'long' : 'short', year: 'numeric', timeZone: 'Asia/Jakarta' });
 
@@ -11,7 +12,7 @@ function ambilPid() {
   return q && /^[a-z0-9]{10}$/.test(q) ? q : null;
 }
 
-export default function ProfilAnggota() {
+export default function ProfilAnggota({ github = {} }) {
   const [st, setSt] = useState({ muat: true });
   useEffect(() => {
     const pid = ambilPid();
@@ -36,6 +37,7 @@ export default function ProfilAnggota() {
   }
   const { d, pid } = st;
   const judul = d.nama || d.panggilan || 'Anggota Starter Pack';
+  const ghUser = d.kode ? github[d.kode] : null;
   return (
     <>
       <section className="pm-atas">
@@ -43,6 +45,7 @@ export default function ProfilAnggota() {
         <div>
           <h1>{judul}</h1>
           <p className="pf-sub mono">{d.kota ? `${d.kota} · ` : ''}Anggota Starter Pack sejak {tgl(d.sejak, true)}</p>
+          <Verifikasi google={d.google} github={!!ghUser} githubUser={ghUser} aksiGithub={d.milikmu ? '/wall/#tambah' : null} />
           <div className="pf-aksi">
             <SalinTautan url={`https://openindo.com/m/${pid}/`} />
             {d.milikmu
@@ -52,7 +55,7 @@ export default function ProfilAnggota() {
         </div>
       </section>
 
-      {d.milikmu && (
+      {d.milikmu && !ghUser && (
         <section className="pf-ajak pm-klaim">
           <div>
             <h2>Klaim username kamu</h2>

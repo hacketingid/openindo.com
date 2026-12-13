@@ -5,6 +5,7 @@ import SiteNav, { SiteFooter } from '@/components/SiteNav';
 import PetaTitik from '@/components/PetaTitik';
 import SalinTautan from '@/components/SalinTautan';
 import KlaimProfil from '@/components/KlaimProfil';
+import VerifikasiDev from '@/components/VerifikasiDev';
 import { loadWall } from '@/lib/wall.mjs';
 
 const tanggal = (iso) => new Date(iso).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' });
@@ -54,6 +55,7 @@ export default function Profil({ params }) {
             <h1>{o.nama}</h1>
             <p className="pf-sub mono">@{o.user} · {o.kota}</p>
             {o.sejak && <p className="pf-sejak">Gabung Dinding {tanggal(o.sejak)}</p>}
+            <VerifikasiDev kode={o.kode} />
             <div className="pf-aksi">
               <a className="btn btn-primary" href={`https://github.com/${o.user}`} target="_blank" rel="noopener nofollow">Lihat di GitHub</a>
               <SalinTautan url={`https://openindo.com/@${o.user}`} />

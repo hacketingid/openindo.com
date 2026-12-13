@@ -3,6 +3,7 @@
 import { LogoSymbol } from '@/components/Logo';
 import SiteNav, { SiteFooter } from '@/components/SiteNav';
 import ProfilAnggota from '@/components/ProfilAnggota';
+import { loadWall } from '@/lib/wall.mjs';
 
 export const metadata = {
   title: 'Anggota Starter Pack · Dinding Developer Indonesia · OpenIndo',
@@ -16,7 +17,7 @@ export default function Halaman() {
       <LogoSymbol />
       <SiteNav aktif="wall" />
       <main className="kat pf">
-        <ProfilAnggota />
+        <ProfilAnggota github={Object.fromEntries(loadWall().orang.filter((o) => o.kode).map((o) => [o.kode, o.user]))} />
       </main>
       <SiteFooter />
     </>

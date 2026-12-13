@@ -667,3 +667,10 @@ footer span a{text-decoration:underline;text-underline-offset:3px}
 .pm-petak.dw-w5{background:hsl(215 70% 55% / .16)}:root[data-tema=terang] .pm-petak.dw-w5{background:hsl(215 70% 50% / .14)}
 .pm-petak.dw-w6{background:hsl(260 70% 55% / .16)}:root[data-tema=terang] .pm-petak.dw-w6{background:hsl(260 70% 50% / .14)}
 .pm-petak.dw-w7{background:hsl(320 70% 55% / .16)}:root[data-tema=terang] .pm-petak.dw-w7{background:hsl(320 70% 50% / .14)}
+/* lencana verifikasi profil */
+.vf{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.vf li{display:flex;align-items:center;gap:8px;height:32px;padding:0 12px;border:1px solid var(--border);border-radius:8px;font-size:13px;line-height:16px}
+.vf li.vf-belum{color:var(--muted-fg);border-style:dashed}
+.vf li.vf-belum svg:not(.vf-centang){opacity:.45;filter:grayscale(1)}
+.vf a{color:var(--fg);text-underline-offset:2px}
+.vf-centang{flex:none}

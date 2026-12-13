@@ -10,7 +10,7 @@ export default function KlaimProfil({ kode, nama }) {
     if (!kode) return;
     fetch(`/api/pack/vol-1/profile/${encodeURIComponent(kode)}`)
       .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
-      .then((d) => setSt({ klaim: d.klaim || [], ada: d.ada }))
+      .then((d) => setSt({ klaim: d.klaim || [], ada: d.ada, google: d.google }))
       .catch(() => setSt({ gagal: true }));
   }, [kode]);
   return (
