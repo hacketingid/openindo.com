@@ -171,7 +171,7 @@ export default function StarterPack({ children }) {
       const slot = r.domain?.sisa_slot ?? baru.slot;
       notif({ judul: r.sudah ? 'Sudah kamu klaim' : 'Jatah domain masuk', isi: `Pilih nama sekarang, berlaku sampai ${jamTutup()} WIB`, angka: !r.sudah && slot ? `+${slot}` : null });
     } else if (baru.jenis === 'code') notif({ judul: `Kode ${p.brand || p.nama} siap`, isi: 'Salin dan pakai di situs mereka' });
-    else notif({ judul: `${p.brand || p.nama} dibuka`, isi: 'Tautan perk terbuka di tab baru' });
+    else notif({ judul: `Perk ${p.brand || p.nama} diambil`, isi: 'Katalognya terbuka di tab baru. Tombol Buka tetap ada di kartunya.' });
     setData((d) => ({
       ...d,
       perks: d.perks.map((x) => (x.slug === p.slug ? baru : x)),
@@ -194,7 +194,10 @@ export default function StarterPack({ children }) {
       if (p.habis) return tombol('Klaim', null, true);
       return tombol('Lihat kode', () => klaim(p), mati);
     }
-    if (p.jenis === 'link') return tombol('Ambil', () => klaim(p), mati && !p.diklaim);
+    if (p.jenis === 'link') {
+      if (p.diklaim && p.url) return <a className="btn btn-outline btn-sm" href={utm(p.url)} target="_blank" rel="noopener">Buka</a>;
+      return tombol('Ambil', () => klaim(p), mati);
+    }
     if (p.jenis === 'domain') {
       if (p.diklaim) {
         return me?.domain?.sisa_slot > 0 && buka
