@@ -13,6 +13,7 @@ const AGEN = {
   cursor: ['Cursor', 'Settings > MCP > Add new server > URL: https://mcp.indo.domains/mcp'],
 };
 
+const MAKS_CEK = 10;
 const bisaDiambil = (r) => r.available === true && !r.premium && r.harga_tersedia !== false && !r.minimal_huruf;
 function statusBaris(r) {
   if (r.premium) return 'Nama premium';
@@ -25,7 +26,7 @@ function sisaWaktu(tutupAt) {
   return m ? `${Math.floor(m / 60)} jam ${m % 60} menit lagi` : 'sudah tutup';
 }
 
-export default function DialogDomain({ buka, onTutup, me, tutupAt, muatUlang }) {
+export default function DialogDomain({ buka, onTutup, me, tutupAt, muatUlang, aturan }) {
   const [nama, setNama] = useState('');
   const [hasil, setHasil] = useState([]);
   const [info, setInfo] = useState({ jenis: 'saran' });
@@ -33,6 +34,8 @@ export default function DialogDomain({ buka, onTutup, me, tutupAt, muatUlang }) 
   const [kontak, setKontak] = useState(false);
   const [simpan, setSimpan] = useState(false);
   const [mendaftar, setMendaftar] = useState(false);
+  // Progres pendaftaran: tiap domain didaftarkan satu per satu (antrean per akun di server), ±3 detik per domain.
+  const [proses, setProses] = useState(null); // { total, ke, selesai: [] }
   const [berhasil, setBerhasil] = useState([]);
   const [agen, setAgen] = useState('claude-code');
   const [waktu, setWaktu] = useState('–');
@@ -56,37 +59,62 @@ export default function DialogDomain({ buka, onTutup, me, tutupAt, muatUlang }) 
 
   useEffect(() => { if (kontak) inputKontak.current?.focus(); }, [kontak]);
 
+  // Cek banyak nama sekaligus (13 Des 2026): pisahkan dengan spasi, koma, atau baris baru. Maks 10 nama,
+  // dicek paralel 4 sekaligus (batas burst nginx 25).
   async function cek(isi) {
-    const v = isi.toLowerCase().trim().replace(/\.(my|web|biz)\.id$/, '');
-    if (!v) { setHasil([]); setInfo({ jenis: 'saran' }); return; }
-    if (!/^[a-z0-9]([a-z0-9-]*[a-z0-9])?$/.test(v)) {
+    const semua = [...new Set(String(isi).toLowerCase().split(/[\s,;]+/).map((x) => x.trim().replace(/\.(my|web|biz)\.id$/, '')).filter(Boolean))];
+    if (!semua.length) { setHasil([]); setInfo({ jenis: 'saran' }); return; }
+    const salah = semua.filter((v) => !/^[a-z0-9]([a-z0-9-]*[a-z0-9])?$/.test(v) || v.length > 63);
+    const sah = semua.filter((v) => !salah.includes(v)).slice(0, MAKS_CEK);
+    if (!sah.length) {
       setHasil([]); setInfo({ jenis: 'galat', teks: 'Pakai huruf, angka, dan tanda minus. Tidak boleh diawali atau diakhiri minus.' }); return;
     }
     const n = ++nomor.current;
-    setInfo({ jenis: 'teks', teks: 'Mengecek…' });
-    const r = await api(`/api/domains/search?${new URLSearchParams({ q: v, tlds: TLD.join(',') })}`);
+    setInfo({ jenis: 'teks', teks: sah.length > 1 ? `Mengecek ${sah.length} nama…` : 'Mengecek…' });
+    const keluar = new Array(sah.length);
+    let gagal = 0, i = 0;
+    const kerja = async () => {
+      while (i < sah.length) {
+        const k = i++;
+        const r = await api(`/api/domains/search?${new URLSearchParams({ q: sah[k], tlds: TLD.join(',') })}`);
+        if (!r.ok) { gagal++; keluar[k] = []; continue; }
+        keluar[k] = (r.results || []).filter((x) => TLD.includes(x.tld));
+        if (n === nomor.current) setHasil(keluar.filter(Boolean).flat());
+      }
+    };
+    await Promise.all(Array.from({ length: Math.min(4, sah.length) }, kerja));
     if (n !== nomor.current) return;
-    if (!r.ok) { setHasil([]); setInfo({ jenis: 'galat', teks: r.message || 'Gagal mengecek nama. Coba lagi.' }); return; }
-    setHasil((r.results || []).filter((x) => TLD.includes(x.tld)));
-    setInfo({ jenis: 'teks', teks: '' });
+    setHasil(keluar.flat());
+    const catatan = [];
+    if (salah.length) catatan.push(`Dilewati karena format salah: ${salah.slice(0, 3).join(', ')}${salah.length > 3 ? '…' : ''}`);
+    if (semua.length - salah.length > MAKS_CEK) catatan.push(`Yang dicek ${MAKS_CEK} nama pertama.`);
+    if (gagal) catatan.push(`${gagal} nama gagal dicek, coba lagi.`);
+    setInfo(catatan.length ? { jenis: gagal ? 'galat' : 'teks', teks: catatan.join(' ') } : { jenis: 'teks', teks: '' });
   }
   function ketik(v) {
     setNama(v);
     clearTimeout(tunda.current);
-    tunda.current = setTimeout(() => cek(v), 400);
+    tunda.current = setTimeout(() => cek(v), /[\s,;]/.test(v.trim()) ? 700 : 400);
   }
   function pilih(d) {
     setPilihan((p) => (p.includes(d) ? p.filter((x) => x !== d) : [...p, d]));
+  }
+  // Pilih semua yang gratis dari hasil cek, sampai sisa jatah.
+  const bisaSemua = hasil.filter(bisaDiambil).map((r) => r.domain);
+  function pilihSemua() {
+    setPilihan((p) => { const out = [...p]; for (const d of bisaSemua) { if (out.length >= jatah) break; if (!out.includes(d)) out.push(d); } return out; });
   }
 
   async function daftarkan(daftar = pilihan) {
     setMendaftar(true);
     const ok = [];
     let sisa = [...daftar];
-    for (const d of daftar) {
+    setProses({ total: daftar.length, ke: 1, selesai: [] });
+    for (const [i, d] of daftar.entries()) {
+      setProses({ total: daftar.length, ke: i + 1, sedang: d, selesai: [...ok] });
       const r = await api('/api/domains/register', { method: 'POST', body: JSON.stringify({ domain_name: d }) });
-      if (r.ok) { ok.push(d); sisa = sisa.filter((x) => x !== d); continue; }
-      setMendaftar(false); setPilihan(sisa);
+      if (r.ok) { ok.push(d); sisa = sisa.filter((x) => x !== d); setProses({ total: daftar.length, ke: i + 1, sedang: d, selesai: [...ok] }); continue; }
+      setMendaftar(false); setProses(null); setPilihan(sisa);
       if (r.status === 401) { location.href = urlMasukGoogle(); return; }
       if (r.error === 'missing_contact') { setKontak(true); setInfo({ jenis: 'teks', teks: '' }); return; }
       setInfo({ jenis: 'galat', teks: `${d}: ${r.message || 'gagal didaftarkan.'}` });
@@ -94,7 +122,7 @@ export default function DialogDomain({ buka, onTutup, me, tutupAt, muatUlang }) 
       if (ok.length) setBerhasil(ok);
       return;
     }
-    setMendaftar(false); setPilihan([]);
+    setMendaftar(false); setProses(null); setPilihan([]);
     notif({ judul: ok.length > 1 ? `${ok.length} domain terdaftar` : `${ok[0]} terdaftar`, isi: 'Aktif dalam hitungan menit. Atur DNS di indo.domains', angka: `−${ok.length}` });
     await muatUlang();
     setBerhasil(ok);
@@ -118,14 +146,23 @@ export default function DialogDomain({ buka, onTutup, me, tutupAt, muatUlang }) 
       <div className="alur">
         <h2 id="domJudul">Klaim domain gratis</h2>
         <p className="sub">
-          Sisa jatah kamu <b style={{ color: 'var(--fg)', fontWeight: 500 }}>{jatah}</b> domain. Tiap teman yang ikut lewat link kamu menambah 3, sampai 12. Tutup <span className="mono">{waktu}</span>.
+          Sisa jatah kamu <b style={{ color: 'var(--fg)', fontWeight: 500 }}>{jatah}</b> domain. Tiap teman yang ikut lewat link kamu menambah {aturan?.per_ajakan || 5}, sampai {aturan?.maks || 100}. Tutup <span className="mono">{waktu}</span>.
         </p>
         <div className="isi">
           <form className="input-baris" autoComplete="off" onSubmit={(e) => { e.preventDefault(); clearTimeout(tunda.current); cek(nama); }}>
-            <input className="input" value={nama} onChange={(e) => ketik(e.target.value)} placeholder="namakamu" spellCheck={false} maxLength={63} aria-label="Nama yang mau dicek" />
+            <input className="input" value={nama} onChange={(e) => ketik(e.target.value)} placeholder="namakamu, tokokamu, brandkamu" spellCheck={false} maxLength={700} aria-label="Nama yang mau dicek, bisa beberapa sekaligus" />
             <button className="btn btn-outline" style={{ height: 36, padding: '0 16px', fontSize: 14, fontWeight: 500 }} type="submit">Cek</button>
           </form>
-          <div className="hasil" aria-live="polite">
+          <p className="petunjuk">Bisa cek beberapa nama sekaligus, pisahkan dengan koma atau spasi.</p>
+          {bisaSemua.length > 1 && !mendaftar && (
+            <div className="pilih-semua">
+              <span>{bisaSemua.length} nama bisa diambil</span>
+              <button type="button" className="btn btn-outline btn-sm" onClick={pilihSemua} disabled={pilihan.length >= jatah}>
+                Pilih semua{bisaSemua.length > jatah ? ` (maks ${jatah})` : ''}
+              </button>
+            </div>
+          )}
+          <div className="hasil gulir" aria-live="polite">
             {hasil.map((r) => {
               const ok = bisaDiambil(r); const on = pilihan.includes(r.domain); const penuh = !on && pilihan.length >= jatah;
               return (
@@ -164,9 +201,22 @@ export default function DialogDomain({ buka, onTutup, me, tutupAt, muatUlang }) 
             <p><b>{pilihan.length}</b> dari <span>{jatah}</span> dipilih</p>
             <button className="btn btn-primary" style={{ height: 36, padding: '0 16px', fontSize: 14, fontWeight: 500 }} type="button"
               disabled={!pilihan.length || mendaftar} onClick={() => daftarkan()}>
-              {mendaftar ? 'Mendaftarkan…' : 'Klaim gratis'}
+              {mendaftar ? (proses ? `Mendaftarkan ${proses.ke} dari ${proses.total}…` : 'Mendaftarkan…') : 'Klaim gratis'}
             </button>
           </div>
+          {proses && (
+            <div className="hasil" aria-live="polite">
+              {pilihan.map((d) => {
+                const sudah = proses.selesai.includes(d); const sedang = !sudah && proses.sedang === d;
+                return (
+                  <div className="baris" key={`p-${d}`}>
+                    <NamaDomain d={d} />
+                    <span className={`st${sudah ? ' ok' : ''}`}>{sudah ? 'Terdaftar' : sedang ? 'Mendaftarkan…' : 'Menunggu'}</span>
+                  </div>
+                );
+              })}
+            </div>
+          )}
           <div className="sep" />
           <p className="label">Atau daftarkan lewat AI agent (pakai jatah yang sama)</p>
           <div className="tabs" role="tablist">

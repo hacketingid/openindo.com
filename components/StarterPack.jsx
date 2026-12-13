@@ -417,7 +417,7 @@ export default function StarterPack({ children }) {
 
       <Notif />
       <AjakGulir />
-      <DialogDomain buka={dialog === 'domain'} onTutup={() => setDialog(null)} me={me} tutupAt={tutupAt} muatUlang={muat} />
+      <DialogDomain buka={dialog === 'domain'} onTutup={() => setDialog(null)} me={me} tutupAt={tutupAt} muatUlang={muat} aturan={perkDomain?.aturan} />
 
       <Overlay buka={dialog === 'kode'} onTutup={() => setDialog(null)} labelId="kodeJudul" dialogStyle={{ maxWidth: 440 }}>
         <h2 id="kodeJudul">Kode {perkKode?.brand}</h2>

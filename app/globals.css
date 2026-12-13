@@ -703,3 +703,16 @@ footer span a{text-decoration:underline;text-underline-offset:3px}
 .masuk-lama{display:inline-block;margin-top:12px;font-size:14px;color:var(--muted-fg);text-decoration:underline;text-underline-offset:3px}
 .masuk-lama:hover{color:var(--fg)}
 .kartu-tamu .masuk-lama{display:block}
+
+/* dialog domain: cek dan daftar banyak sekaligus (13 Des 2026) */
+.petunjuk{margin:6px 0 0;font-size:12px;color:var(--muted-fg)}
+.pilih-semua{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;font-size:13px;color:var(--muted-fg)}
+.pilih-semua .btn{margin:0}
+.hasil.gulir{max-height:min(44vh,360px);overflow-y:auto;overscroll-behavior:contain}
+@media (max-width:560px){
+  .baris{gap:8px;padding:0 4px 0 10px}
+  .baris .dn{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px}
+  .kaki{flex-wrap:wrap}
+  .kaki .btn{flex:1 1 auto}
+  .hasil.gulir{max-height:38vh}
+}
