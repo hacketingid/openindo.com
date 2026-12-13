@@ -134,7 +134,7 @@ export default function Wall({ orang, kota }) {
     <>
       <div className="dw-aksi">
         <button className="btn btn-primary" type="button" onClick={() => setBukaTampil(true)}>Tampilkan namaku</button>
-        <button className="btn btn-outline" type="button" onClick={() => setBuka(true)}>Tambah lewat GitHub</button>
+        <a className="btn btn-outline" href="/api/openindo/github/start">Sambungkan GitHub</a>
         <p className="dw-meta mono">{orang.length} developer · {anggota.length} anggota Starter Pack · {kotaSemua.length} kota · bonus domain sampai 13 Des 22.45 WIB</p>
       </div>
 
@@ -172,9 +172,9 @@ export default function Wall({ orang, kota }) {
             </li>
           ))}
           {petakAnggota.map((a) => (
-            <li key={`a${a.nomor}`} className={`dw-anggota dw-w${a.nomor % 8}`}>
-              <a href={a.pid ? `/m/${a.pid}/` : undefined} aria-label={a.nama ? `${a.nama}, ${a.kota}` : (a.panggilan || 'Anggota Starter Pack')}>
-                <span className="dw-inisial">{a.inisial}</span>
+            <li key={`a${a.nomor}`} className={a.gh ? 'dw-anggota dw-gh' : `dw-anggota dw-w${a.nomor % 8}`}>
+              <a href={a.gh ? `/@${a.gh}/` : a.pid ? `/m/${a.pid}/` : undefined} aria-label={a.nama ? `${a.nama}, ${a.kota}` : (a.panggilan || a.gh || 'Anggota Starter Pack')}>
+                {a.gh && a.gh_foto ? <img src={`${a.gh_foto}${a.gh_foto.includes('?') ? '&' : '?'}s=96`} alt="" loading="lazy" /> : <span className="dw-inisial">{a.inisial}</span>}
                 <span className="dw-cap"><b>{a.nama || a.panggilan || 'Anggota'}</b>{a.kotaRapi || 'Starter Pack'}</span>
               </a>
             </li>

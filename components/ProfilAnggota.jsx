@@ -5,20 +5,24 @@ import Verifikasi from './Verifikasi';
 
 const tgl = (ms, panjang) => new Date(ms).toLocaleDateString('id-ID', { day: 'numeric', month: panjang ? 'long' : 'short', year: 'numeric', timeZone: 'Asia/Jakarta' });
 
-function ambilPid() {
-  const m = window.location.pathname.match(/^\/m\/([a-z0-9]{10})\/?$/);
-  if (m) return m[1];
+// Alamat profil: /m/<id acak>/ sebelum sambung GitHub, /@<username>/ sesudahnya (nginx menyajikan halaman ini juga).
+function ambilAlamat() {
+  const p = window.location.pathname;
+  const m = p.match(/^\/m\/([a-z0-9]{10})\/?$/);
+  if (m) return `/api/openindo/anggota/${m[1]}`;
+  const g = p.match(/^\/@([a-zA-Z0-9][a-zA-Z0-9-]{0,38})\/?$/);
+  if (g) return `/api/openindo/anggota/gh/${g[1].toLowerCase()}`;
   const q = new URLSearchParams(window.location.search).get('id');
-  return q && /^[a-z0-9]{10}$/.test(q) ? q : null;
+  return q && /^[a-z0-9]{10}$/.test(q) ? `/api/openindo/anggota/${q}` : null;
 }
 
 export default function ProfilAnggota({ github = {} }) {
   const [st, setSt] = useState({ muat: true });
   useEffect(() => {
-    const pid = ambilPid();
-    if (!pid) { setSt({ tidakAda: true }); return; }
-    fetch(`/api/openindo/anggota/${pid}`, { credentials: 'include' })
-      .then((r) => (r.status === 404 ? { tidakAda: true } : r.ok ? r.json().then((d) => ({ d, pid })) : Promise.reject(r.status)))
+    const alamat = ambilAlamat();
+    if (!alamat) { setSt({ tidakAda: true }); return; }
+    fetch(alamat, { credentials: 'include' })
+      .then((r) => (r.status === 404 ? { tidakAda: true } : r.ok ? r.json().then((d) => ({ d, pid: d.pid })) : Promise.reject(r.status)))
       .then(setSt)
       .catch(() => setSt({ gagal: true }));
   }, []);
@@ -36,13 +40,18 @@ export default function ProfilAnggota({ github = {} }) {
     );
   }
   const { d, pid } = st;
-  const judul = d.nama || d.panggilan || 'Anggota Starter Pack';
-  const ghUser = d.kode ? github[d.kode] : null;
+  const judul = d.nama || d.panggilan || d.github?.nama || 'Anggota Starter Pack';
+  // GitHub terverifikasi lewat tombol Sambungkan GitHub (realtime) atau lewat pull request Dinding (data statis).
+  const ghUser = d.github?.login || (d.kode ? github[d.kode] : null);
+  const foto = d.github?.foto ? `${d.github.foto}${d.github.foto.includes('?') ? '&' : '?'}s=240` : ghUser ? `/avatars/${ghUser}.png` : null;
+  const tautan = ghUser ? `https://openindo.com/@${ghUser}` : `https://openindo.com/m/${pid}/`;
   return (
     <>
       <section className="pm-atas">
         <span className={`pm-avatar${ghUser ? '' : ' pm-coret'}`}>
-          <span className={`pm-petak dw-w${d.nomor % 8}`}><span className="dw-inisial">{d.inisial}</span></span>
+          {foto
+            ? <span className="pm-petak pm-foto"><img src={foto} alt="" onError={(e) => { e.currentTarget.style.display = 'none'; }} /><span className="dw-inisial">{d.inisial}</span></span>
+            : <span className={`pm-petak dw-w${d.nomor % 8}`}><span className="dw-inisial">{d.inisial}</span></span>}
           {!ghUser && (
             <>
               {/* Balutan coretan tangan: belum terverifikasi GitHub */}
@@ -58,7 +67,7 @@ export default function ProfilAnggota({ github = {} }) {
           <h1>{judul}</h1>
           <p className="pf-sub mono">{d.kota ? `${d.kota} · ` : ''}Anggota Starter Pack sejak {tgl(d.sejak, true)}</p>
           <div className="pm-vf">
-            <Verifikasi google={d.google} github={!!ghUser} githubUser={ghUser} aksiGithub={d.milikmu ? '/wall/#tambah' : null} />
+            <Verifikasi google={d.google} github={!!ghUser} githubUser={ghUser} aksiGithub={d.milikmu ? '/api/openindo/github/start' : null} />
             {!ghUser && (
               <span className="pm-catatan" aria-hidden="true">
                 <svg viewBox="0 0 90 46" width="90" height="46">
@@ -70,7 +79,7 @@ export default function ProfilAnggota({ github = {} }) {
             )}
           </div>
           <div className="pf-aksi">
-            <SalinTautan url={`https://openindo.com/m/${pid}/`} />
+            <SalinTautan url={tautan} />
             {d.milikmu
               ? <a className="btn btn-primary" href="/wall/?tampil=1">{d.nama ? 'Ubah nama dan kota' : 'Tampilkan namaku'}</a>
               : <a className="btn btn-primary" href="/">Gabung Starter Pack</a>}
@@ -82,9 +91,9 @@ export default function ProfilAnggota({ github = {} }) {
         <section className="pf-ajak pm-klaim">
           <div>
             <h2>Klaim username kamu</h2>
-            <p>Sekarang profilmu pakai alamat acak. Tambah namamu lewat pull request pertamamu di GitHub, alamatnya jadi openindo.com/@username dan tampil dengan foto GitHub</p>
+            <p>Sekarang profilmu pakai alamat acak. Sambungkan GitHub, alamatnya langsung jadi openindo.com/@username dengan foto GitHub. Akun GitHub berumur lebih dari 30 hari dengan minimal satu repo publik dapat bonus domain</p>
           </div>
-          <a className="btn btn-outline" href="/wall/#tambah">Klaim lewat GitHub</a>
+          <a className="btn btn-primary" href="/api/openindo/github/start">Sambungkan GitHub</a>
         </section>
       )}
 
