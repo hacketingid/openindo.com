@@ -280,6 +280,23 @@ main.kat{max-width:1120px}
 .dw-ajak{margin:12px 0 0;font-size:13px;line-height:20px;color:var(--muted-fg)}
 .dw-dinding{margin:40px 0 0}
 .dw-judul{display:flex;align-items:baseline;gap:16px}
+.dw-jumlah{font-size:32px;line-height:36px;font-weight:500;margin-right:8px;font-variant-numeric:tabular-nums}
+.dw-mosaik li.dw-w0{background:hsl(4 70% 55% / .16)}.dw-w0 .dw-inisial{color:hsl(4 80% 72%)}
+:root[data-tema=terang] .dw-mosaik li.dw-w0{background:hsl(4 70% 50% / .14)}:root[data-tema=terang] .dw-w0 .dw-inisial{color:hsl(4 70% 34%)}
+.dw-mosaik li.dw-w1{background:hsl(28 70% 55% / .16)}.dw-w1 .dw-inisial{color:hsl(28 80% 72%)}
+:root[data-tema=terang] .dw-mosaik li.dw-w1{background:hsl(28 70% 50% / .14)}:root[data-tema=terang] .dw-w1 .dw-inisial{color:hsl(28 70% 34%)}
+.dw-mosaik li.dw-w2{background:hsl(45 70% 55% / .16)}.dw-w2 .dw-inisial{color:hsl(45 80% 72%)}
+:root[data-tema=terang] .dw-mosaik li.dw-w2{background:hsl(45 70% 50% / .14)}:root[data-tema=terang] .dw-w2 .dw-inisial{color:hsl(45 70% 34%)}
+.dw-mosaik li.dw-w3{background:hsl(150 70% 55% / .16)}.dw-w3 .dw-inisial{color:hsl(150 80% 72%)}
+:root[data-tema=terang] .dw-mosaik li.dw-w3{background:hsl(150 70% 50% / .14)}:root[data-tema=terang] .dw-w3 .dw-inisial{color:hsl(150 70% 34%)}
+.dw-mosaik li.dw-w4{background:hsl(190 70% 55% / .16)}.dw-w4 .dw-inisial{color:hsl(190 80% 72%)}
+:root[data-tema=terang] .dw-mosaik li.dw-w4{background:hsl(190 70% 50% / .14)}:root[data-tema=terang] .dw-w4 .dw-inisial{color:hsl(190 70% 34%)}
+.dw-mosaik li.dw-w5{background:hsl(215 70% 55% / .16)}.dw-w5 .dw-inisial{color:hsl(215 80% 72%)}
+:root[data-tema=terang] .dw-mosaik li.dw-w5{background:hsl(215 70% 50% / .14)}:root[data-tema=terang] .dw-w5 .dw-inisial{color:hsl(215 70% 34%)}
+.dw-mosaik li.dw-w6{background:hsl(260 70% 55% / .16)}.dw-w6 .dw-inisial{color:hsl(260 80% 72%)}
+:root[data-tema=terang] .dw-mosaik li.dw-w6{background:hsl(260 70% 50% / .14)}:root[data-tema=terang] .dw-w6 .dw-inisial{color:hsl(260 70% 34%)}
+.dw-mosaik li.dw-w7{background:hsl(320 70% 55% / .16)}.dw-w7 .dw-inisial{color:hsl(320 80% 72%)}
+:root[data-tema=terang] .dw-mosaik li.dw-w7{background:hsl(320 70% 50% / .14)}:root[data-tema=terang] .dw-w7 .dw-inisial{color:hsl(320 70% 34%)}
 .dw-reset{border:0;background:none;padding:0;color:var(--muted-fg);font-size:13px;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 .dw-mosaik{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px}
 .dw-mosaik li{aspect-ratio:1;border-radius:8px;overflow:hidden;background:var(--muted)}

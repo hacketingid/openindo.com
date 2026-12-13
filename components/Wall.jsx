@@ -155,7 +155,7 @@ export default function Wall({ orang, kota }) {
 
       <section className="dw-dinding" aria-label="Developer di dinding">
         <div className="dw-judul">
-          <h2>{pilih ? `Developer dari ${pilih}` : 'Dinding'}</h2>
+          <h2>{pilih ? `Developer dari ${pilih}` : <><span className="dw-jumlah">{orang.length + anggota.length}</span> developer sudah gabung</>}</h2>
           {pilih && <button type="button" className="dw-reset" onClick={() => setPilih(null)}>Tampilkan semua</button>}
         </div>
         <ul className="dw-mosaik">
@@ -168,7 +168,7 @@ export default function Wall({ orang, kota }) {
             </li>
           ))}
           {petakAnggota.map((a) => (
-            <li key={`a${a.nomor}`} className="dw-anggota">
+            <li key={`a${a.nomor}`} className={`dw-anggota dw-w${a.nomor % 8}`}>
               <span className="dw-petak" tabIndex={0} aria-label={a.nama ? `${a.nama}, ${a.kota}` : `Anggota nomor ${a.nomor}`}>
                 <span className="dw-inisial">{a.inisial}</span>
                 <span className="dw-cap"><b>{a.nama || `Anggota #${a.nomor}`}</b>{a.kotaRapi || 'Starter Pack'}</span>
