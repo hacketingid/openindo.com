@@ -13,7 +13,7 @@ import KartuBagikan from './KartuBagikan';
 import KartuAnggota from './KartuAnggota';
 import AjakGulir from './AjakGulir';
 import Salin from './Salin';
-import { PACK, api, simpanRef, urlMasukGoogle } from '@/lib/api';
+import { PACK, api, simpanRef, urlMasukGoogle, urlMasukIndo } from '@/lib/api';
 import { utm } from '@/lib/site';
 
 const TUTUP_AWAL = Date.parse('2026-12-13T22:45:00+07:00');
@@ -26,6 +26,10 @@ function TombolMasuk({ besar }) {
       Masuk dengan Google
     </button>
   );
+}
+
+function MasukAkunLama() {
+  return <a className="masuk-lama" href={urlMasukIndo()}>Punya akun indo.domains? Masuk di sini</a>;
 }
 
 // Slot untuk produk lain yang mau menaruh perk. Ketentuannya dibicarakan lewat email, tidak ditulis di halaman.
@@ -344,10 +348,13 @@ export default function StarterPack({ children }) {
               : 'Perk dari produk lokal buat pembuat di Indonesia. Tiap akun dapat jatah 3 domain gratis sendiri. Masuk sekali, klaim semuanya.'}
           </p>
           {!me && (
-            <div className="aksi">
-              <TombolMasuk besar />
-              <button className="why perluMasuk" type="button" onClick={() => setDialog('why')}>Kenapa?</button>
-            </div>
+            <>
+              <div className="aksi">
+                <TombolMasuk besar />
+                <button className="why perluMasuk" type="button" onClick={() => setDialog('why')}>Kenapa?</button>
+              </div>
+              <MasukAkunLama />
+            </>
           )}
         </div>}
 
@@ -367,6 +374,7 @@ export default function StarterPack({ children }) {
               <p className="label">Masuk, ikut kontribusi, kumpulkan perk</p>
               <p className="sub">Tiap kontribusi ke OpenIndo dicatat di akunmu. Hari ini hadiahnya domain. Saat Starter Pack dibuka lagi, perknya beda lagi dari produk lokal lain.</p>
               <TombolMasuk besar />
+              <MasukAkunLama />
             </div>
             <KartuGithub />
           </section>
@@ -404,7 +412,7 @@ export default function StarterPack({ children }) {
 
       <Overlay buka={dialog === 'why'} onTutup={() => setDialog(null)} labelId="whyJudul">
         <h2 id="whyJudul">Kenapa harus masuk?</h2>
-        <p className="sub">Supaya satu orang satu jatah. Masuk dengan akun Google, perk masuk ke akun OpenIndo kamu. Sudah punya akun indo.domains? Masuk dengan Google pakai email yang sama, akunnya tersambung otomatis.</p>
+        <p className="sub">Supaya satu orang satu jatah. Masuk dengan Google, perk masuk ke akun OpenIndo kamu. Sudah punya akun indo.domains? Masuk dengan email dan sandi yang biasa kamu pakai, jatah dan profilmu langsung jadi.</p>
       </Overlay>
 
       <Notif />

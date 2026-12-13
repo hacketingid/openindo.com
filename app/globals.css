@@ -698,3 +698,8 @@ footer span a{text-decoration:underline;text-underline-offset:3px}
 .pm-foto{position:relative;overflow:hidden;background:var(--muted)}
 .pm-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
 .dw-mosaik .dw-gh img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* masuk akun indo.domains lama (13 Des 2026) */
+.masuk-lama{display:inline-block;margin-top:12px;font-size:14px;color:var(--muted-fg);text-decoration:underline;text-underline-offset:3px}
+.masuk-lama:hover{color:var(--fg)}
+.kartu-tamu .masuk-lama{display:block}

@@ -263,7 +263,7 @@ export default function KartuAnggota() {
       {tamu ? (
         <div className="ka-panel ka-tamu">
           <b>Ambil nomor anggotamu</b>
-          <p>Nomor dibagikan urut sesuai waktu bergabung dan tidak pernah berubah. Masuk sekali dengan Google.</p>
+          <p>Nomor dibagikan urut sesuai waktu bergabung dan tidak pernah berubah. Masuk dengan Google, atau dengan akun indo.domains yang sudah kamu punya.</p>
           <a className="btn btn-primary btn-lg" href={urlMasuk()}>Masuk dengan Google</a>
         </div>
       ) : (
