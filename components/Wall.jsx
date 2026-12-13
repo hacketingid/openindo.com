@@ -129,8 +129,8 @@ export default function Wall({ orang, kota }) {
   return (
     <>
       <div className="dw-aksi">
-        <button className="btn btn-primary" type="button" onClick={() => setBuka(true)}>Tambah namamu</button>
-        <button className="btn btn-outline" type="button" onClick={() => setBukaTampil(true)}>Tampilkan namaku</button>
+        <button className="btn btn-primary" type="button" onClick={() => setBukaTampil(true)}>Tampilkan namaku</button>
+        <button className="btn btn-outline" type="button" onClick={() => setBuka(true)}>Tambah lewat GitHub</button>
         <p className="dw-meta mono">{orang.length} developer · {anggota.length} anggota Starter Pack · {kotaSemua.length} kota · bonus domain sampai 13 Des 22.45 WIB</p>
       </div>
 

@@ -10,6 +10,7 @@ import TrackerPerk from './TrackerPerk';
 import Notif from './Notif';
 import { notif } from '@/lib/notif';
 import KartuBagikan from './KartuBagikan';
+import KartuAnggota from './KartuAnggota';
 import Salin from './Salin';
 import { PACK, api, simpanRef, urlMasukGoogle } from '@/lib/api';
 import { utm } from '@/lib/site';
@@ -79,7 +80,7 @@ function PanelLangkah({ me, perkDomain, buka, tutupAt, jamTutup, onKlaim, onPili
   const langkah = [
     {
       no: 1, judul: 'Klaim jatah domain', ok: diklaim,
-      isi: diklaim ? `${perkDomain.slot || 3} domain gratis masuk ke akunmu` : `${perkDomain?.slot || 3} domain .my.id, .web.id, atau .biz.id gratis tahun pertama`,
+      isi: diklaim ? `${perkDomain.slot || 3} domain gratis masuk ke akunmu` : `${perkDomain?.slot || 3} domain .my.id, .web.id, atau .biz.id gratis untuk akunmu sendiri, tahun pertama`,
       aksi: diklaim ? null : <button className="btn btn-primary btn-sm" type="button" onClick={onKlaim} disabled={!buka || sibuk}>{sibuk ? 'Sebentar…' : 'Klaim sekarang'}</button>,
     },
     {
@@ -319,6 +320,17 @@ export default function StarterPack({ children }) {
           <PanelLangkah me={me} perkDomain={perkDomain} buka={buka} tutupAt={tutupAt} jamTutup={jamTutup}
             onKlaim={() => perkDomain && klaim(perkDomain)} onPilih={() => setDialog('domain')} sibuk={!!perkDomain && sibuk === perkDomain.slug} />
         )}
+        {me && (
+          <section className="sp-kartu" id="kartu" aria-label="Kartu anggota">
+            <h2 className="blok-judul">Kartu anggota kamu</h2>
+            <p className="blok-sub">Nomor join dan kotamu di peta. Simpan jadi gambar lalu bagikan ke sosmed, orang yang gabung lewat kamu tercatat di akunmu</p>
+            <KartuAnggota />
+            <a className="ka-ajak" href="/wall/?tampil=1">
+              <span><b>Kamu sudah ada di Dinding Developer Indonesia</b><small>Tampilkan nama dan kotamu, titik kotamu ikut menyala di peta</small></span>
+              <span className="tracker-pil">Buka Dinding</span>
+            </a>
+          </section>
+        )}
         {!me && <div className="hero">
           <div className="lockup">
             <Logo className="logo-hero" />
@@ -328,7 +340,7 @@ export default function StarterPack({ children }) {
           <p className="lead">
             {data?.pack?.status === 'tutup'
               ? 'Vol. 2 sudah ditutup. Terima kasih sudah ikut. Vol. berikutnya diumumkan di sini.'
-              : 'Perk dari produk lokal buat pembuat di Indonesia. Masuk sekali, klaim semuanya.'}
+              : 'Perk dari produk lokal buat pembuat di Indonesia. Tiap akun dapat jatah 3 domain gratis sendiri. Masuk sekali, klaim semuanya.'}
           </p>
           {!me && (
             <div className="aksi">
@@ -371,12 +383,6 @@ export default function StarterPack({ children }) {
           </div>
         )}
 
-        {me && (
-          <a className="ka-ajak" href="/card/">
-            <span><b>Kartu anggota OpenIndo kamu sudah jadi</b><small>Nomor join, kotamu di peta, siap dibagikan ke sosmed</small></span>
-            <span className="tracker-pil">Lihat kartu</span>
-          </a>
-        )}
 
         {me && data && (
           <>

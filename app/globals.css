@@ -626,3 +626,11 @@ footer span a{text-decoration:underline;text-underline-offset:3px}
 .vol-pilih button[aria-selected=true]{background:var(--muted);color:var(--fg)}
 .vol-pilih button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
 @media (max-width:639px){.vol-pilih button{padding:0 12px;gap:6px}}
+
+.sp-kartu{margin:40px 0 48px}
+.dw-cara{list-style:none;padding:0;margin:0 0 32px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.dw-cara li{display:flex;flex-direction:column;gap:4px;padding:16px 20px;border-radius:12px;background:var(--muted)}
+.dw-cara b{font-weight:500;font-size:14px}
+.dw-cara span{font-size:13px;line-height:20px;color:var(--muted-fg);flex:1}
+.dw-cara a{font-size:13px;margin-top:8px;color:var(--fg)}
+@media (max-width:720px){.dw-cara{grid-template-columns:1fr}}
