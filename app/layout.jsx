@@ -3,7 +3,7 @@ import './globals.css';
 export const metadata = {
   metadataBase: new URL('https://openindo.com'),
   title: 'OpenIndo Starter Pack · Alat dan layanan buat pembuat di Indonesia',
-  description: 'OpenIndo Starter Pack Vol. 1: perk gratis dan potongan harga dari produk lokal buat pembuat di Indonesia.',
+  description: 'OpenIndo Starter Pack Vol. 2: perk gratis dan potongan harga dari produk lokal buat pembuat di Indonesia.',
   icons: { icon: { url: '/aset/openindo-favicon.svg', type: 'image/svg+xml' } },
   openGraph: { siteName: 'OpenIndo', locale: 'id_ID', type: 'website' },
 };

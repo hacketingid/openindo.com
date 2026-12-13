@@ -99,7 +99,7 @@ function PanelLangkah({ me, perkDomain, buka, tutupAt, jamTutup, onKlaim, onPili
       <header className="langkah-kepala">
         <div>
           <h1>Starter Pack kamu</h1>
-          <p>{buka ? <>Tutup {jamTutup()} WIB, <b>{sisaWaktu}</b>. Domain yang belum dipilih hangus.</> : 'Vol. 1 sudah ditutup. Domain yang sudah terdaftar tetap milikmu.'}</p>
+          <p>{buka ? <>Tutup {jamTutup()} WIB, <b>{sisaWaktu}</b>. Domain yang belum dipilih hangus.</> : 'Vol. 2 sudah ditutup. Domain yang sudah terdaftar tetap milikmu.'}</p>
         </div>
         <div className="langkah-sisa"><b className="mono">{sisa}</b><span>domain siap dipilih</span></div>
       </header>
@@ -268,11 +268,11 @@ export default function StarterPack({ children }) {
           <div className="lockup">
             <Logo className="logo-hero" />
             <h1>Starter Pack</h1>
-            <span className="vol">Vol. 1 · Desember 2026</span>
+            <span className="vol">Vol. 2 · Desember 2026</span>
           </div>
           <p className="lead">
             {data?.pack?.status === 'tutup'
-              ? 'Vol. 1 sudah ditutup. Terima kasih sudah ikut. Vol. berikutnya diumumkan di sini.'
+              ? 'Vol. 2 sudah ditutup. Terima kasih sudah ikut. Vol. berikutnya diumumkan di sini.'
               : 'Perk dari produk lokal buat pembuat di Indonesia. Masuk sekali, klaim semuanya.'}
           </p>
           {!me && (
@@ -334,7 +334,7 @@ export default function StarterPack({ children }) {
       </main>
 
       <footer>
-        <span>OpenIndo Starter Pack · Vol. 1</span>
+        <span>OpenIndo Starter Pack · Vol. 2 · Desember 2026. Vol. 1 · Oktober 2026: <a href={utm('https://indo.domains/')}>domain gratis indo.domains</a></span>
         <nav><a href="/free/">Katalog</a><a href={utm('https://indo.domains/terms/')}>Ketentuan</a><a href={utm('https://indo.domains/privacy/')}>Privasi</a></nav>
       </footer>
       <div className="raksasa" aria-hidden="true"><Logo label="" /></div>
