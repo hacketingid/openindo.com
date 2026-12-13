@@ -542,3 +542,43 @@ button.tracker-pil{font:inherit;font-size:13px;border:0;cursor:pointer}
 }
 .tambah-blok .tracker-sisa{display:none}
 .tambah-blok .tracker-kepala{justify-content:flex-start}
+
+/* premium: domain khusus anggota (13 Des 2026) */
+.prem-masuk{margin-top:24px}
+.prem-masuk svg{margin-right:2px}
+.prem-daftar{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+.prem-daftar li{display:flex;align-items:center;gap:16px;min-height:56px;border-bottom:1px solid var(--border)}
+.prem-nama{flex:1;min-width:0;font:500 15px/20px var(--mono);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.prem-nama .dn i{font-style:normal;color:var(--muted-fg)}
+.prem-harga{display:flex;align-items:baseline;gap:8px;font-size:14px;line-height:20px;font-variant-numeric:tabular-nums}
+.prem-harga s{color:var(--muted-fg);font-size:13px}
+.prem-harga b{font-weight:500}
+.prem-daftar.skeleton .tulang{display:block;width:60%;height:14px;border-radius:4px;background:var(--muted)}
+.prem-lagi{margin-top:32px;display:flex;justify-content:center}
+.prem-kosong{margin-top:32px;padding:32px 0;color:var(--muted-fg);font-size:14px;line-height:20px}
+.prem-kosong .btn{margin-top:12px}
+.prem-catatan{margin:40px 0 0;max-width:560px;font-size:13px;line-height:20px;color:var(--muted-fg)}
+.prem-milik{margin:0 0 32px;padding:16px 20px;border:1px solid var(--border);border-radius:8px}
+.prem-milik h2{margin:0 0 8px;font-size:13px;line-height:20px;font-weight:500;color:var(--muted-fg)}
+.prem-milik ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 24px}
+.prem-milik li{display:flex;gap:12px;align-items:baseline;font:500 14px/20px var(--mono)}
+.prem-milik li .dn i{font-style:normal;color:var(--muted-fg)}
+.prem-milik a{font:400 13px/20px var(--font);color:var(--muted-fg)}
+.prem-milik a:hover{color:var(--fg)}
+.dialog-beli h2 .dn i{font-style:normal;color:var(--muted-fg)}
+.beli-rinci{margin:20px 0 0;padding:0;border-top:1px solid var(--border)}
+.beli-rinci div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--border);font-size:14px;line-height:20px}
+.beli-rinci dt{color:var(--muted-fg)}
+.beli-rinci dd{margin:0;font-variant-numeric:tabular-nums}
+.beli-rinci dd .dn i{font-style:normal;color:var(--muted-fg)}
+.beli-setuju{display:flex;gap:10px;align-items:flex-start;margin:20px 0 16px;font-size:13px;line-height:20px;color:var(--muted-fg);cursor:pointer}
+.beli-setuju input{margin:3px 0 0;flex:none}
+.beli-setuju a{color:var(--fg)}
+.beli-galat{margin:0 0 12px;font-size:13px;line-height:20px;color:var(--bad)}
+.beli-qr{margin:20px auto 0;width:248px;padding:8px;border-radius:8px;background:#fff}
+.beli-qr img{display:block;width:232px;height:232px;image-rendering:pixelated}
+.beli-aksi{margin-top:20px}
+@media (max-width:640px){
+  .prem-daftar{grid-template-columns:1fr}
+  .prem-harga s{display:none}
+}

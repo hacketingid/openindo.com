@@ -25,6 +25,7 @@ export function NavLinks({ aktif }) {
       <a href="/" aria-current={aktif === 'pack' ? 'page' : undefined}>Starter Pack</a>
       <a href="/wall/" aria-current={aktif === 'wall' ? 'page' : undefined}>Dinding</a>
       <a href="/open-source/" aria-current={aktif === 'os' ? 'page' : undefined}>Open Source</a>
+      <a href="/premium/" aria-current={aktif === 'premium' ? 'page' : undefined}>Premium</a>
       <a href="/card/" aria-current={aktif === 'card' ? 'page' : undefined}>Kartu</a>
     </div>
   );
