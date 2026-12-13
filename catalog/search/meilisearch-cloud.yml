@@ -1,0 +1,14 @@
+name: Meilisearch Cloud
+url: https://www.meilisearch.com
+category: search
+summary: Mesin pencari full-text yang mudah dipasang, dengan paket gratis untuk proyek kecil.
+highlight: "10.000 dokumen"
+limits:
+  - Paket gratis 10.000 dokumen
+  - Satu proyek per akun gratis
+  - Pencarian instan dengan typo tolerance
+  - API key terkelola
+type: free-tier
+source: https://www.meilisearch.com/pricing
+checked: 2026-12-13
+tags: [search, fulltext, api]
