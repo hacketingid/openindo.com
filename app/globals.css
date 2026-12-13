@@ -166,7 +166,7 @@ footer a:hover{color:var(--fg)}
 .kupon{font:600 20px/28px var(--mono);letter-spacing:.04em}
 .kosong{grid-column:1/-1;border:1px dashed var(--border);border-radius:12px;padding:32px;text-align:center;font-size:14px;color:var(--muted-fg)}
 .skeleton .card{height:154px;background:var(--muted);border-color:var(--muted)}
-.skeleton #kartuPartner{height:auto;background:var(--card);border-color:var(--border)}
+.skeleton .kartu-partner{height:auto;background:var(--card);border-color:var(--border)}
 @media (max-width:767px){
   .grid{grid-template-columns:1fr;gap:12px}
   .card .kepala{padding:12px}

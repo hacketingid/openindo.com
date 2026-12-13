@@ -26,19 +26,23 @@ function TombolMasuk({ besar }) {
   );
 }
 
+// Slot untuk produk lain yang mau menaruh perk. Ketentuannya dibicarakan lewat email, tidak ditulis di halaman.
+const SUBJEK_PARTNER = encodeURIComponent('Slot partner Starter Pack OpenIndo');
 function KartuPartner() {
   return (
-    <div className="card" id="kartuPartner">
+    <div className="card kartu-partner">
       <div className="kepala">
         <div className="logo"><IkonPlus /></div>
-        <div className="judul"><h3>Produk kamu</h3></div>
-        <a className="btn btn-outline btn-sm" href="mailto:halo@openindo.com?subject=Perk%20Starter%20Pack%20Vol.%201">Ajukan</a>
+        <div className="judul"><h3>Slot partner</h3></div>
+        <a className="btn btn-outline btn-sm" href={`mailto:halo@openindo.com?subject=${SUBJEK_PARTNER}`}>Ajukan</a>
       </div>
-      <p className="desc">Punya produk buat pembuat di Indonesia? Taruh kredit, masa gratis, atau potongan harga di Vol. 1.</p>
-      <div className="strip redup">Slot partner</div>
+      <p className="desc">Punya produk buat developer dan pembuat di Indonesia? Taruh kredit, masa gratis, atau potongan harga di Starter Pack.</p>
+      <div className="strip redup">Slot tersedia</div>
     </div>
   );
 }
+// Jumlah slot partner supaya baris kartu selalu penuh (minimal 2).
+const slotPartner = (n) => [...Array(n % 2 ? 1 : 2)].map((_, i) => <KartuPartner key={`partner-${i}`} />);
 
 // Cara kontribusi + bonusnya hari ini. Bonus diberikan saat PR diterima (kode ajakan di berkasnya).
 function KartuGithub() {
@@ -277,11 +281,11 @@ export default function StarterPack({ children }) {
 
         {!me && (
           data ? (
-          <div className="grid">{data.perks.map(kartu)}<KartuPartner /></div>
+          <div className="grid">{data.perks.map(kartu)}{slotPartner(data.perks.length)}</div>
         ) : gagal ? (
-          <div className="grid"><div className="kosong">Daftar perk gagal dimuat. Muat ulang halaman sebentar lagi.</div><KartuPartner /></div>
+          <div className="grid"><div className="kosong">Daftar perk gagal dimuat. Muat ulang halaman sebentar lagi.</div>{slotPartner(1)}</div>
         ) : (
-          <div className="grid skeleton" aria-busy="true"><div className="card" /><div className="card" /><div className="card" /><KartuPartner /></div>
+          <div className="grid skeleton" aria-busy="true"><div className="card" /><div className="card" />{slotPartner(2)}</div>
         )
         )}
 
@@ -318,7 +322,7 @@ export default function StarterPack({ children }) {
         {me && data && (
           <>
             <h2 className="blok-judul">Perk dari produk lokal</h2>
-            <div className="grid">{data.perks.map(kartu)}<KartuPartner /></div>
+            <div className="grid">{data.perks.map(kartu)}{slotPartner(data.perks.length)}</div>
           </>
         )}
 

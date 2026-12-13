@@ -21,8 +21,8 @@ export default function Halaman() {
             <details key={t}><summary>{t}<IkonPanah /></summary><p>{j}</p></details>
           ))}
           <details>
-            <summary>Mau ikut naruh perk?<IkonPanah /></summary>
-            <p>Kabari kami di <a href="mailto:halo@openindo.com">halo@openindo.com</a>, sebut nama produk dan perk yang mau kamu kasih.</p>
+            <summary>Mau produkmu ada di Starter Pack?<IkonPanah /></summary>
+            <p>Slot partner terbuka untuk produk yang berguna bagi developer dan pembuat di Indonesia. Kirim nama produk dan perk yang mau kamu kasih ke <a href="mailto:halo@openindo.com?subject=Slot%20partner%20Starter%20Pack%20OpenIndo">halo@openindo.com</a>, kami balas dengan detail slotnya.</p>
           </details>
         </section>
       </StarterPack>
