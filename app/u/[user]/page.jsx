@@ -24,7 +24,7 @@ export function generateMetadata({ params }) {
     title: judul,
     description: desk,
     alternates: { canonical: `/@${o.user}` },
-    openGraph: { title: judul, description: desk, url: `/@${o.user}`, type: 'profile', ...(o.foto ? { images: [`/avatars/${o.user}.png`] } : {}) },
+    openGraph: { title: judul, description: desk, url: `/@${o.user}`, type: 'profile', images: [o.foto ? `/avatars/${o.user}.png` : 'https://openindo.com/aset/og.png'] },
     twitter: { card: 'summary' },
   };
 }

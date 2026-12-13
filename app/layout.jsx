@@ -5,7 +5,8 @@ export const metadata = {
   title: 'OpenIndo Starter Pack · Alat dan layanan buat pembuat di Indonesia',
   description: 'OpenIndo Starter Pack Vol. 2: perk gratis dan potongan harga dari produk lokal buat pembuat di Indonesia.',
   icons: { icon: { url: '/aset/openindo-favicon.svg', type: 'image/svg+xml' } },
-  openGraph: { siteName: 'OpenIndo', locale: 'id_ID', type: 'website' },
+  openGraph: { siteName: 'OpenIndo', locale: 'id_ID', type: 'website', images: [{ url: 'https://openindo.com/aset/og.png', width: 1200, height: 630, alt: 'OpenIndo' }] },
+  twitter: { card: 'summary_large_image', images: ['https://openindo.com/aset/og.png'] },
 };
 
 export const viewport = { width: 'device-width', initialScale: 1 };
