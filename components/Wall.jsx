@@ -4,6 +4,7 @@ import { REPO } from '@/lib/site';
 import { api, urlMasukGoogle } from '@/lib/api';
 import Overlay from './Overlay';
 import PetaTitik from './PetaTitik';
+import { KOTA, rapikanKota } from '@/lib/kota.mjs';
 
 const USER = /^[a-z0-9](?:[a-z0-9]|-(?=[a-z0-9])){0,38}$/;
 const awal = (s) => s.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
@@ -114,8 +115,15 @@ export default function Wall({ orang, kota }) {
     return () => removeEventListener('keydown', esc);
   }, []);
   const tampil = useMemo(() => (pilih ? orang.filter((o) => o.kota === pilih) : orang), [orang, pilih]);
+  // Kota anggota yang memilih tampil ikut peta dan peringkat, dirapikan dengan aturan yang sama dengan Dinding GitHub.
+  const anggotaKota = useMemo(() => anggota.map((a) => (a.kota ? { ...a, kotaRapi: rapikanKota(a.kota) } : a)), [anggota]);
+  const kotaSemua = useMemo(() => {
+    const hit = new Map(kota.map((k) => [k.nama, k.n]));
+    for (const a of anggotaKota) if (a.kotaRapi) hit.set(a.kotaRapi, (hit.get(a.kotaRapi) || 0) + 1);
+    return [...hit].map(([nama, n]) => ({ nama, n, ll: KOTA[nama] || null })).sort((x, y) => y.n - x.n || x.nama.localeCompare(y.nama, 'id'));
+  }, [kota, anggotaKota]);
   // Dinding selalu terasa penuh: sisa petak kosong sampai kelipatan baris, minimal 3 baris.
-  const petakAnggota = pilih ? [] : anggota;
+  const petakAnggota = pilih ? anggotaKota.filter((a) => a.kotaRapi === pilih) : anggotaKota;
   const terisi = tampil.length + petakAnggota.length;
   const kosong = Math.max(36 - terisi, (12 - (terisi % 12)) % 12);
   return (
@@ -123,15 +131,15 @@ export default function Wall({ orang, kota }) {
       <div className="dw-aksi">
         <button className="btn btn-primary" type="button" onClick={() => setBuka(true)}>Tambah namamu</button>
         <button className="btn btn-outline" type="button" onClick={() => setBukaTampil(true)}>Tampilkan namaku</button>
-        <p className="dw-meta mono">{orang.length} developer · {anggota.length} anggota Starter Pack · {kota.length} kota · bonus domain sampai 13 Des 22.45 WIB</p>
+        <p className="dw-meta mono">{orang.length} developer · {anggota.length} anggota Starter Pack · {kotaSemua.length} kota · bonus domain sampai 13 Des 22.45 WIB</p>
       </div>
 
       <section className="dw-sebaran" aria-label="Sebaran developer">
-        <PetaTitik kota={kota} sorot={pilih} onPilih={(n) => setPilih(pilih === n ? null : n)} />
+        <PetaTitik kota={kotaSemua} sorot={pilih} onPilih={(n) => setPilih(pilih === n ? null : n)} />
         <div className="dw-peringkat">
           <h2>Kota teratas</h2>
           <ol>
-            {kota.slice(0, 10).map((k) => (
+            {kotaSemua.slice(0, 10).map((k) => (
               <li key={k.nama}>
                 <button type="button" onClick={() => setPilih(pilih === k.nama ? null : k.nama)} aria-pressed={pilih === k.nama}>
                   <span className={k.ll ? 'dw-tanda' : 'dw-tanda luar'} />
@@ -141,7 +149,7 @@ export default function Wall({ orang, kota }) {
               </li>
             ))}
           </ol>
-          {kota.length < 10 && <p className="dw-ajak">Kotamu belum ada? Tambah namamu, titiknya langsung menyala</p>}
+          {kotaSemua.length < 10 && <p className="dw-ajak">Kotamu belum ada? Tambah namamu, titiknya langsung menyala</p>}
         </div>
       </section>
 
@@ -163,7 +171,7 @@ export default function Wall({ orang, kota }) {
             <li key={`a${a.nomor}`} className="dw-anggota">
               <span className="dw-petak" tabIndex={0} aria-label={a.nama ? `${a.nama}, ${a.kota}` : `Anggota nomor ${a.nomor}`}>
                 <span className="dw-inisial">{a.inisial}</span>
-                <span className="dw-cap"><b>{a.nama || `Anggota #${a.nomor}`}</b>{a.kota || 'Starter Pack'}</span>
+                <span className="dw-cap"><b>{a.nama || `Anggota #${a.nomor}`}</b>{a.kotaRapi || 'Starter Pack'}</span>
               </span>
             </li>
           ))}
