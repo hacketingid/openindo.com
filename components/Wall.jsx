@@ -79,7 +79,7 @@ function FormTampil({ buka, onTutup, onBerubah }) {
           <a className="btn btn-primary" href="/">Buka Starter Pack</a>
         </>)}
         {st.anggota && (<>
-          <p className="sub">Anggota #{st.nomor}. Nama dan kota ini tampil publik di Dinding, bisa disembunyikan kapan saja</p>
+          <p className="sub">Nama dan kota ini tampil publik di Dinding, bisa disembunyikan kapan saja</p>
           <label>Nama<input value={f.nama} onChange={(e) => setF({ ...f, nama: e.target.value })} maxLength={40} placeholder="Budi Santoso" /></label>
           <label>Kota<input value={f.kota} onChange={(e) => setF({ ...f, kota: e.target.value })} maxLength={40} placeholder="Bandung" /></label>
           {pesan && <p className="dw-ket" role="status">{pesan}</p>}
@@ -97,6 +97,9 @@ function Foto({ o, segera }) {
     : <img src={`/avatars/${o.user}.png`} alt="" loading={segera ? 'eager' : 'lazy'} onError={() => setGagal(true)} />;
 }
 
+// Jumlah kolom petak di layar lebar; kotak kosong mengisi baris terakhir sampai penuh.
+const KOLOM = 20;
+
 export default function Wall({ orang, kota }) {
   const [pilih, setPilih] = useState(null);
   const [buka, setBuka] = useState(false);
@@ -108,6 +111,7 @@ export default function Wall({ orang, kota }) {
     muatAnggota();
     // Balik dari halaman masuk: buka formulir tampil langsung.
     if (new URLSearchParams(location.search).get('tampil') === '1') { setBukaTampil(true); history.replaceState(null, '', '/wall/'); }
+    else if (location.hash === '#tambah') { setBuka(true); history.replaceState(null, '', '/wall/'); }
   }, []);
   useEffect(() => {
     const esc = (e) => { if (e.key === 'Escape') { setBuka(false); setBukaTampil(false); } };
@@ -125,7 +129,7 @@ export default function Wall({ orang, kota }) {
   // Dinding selalu terasa penuh: sisa petak kosong sampai kelipatan baris, minimal 3 baris.
   const petakAnggota = pilih ? anggotaKota.filter((a) => a.kotaRapi === pilih) : anggotaKota;
   const terisi = tampil.length + petakAnggota.length;
-  const kosong = Math.max(36 - terisi, (12 - (terisi % 12)) % 12);
+  const kosong = Math.max(36 - terisi, (KOLOM - (terisi % KOLOM)) % KOLOM);
   return (
     <>
       <div className="dw-aksi">
@@ -169,10 +173,10 @@ export default function Wall({ orang, kota }) {
           ))}
           {petakAnggota.map((a) => (
             <li key={`a${a.nomor}`} className={`dw-anggota dw-w${a.nomor % 8}`}>
-              <span className="dw-petak" tabIndex={0} aria-label={a.nama ? `${a.nama}, ${a.kota}` : `Anggota nomor ${a.nomor}`}>
+              <a href={a.pid ? `/m/${a.pid}/` : undefined} aria-label={a.nama ? `${a.nama}, ${a.kota}` : (a.panggilan || 'Anggota Starter Pack')}>
                 <span className="dw-inisial">{a.inisial}</span>
-                <span className="dw-cap"><b>{a.nama || `Anggota #${a.nomor}`}</b>{a.kotaRapi || 'Starter Pack'}</span>
-              </span>
+                <span className="dw-cap"><b>{a.nama || a.panggilan || 'Anggota'}</b>{a.kotaRapi || 'Starter Pack'}</span>
+              </a>
             </li>
           ))}
           <li><button type="button" className="dw-tempat" onClick={() => setBuka(true)} aria-label="Tambah namamu">+</button></li>
