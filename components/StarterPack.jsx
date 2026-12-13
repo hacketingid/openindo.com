@@ -117,6 +117,58 @@ function PanelLangkah({ me, perkDomain, buka, tutupAt, jamTutup, onKlaim, onPili
 }
 
 /** Seluruh bagian halaman yang bergantung pada sesi dan data pack. `children` = konten statis di bawah kartu (FAQ). */
+// Pilihan volume Starter Pack. Vol. 1 = domain gratis indo.domains (Oktober 2026), Vol. 2 = Starter Pack OpenIndo.
+const VOLUME = [{ id: '2', nama: 'Vol. 2', bulan: 'Desember 2026' }, { id: '1', nama: 'Vol. 1', bulan: 'Oktober 2026' }];
+function PilihVol({ vol, onPilih }) {
+  const tombol = useRef([]);
+  const geser = (e, i) => {
+    const arah = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+    if (!arah) return;
+    e.preventDefault();
+    const j = (i + arah + VOLUME.length) % VOLUME.length;
+    onPilih(VOLUME[j].id); tombol.current[j]?.focus();
+  };
+  return (
+    <div className="vol-pilih" role="tablist" aria-label="Volume Starter Pack">
+      {VOLUME.map((v, i) => (
+        <button key={v.id} ref={(el) => { tombol.current[i] = el; }} type="button" role="tab" aria-selected={vol === v.id}
+          tabIndex={vol === v.id ? 0 : -1} onClick={() => onPilih(v.id)} onKeyDown={(e) => geser(e, i)}>
+          {v.nama}<span>{v.bulan}</span>
+        </button>
+      ))}
+    </div>
+  );
+}
+
+function ArsipVol1({ me, onKembali }) {
+  return (
+    <>
+      <div className="hero">
+        <div className="lockup">
+          <Logo className="logo-hero" />
+          <h1>Starter Pack</h1>
+          <span className="vol">Vol. 1 · Oktober 2026</span>
+        </div>
+        <p className="lead">Domain gratis dari indo.domains. Vol. 1 sudah selesai, domain yang terdaftar tetap milik pemiliknya.</p>
+        <div className="aksi">
+          <button className="btn btn-outline btn-lg" type="button" onClick={onKembali}>Lihat Vol. 2 yang sedang berjalan</button>
+        </div>
+      </div>
+      <div className="grid">
+        <div className="card">
+          <div className="kepala">
+            <div className="logo"><img src="/aset/indo-domains-ikon.svg" alt="" /></div>
+            <div className="judul"><h3>indo.domains</h3></div>
+            {me && <a className="btn btn-outline btn-sm" href={utm('https://app.indo.domains/domains/')} target="_blank" rel="noopener">Lihat domain</a>}
+          </div>
+          <p className="desc">Registrar domain Indonesia yang bisa dipakai lewat AI agent.</p>
+          <div className="strip redup">Domain .my.id, .web.id, .biz.id gratis tahun pertama · Selesai</div>
+        </div>
+      </div>
+    </>
+  );
+}
+
 export default function StarterPack({ children }) {
   const [data, setData] = useState(null);
   const [gagal, setGagal] = useState(false);
@@ -125,6 +177,7 @@ export default function StarterPack({ children }) {
   const [menu, setMenu] = useState(false);
   const [sibuk, setSibuk] = useState(null);
   const [kilau, setKilau] = useState(null);
+  const [vol, setVol] = useState('2'); // pilihan volume, tanpa mengubah alamat (13 Des 2026)
   const akunRef = useRef(null);
 
   const me = data?.me || null;
@@ -260,6 +313,8 @@ export default function StarterPack({ children }) {
       </nav>
 
       <main>
+        <PilihVol vol={vol} onPilih={setVol} />
+        {vol === '1' ? <ArsipVol1 me={me} onKembali={() => setVol('2')} /> : <>
         {me && data && (
           <PanelLangkah me={me} perkDomain={perkDomain} buka={buka} tutupAt={tutupAt} jamTutup={jamTutup}
             onKlaim={() => perkDomain && klaim(perkDomain)} onPilih={() => setDialog('domain')} sibuk={!!perkDomain && sibuk === perkDomain.slug} />
@@ -331,6 +386,7 @@ export default function StarterPack({ children }) {
         )}
 
         {children}
+        </>}
       </main>
 
       <footer>

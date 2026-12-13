@@ -595,3 +595,12 @@ button.tracker-pil{font:inherit;font-size:13px;border:0;cursor:pointer}
   .kat-sisi{margin:0 -12px;padding:0 12px}
 }
 footer span a{text-decoration:underline;text-underline-offset:3px}
+
+/* Pilihan volume Starter Pack (13 Des 2026): alamat tetap openindo.com */
+.vol-pilih{display:flex;gap:4px;width:max-content;max-width:100%;margin:0 auto 16px;padding:4px;border:1px solid var(--border);border-radius:999px;background:var(--card)}
+.vol-pilih button{display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 14px;border:0;border-radius:999px;background:none;color:var(--muted-fg);font-family:inherit;font-size:13px;line-height:20px;font-weight:500;cursor:pointer;white-space:nowrap;transition:color .15s,background-color .15s}
+.vol-pilih button span{font-family:var(--mono);font-size:12px;font-weight:400}
+.vol-pilih button:hover{color:var(--fg)}
+.vol-pilih button[aria-selected=true]{background:var(--muted);color:var(--fg)}
+.vol-pilih button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+@media (max-width:639px){.vol-pilih button{padding:0 12px;gap:6px}}
