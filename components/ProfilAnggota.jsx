@@ -41,11 +41,34 @@ export default function ProfilAnggota({ github = {} }) {
   return (
     <>
       <section className="pm-atas">
-        <span className={`pm-petak dw-w${d.nomor % 8}`}><span className="dw-inisial">{d.inisial}</span></span>
+        <span className={`pm-avatar${ghUser ? '' : ' pm-coret'}`}>
+          <span className={`pm-petak dw-w${d.nomor % 8}`}><span className="dw-inisial">{d.inisial}</span></span>
+          {!ghUser && (
+            <>
+              {/* Balutan coretan tangan: belum terverifikasi GitHub */}
+              <svg className="pm-balut" viewBox="0 0 160 160" aria-hidden="true">
+                <path d="M80 9c34-2 66 22 69 58 4 39-24 77-66 79-41 2-72-27-73-65C9 43 37 13 77 10c20-1 38 5 51 15" />
+                <path d="M84 4c37 2 67 30 66 67" className="pm-balut-2" />
+              </svg>
+              <span className="pm-tag">kenapa belum ada foto profil?</span>
+            </>
+          )}
+        </span>
         <div>
           <h1>{judul}</h1>
           <p className="pf-sub mono">{d.kota ? `${d.kota} · ` : ''}Anggota Starter Pack sejak {tgl(d.sejak, true)}</p>
-          <Verifikasi google={d.google} github={!!ghUser} githubUser={ghUser} aksiGithub={d.milikmu ? '/wall/#tambah' : null} />
+          <div className="pm-vf">
+            <Verifikasi google={d.google} github={!!ghUser} githubUser={ghUser} aksiGithub={d.milikmu ? '/wall/#tambah' : null} />
+            {!ghUser && (
+              <span className="pm-catatan" aria-hidden="true">
+                <svg viewBox="0 0 90 46" width="90" height="46">
+                  <path d="M86 6C64 4 40 10 26 24 18 32 13 38 9 42" />
+                  <path d="M4 30c2 5 4 9 5 13 5-1 10-2 15-2" />
+                </svg>
+                <span>{d.milikmu ? <>sambungkan GitHub,<br />fotomu langsung muncul</> : <>belum sambung GitHub,<br />jadi belum ada foto</>}</span>
+              </span>
+            )}
+          </div>
           <div className="pf-aksi">
             <SalinTautan url={`https://openindo.com/m/${pid}/`} />
             {d.milikmu

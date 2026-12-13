@@ -674,3 +674,20 @@ footer span a{text-decoration:underline;text-underline-offset:3px}
 .vf li.vf-belum svg:not(.vf-centang){opacity:.45;filter:grayscale(1)}
 .vf a{color:var(--fg);text-underline-offset:2px}
 .vf-centang{flex:none}
+
+/* coretan tangan profil belum verifikasi GitHub */
+@font-face{font-family:Caveat;src:url(/fonts/caveat-600-latin.woff2) format('woff2');font-weight:600;font-display:swap}
+.pm-avatar{position:relative;flex:none;display:block;width:112px;height:112px}
+.pm-coret{margin:8px 12px 20px 8px}
+.pm-balut{position:absolute;inset:-18px;width:calc(100% + 36px);height:calc(100% + 36px);overflow:visible;pointer-events:none}
+.pm-balut path{fill:none;stroke:#ef3340;stroke-width:3;stroke-linecap:round;stroke-dasharray:520;stroke-dashoffset:520;animation:pm-gores .9s cubic-bezier(.4,0,.2,1) .3s forwards}
+.pm-balut .pm-balut-2{stroke-width:2;opacity:.6;animation-delay:.9s}
+.pm-tag{position:absolute;left:-12px;bottom:-30px;transform:rotate(-4deg);transform-origin:left;white-space:nowrap;font:600 18px/1 Caveat,cursive;color:#ef3340}
+.pm-vf{position:relative;display:flex;align-items:flex-end;flex-wrap:wrap;gap:0 4px}
+.pm-catatan{display:flex;align-items:flex-start;gap:2px;margin:0 0 -8px;color:#ef3340;font:600 20px/20px Caveat,cursive;transform:rotate(-3deg);opacity:0;animation:pm-muncul .4s ease-out 1.2s forwards}
+.pm-catatan svg{flex:none;margin-top:4px}
+.pm-catatan path{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@keyframes pm-gores{to{stroke-dashoffset:0}}
+@keyframes pm-muncul{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.pm-balut path{animation:none;stroke-dashoffset:0}.pm-catatan{animation:none;opacity:1}}
+@media (max-width:560px){.pm-coret{margin:16px 0 28px 16px}.pm-catatan{margin:4px 0 0 40px;align-items:flex-end}.pm-catatan svg{transform:scaleY(-1);margin:0 0 4px}}
