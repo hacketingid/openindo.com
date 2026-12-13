@@ -12,7 +12,7 @@ const PESAN = {
 };
 
 const BONUS = {
-  syarat: 'Bonus domain khusus akun GitHub berumur lebih dari 30 hari dengan minimal satu repo publik. Profilmu tetap terverifikasi',
+  syarat: 'Bonus domain khusus akun GitHub berumur lebih dari 30 hari. Profilmu tetap terverifikasi',
   sudah: 'Bonus Dinding sudah pernah kamu terima',
   tutup: 'Masa bonus sudah lewat. Profilmu tetap terverifikasi',
   tidak: '',

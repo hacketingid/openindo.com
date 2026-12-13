@@ -91,7 +91,7 @@ export default function ProfilAnggota({ github = {} }) {
         <section className="pf-ajak pm-klaim">
           <div>
             <h2>Klaim username kamu</h2>
-            <p>Sekarang profilmu pakai alamat acak. Sambungkan GitHub, alamatnya langsung jadi openindo.com/@username dengan foto GitHub. Akun GitHub berumur lebih dari 30 hari dengan minimal satu repo publik dapat bonus domain</p>
+            <p>Sekarang profilmu pakai alamat acak. Sambungkan GitHub, alamatnya langsung jadi openindo.com/@username dengan foto GitHub. Akun GitHub berumur lebih dari 30 hari dapat bonus domain</p>
           </div>
           <a className="btn btn-primary" href="/api/openindo/github/start">Sambungkan GitHub</a>
         </section>
