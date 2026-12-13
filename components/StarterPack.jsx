@@ -194,9 +194,10 @@ export default function StarterPack({ children }) {
       if (p.habis) return tombol('Klaim', null, true);
       return tombol('Lihat kode', () => klaim(p), mati);
     }
+    // Perk tautan = penawaran publik partner: langsung dibuka, tanpa klaim (13 Des 2026).
     if (p.jenis === 'link') {
-      if (p.diklaim && p.url) return <a className="btn btn-outline btn-sm" href={utm(p.url)} target="_blank" rel="noopener">Buka</a>;
-      return tombol('Ambil', () => klaim(p), mati);
+      if (p.url) return <a className="btn btn-outline btn-sm" href={utm(p.url)} target="_blank" rel="noopener">Lihat domain</a>;
+      return tombol('Segera', null, true);
     }
     if (p.jenis === 'domain') {
       if (p.diklaim) {
