@@ -1,0 +1,14 @@
+name: ipinmail
+url: https://temp.ipinwizz.my.id
+category: email
+summary: Layanan inbox sementara berbasis Cloudflare Email Routing dan Worker, menerima email di banyak domain tanpa biaya.
+highlight: "Inbox tanpa batas"
+limits:
+  - Inbox sementara tanpa registrasi
+  - Banyak domain aktif dalam satu layanan
+  - Email diteruskan lewat Cloudflare Worker
+  - API publik untuk membuat dan membaca inbox
+type: free-tier
+source: https://temp.ipinwizz.my.id
+checked: 2026-12-13
+tags: [email, inbox, temp-mail, cloudflare]
