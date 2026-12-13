@@ -582,3 +582,15 @@ button.tracker-pil{font:inherit;font-size:13px;border:0;cursor:pointer}
   .prem-daftar{grid-template-columns:1fr}
   .prem-harga s{display:none}
 }
+
+/* Nav HP (13 Des 2026): 6 tautan tidak muat di samping logo, jadi pindah ke baris kedua yang bisa digeser */
+@media (max-width:639px){
+  nav.top{height:auto;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"merk kanan" "link link";padding:0 12px}
+  nav.top .kiri-nav{display:contents}
+  nav.top .merk{grid-area:merk;height:56px;display:flex;align-items:center}
+  nav.top .kanan{grid-area:kanan}
+  nav.top .nav-link{grid-area:link;height:40px;align-items:center;gap:20px;overflow-x:auto;scrollbar-width:none;margin:0 -12px;padding:0 12px;border-top:1px solid var(--border)}
+  nav.top .nav-link::-webkit-scrollbar{display:none}
+  main{padding-top:112px}
+  .kat-sisi{margin:0 -12px;padding:0 12px}
+}
