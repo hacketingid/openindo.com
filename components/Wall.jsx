@@ -127,7 +127,10 @@ export default function Wall({ orang, kota }) {
     return [...hit].map(([nama, n]) => ({ nama, n, ll: KOTA[nama] || null })).sort((x, y) => y.n - x.n || x.nama.localeCompare(y.nama, 'id'));
   }, [kota, anggotaKota]);
   // Dinding selalu terasa penuh: sisa petak kosong sampai kelipatan baris, minimal 3 baris.
-  const petakAnggota = pilih ? anggotaKota.filter((a) => a.kotaRapi === pilih) : anggotaKota;
+  // Anggota yang GitHub-nya sudah punya petak dari pull request Dinding tidak dibuat petak kedua.
+  const userPR = new Set(orang.map((o) => String(o.user).toLowerCase()));
+  const anggotaUnik = anggotaKota.filter((a) => !(a.gh && userPR.has(a.gh)));
+  const petakAnggota = pilih ? anggotaUnik.filter((a) => a.kotaRapi === pilih) : anggotaUnik;
   const terisi = tampil.length + petakAnggota.length;
   const kosong = Math.max(36 - terisi, (KOLOM - (terisi % KOLOM)) % KOLOM);
   return (
@@ -135,7 +138,7 @@ export default function Wall({ orang, kota }) {
       <div className="dw-aksi">
         <button className="btn btn-primary" type="button" onClick={() => setBukaTampil(true)}>Tampilkan namaku</button>
         <a className="btn btn-outline" href="/api/openindo/github/start">Sambungkan GitHub</a>
-        <p className="dw-meta mono">{orang.length} developer · {anggota.length} anggota Starter Pack · {kotaSemua.length} kota · bonus domain sampai 13 Des 22.45 WIB</p>
+        <p className="dw-meta mono">{orang.length} developer · {anggotaUnik.length} anggota Starter Pack · {kotaSemua.length} kota · bonus domain sampai 13 Des 22.45 WIB</p>
       </div>
 
       <section className="dw-sebaran" aria-label="Sebaran developer">
@@ -159,7 +162,7 @@ export default function Wall({ orang, kota }) {
 
       <section className="dw-dinding" aria-label="Developer di dinding">
         <div className="dw-judul">
-          <h2>{pilih ? `Developer dari ${pilih}` : <><span className="dw-jumlah">{orang.length + anggota.length}</span> developer sudah gabung</>}</h2>
+          <h2>{pilih ? `Developer dari ${pilih}` : <><span className="dw-jumlah">{orang.length + anggotaUnik.length}</span> developer sudah gabung</>}</h2>
           {pilih && <button type="button" className="dw-reset" onClick={() => setPilih(null)}>Tampilkan semua</button>}
         </div>
         <ul className="dw-mosaik">
