@@ -345,7 +345,7 @@ export default function StarterPack({ children }) {
           <p className="lead">
             {data?.pack?.status === 'tutup'
               ? 'Vol. 2 sudah ditutup. Terima kasih sudah ikut. Vol. berikutnya diumumkan di sini.'
-              : 'Perk dari produk lokal buat pembuat di Indonesia. Tiap akun dapat jatah 3 domain gratis sendiri. Masuk sekali, klaim semuanya.'}
+              : 'Perk dari produk lokal buat pembuat di Indonesia. Tiap akun dapat jatah 10 domain gratis sendiri. Masuk sekali, klaim semuanya.'}
           </p>
           {!me && (
             <>
