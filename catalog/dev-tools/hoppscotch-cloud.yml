@@ -1,0 +1,14 @@
+name: Hoppscotch Cloud
+url: https://hoppscotch.io
+category: dev-tools
+summary: Klien API berbasis web untuk menguji HTTP, GraphQL, WebSocket, dan SSE langsung dari browser.
+highlight: "Koleksi tanpa batas"
+limits:
+  - Penggunaan klien tanpa akun
+  - Koleksi tersimpan di browser lokal
+  - Sinkronisasi awan di paket berbayar
+  - Berjalan penuh di browser
+type: free
+source: https://hoppscotch.io/pricing
+checked: 2026-12-13
+tags: [api, http, testing]
