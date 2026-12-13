@@ -293,6 +293,8 @@ main.kat{max-width:1120px}
 .dw-petak{position:relative;display:block;width:100%;height:100%;color:var(--fg);outline:none}
 .dw-petak:hover .dw-cap,.dw-petak:focus-visible .dw-cap{opacity:1}
 .dw-petak:focus-visible{box-shadow:inset 0 0 0 2px #52525b;border-radius:8px}
+.dw-form a.btn{display:flex;align-items:center;justify-content:center;width:100%;height:40px;margin-top:24px;font:500 14px var(--font);text-decoration:none}
+.dw-sembunyi{display:block;margin:16px auto 0}
 .dw-tempat{width:100%;height:100%;border:0;background:none;box-shadow:inset 0 0 0 1px var(--border);border-radius:8px;color:var(--muted-fg);font:300 28px var(--font);cursor:pointer;transition:color .15s,background-color .15s}
 .dw-tempat:hover{color:var(--fg);background:var(--muted)}
 .dw-form label{display:block;margin:16px 0 0;font-size:13px;line-height:20px;color:var(--muted-fg)}

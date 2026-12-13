@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useMemo, useState } from 'react';
 import { REPO } from '@/lib/site';
+import { api, urlMasukGoogle } from '@/lib/api';
 import Overlay from './Overlay';
 import PetaTitik from './PetaTitik';
 
@@ -32,6 +33,63 @@ function Form({ buka, onTutup }) {
   );
 }
 
+// Anggota Starter Pack memilih tampil dengan nama + kota, tanpa pull request.
+function FormTampil({ buka, onTutup, onBerubah }) {
+  const [st, setSt] = useState({ muat: true });
+  const [f, setF] = useState({ nama: '', kota: '' });
+  const [pesan, setPesan] = useState('');
+  const [kirim, setKirim] = useState(false);
+  useEffect(() => {
+    if (!buka) return;
+    setPesan(''); setSt({ muat: true });
+    api('/api/openindo/dinding/saya').then((r) => {
+      if (r.status === 401) return setSt({ tamu: true });
+      if (!r.ok) return setSt({ galat: true });
+      setSt({ anggota: r.anggota, nomor: r.nomor, tampil: r.tampil });
+      setF({ nama: r.nama || '', kota: r.kota || '' });
+    });
+  }, [buka]);
+  const simpan = async (e) => {
+    e.preventDefault(); setKirim(true); setPesan('');
+    const r = await api('/api/openindo/dinding/saya', { method: 'POST', body: JSON.stringify({ nama: f.nama, kota: f.kota }) });
+    setKirim(false);
+    if (!r.ok) return setPesan(r.message || 'Gagal menyimpan. Coba lagi');
+    setSt((x) => ({ ...x, tampil: true })); setPesan('Namamu sudah tampil di Dinding'); onBerubah();
+  };
+  const sembunyikan = async () => {
+    setKirim(true);
+    const r = await api('/api/openindo/dinding/saya', { method: 'DELETE' });
+    setKirim(false);
+    if (r.ok) { setSt((x) => ({ ...x, tampil: false })); setPesan('Namamu disembunyikan, kembali tampil sebagai inisial'); onBerubah(); }
+  };
+  const siap = f.nama.trim().length >= 2 && f.kota.trim().length >= 2;
+  return (
+    <Overlay buka={buka} onTutup={onTutup} labelId="dwTampilJudul">
+      <form className="dw-form" onSubmit={simpan}>
+        <h2 id="dwTampilJudul">Tampilkan namaku</h2>
+        {st.muat && <p className="sub">Memeriksa akunmu</p>}
+        {st.galat && <p className="sub">Tidak bisa memeriksa akunmu sekarang. Coba lagi sebentar</p>}
+        {st.tamu && (<>
+          <p className="sub">Masuk dengan akun Google yang kamu pakai untuk Starter Pack</p>
+          <a className="btn btn-primary" href={urlMasukGoogle('/wall/?tampil=1')}>Masuk dengan Google</a>
+        </>)}
+        {st.anggota === false && (<>
+          <p className="sub">Dinding ini untuk anggota Starter Pack. Klaim satu perk dulu, lalu kembali ke sini</p>
+          <a className="btn btn-primary" href="/">Buka Starter Pack</a>
+        </>)}
+        {st.anggota && (<>
+          <p className="sub">Anggota #{st.nomor}. Nama dan kota ini tampil publik di Dinding, bisa disembunyikan kapan saja</p>
+          <label>Nama<input value={f.nama} onChange={(e) => setF({ ...f, nama: e.target.value })} maxLength={40} placeholder="Budi Santoso" /></label>
+          <label>Kota<input value={f.kota} onChange={(e) => setF({ ...f, kota: e.target.value })} maxLength={40} placeholder="Bandung" /></label>
+          {pesan && <p className="dw-ket" role="status">{pesan}</p>}
+          <button className="btn btn-primary" type="submit" disabled={!siap || kirim}>{st.tampil ? 'Simpan perubahan' : 'Tampilkan di Dinding'}</button>
+          {st.tampil && <button className="dw-reset dw-sembunyi" type="button" onClick={sembunyikan} disabled={kirim}>Sembunyikan namaku</button>}
+        </>)}
+      </form>
+    </Overlay>
+  );
+}
+
 function Foto({ o, segera }) {
   const [gagal, setGagal] = useState(!o.foto);
   return gagal ? <span className="dw-inisial">{awal(o.nama)}</span>
@@ -43,13 +101,15 @@ export default function Wall({ orang, kota }) {
   const [buka, setBuka] = useState(false);
   // Anggota Starter Pack (masuk lewat Google): inisial + nomor anggota saja, tanpa nama lengkap.
   const [anggota, setAnggota] = useState([]);
+  const [bukaTampil, setBukaTampil] = useState(false);
+  const muatAnggota = () => fetch('/api/openindo/dinding', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (Array.isArray(j?.anggota)) setAnggota(j.anggota); }).catch(() => {});
   useEffect(() => {
-    let hidup = true;
-    fetch('/api/openindo/dinding').then((r) => (r.ok ? r.json() : null)).then((j) => { if (hidup && Array.isArray(j?.anggota)) setAnggota(j.anggota); }).catch(() => {});
-    return () => { hidup = false; };
+    muatAnggota();
+    // Balik dari halaman masuk: buka formulir tampil langsung.
+    if (new URLSearchParams(location.search).get('tampil') === '1') { setBukaTampil(true); history.replaceState(null, '', '/wall/'); }
   }, []);
   useEffect(() => {
-    const esc = (e) => { if (e.key === 'Escape') setBuka(false); };
+    const esc = (e) => { if (e.key === 'Escape') { setBuka(false); setBukaTampil(false); } };
     addEventListener('keydown', esc);
     return () => removeEventListener('keydown', esc);
   }, []);
@@ -62,6 +122,7 @@ export default function Wall({ orang, kota }) {
     <>
       <div className="dw-aksi">
         <button className="btn btn-primary" type="button" onClick={() => setBuka(true)}>Tambah namamu</button>
+        <button className="btn btn-outline" type="button" onClick={() => setBukaTampil(true)}>Tampilkan namaku</button>
         <p className="dw-meta mono">{orang.length} developer · {anggota.length} anggota Starter Pack · {kota.length} kota · bonus domain sampai 13 Des 22.45 WIB</p>
       </div>
 
@@ -100,9 +161,9 @@ export default function Wall({ orang, kota }) {
           ))}
           {petakAnggota.map((a) => (
             <li key={`a${a.nomor}`} className="dw-anggota">
-              <span className="dw-petak" tabIndex={0} aria-label={`Anggota nomor ${a.nomor}`}>
+              <span className="dw-petak" tabIndex={0} aria-label={a.nama ? `${a.nama}, ${a.kota}` : `Anggota nomor ${a.nomor}`}>
                 <span className="dw-inisial">{a.inisial}</span>
-                <span className="dw-cap"><b>Anggota #{a.nomor}</b>Starter Pack</span>
+                <span className="dw-cap"><b>{a.nama || `Anggota #${a.nomor}`}</b>{a.kota || 'Starter Pack'}</span>
               </span>
             </li>
           ))}
@@ -112,6 +173,7 @@ export default function Wall({ orang, kota }) {
       </section>
 
       <Form buka={buka} onTutup={() => setBuka(false)} />
+      <FormTampil buka={bukaTampil} onTutup={() => setBukaTampil(false)} onBerubah={muatAnggota} />
     </>
   );
 }
