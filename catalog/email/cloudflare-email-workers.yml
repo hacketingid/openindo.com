@@ -1,0 +1,14 @@
+name: Cloudflare Email Workers
+url: https://developers.cloudflare.com/email-routing/email-workers/
+category: email
+summary: Pemrosesan email masuk langsung di Cloudflare Worker dengan Email Routing, tanpa server SMTP sendiri.
+highlight: "10.000 email/hari"
+limits:
+  - Email Routing gratis untuk domain di akun Cloudflare
+  - Pemrosesan email masuk lewat Worker
+  - Tanpa biaya untuk penerimaan email
+  - Butuh domain aktif di Cloudflare
+type: free-tier
+source: https://developers.cloudflare.com/email-routing/limits/
+checked: 2026-12-13
+tags: [email, worker, cloudflare]
