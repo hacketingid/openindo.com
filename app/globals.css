@@ -634,3 +634,16 @@ footer span a{text-decoration:underline;text-underline-offset:3px}
 .dw-cara span{font-size:13px;line-height:20px;color:var(--muted-fg);flex:1}
 .dw-cara a{font-size:13px;margin-top:8px;color:var(--fg)}
 @media (max-width:720px){.dw-cara{grid-template-columns:1fr}}
+
+/* Penanda gulir (AjakGulir) */
+.ag{position:fixed;left:50%;white-space:nowrap;bottom:24px;z-index:40;display:flex;align-items:center;gap:8px;padding:6px 16px 6px 6px;border:0;border-radius:999px;background:var(--fg);color:var(--bg);font:500 13px var(--font);cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.18);opacity:0;pointer-events:none;transform:translate(-50%,12px);transition:opacity .3s cubic-bezier(.2,.8,.2,1),transform .3s cubic-bezier(.2,.8,.2,1)}
+.ag.ag-tampil{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+.ag:focus-visible{outline:2px solid #ef3340;outline-offset:3px}
+.ag-pet{display:grid;place-items:center;width:40px;height:40px;border-radius:999px;background:var(--bg);color:var(--fg)}
+.ag-pet svg{animation:ag-lompat 1.6s cubic-bezier(.3,0,.3,1) infinite}
+.ag-mata{animation:ag-kedip 4s infinite;transform-origin:center;transform-box:fill-box}
+.ag-panah{animation:ag-turun 1.6s cubic-bezier(.3,0,.3,1) infinite}
+@keyframes ag-lompat{0%,100%{transform:translateY(0)}40%{transform:translateY(-4px)}60%{transform:translateY(1px)}}
+@keyframes ag-turun{0%,100%{transform:translateY(-1px)}50%{transform:translateY(3px)}}
+@keyframes ag-kedip{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@media (prefers-reduced-motion:reduce){.ag-pet svg,.ag-mata,.ag-panah{animation:none}}

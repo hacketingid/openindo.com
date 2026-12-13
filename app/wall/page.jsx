@@ -1,6 +1,7 @@
 import { LogoSymbol } from '@/components/Logo';
 import SiteNav, { SiteFooter } from '@/components/SiteNav';
 import Wall from '@/components/Wall';
+import AjakGulir from '@/components/AjakGulir';
 import { loadWall } from '@/lib/wall.mjs';
 import { REPO } from '@/lib/site';
 
@@ -30,6 +31,7 @@ export default function Halaman() {
         </ol>
         <Wall orang={orang} kota={kota} />
       </main>
+      <AjakGulir />
       <SiteFooter />
     </>
   );

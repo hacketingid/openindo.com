@@ -11,6 +11,7 @@ import Notif from './Notif';
 import { notif } from '@/lib/notif';
 import KartuBagikan from './KartuBagikan';
 import KartuAnggota from './KartuAnggota';
+import AjakGulir from './AjakGulir';
 import Salin from './Salin';
 import { PACK, api, simpanRef, urlMasukGoogle } from '@/lib/api';
 import { utm } from '@/lib/site';
@@ -407,6 +408,7 @@ export default function StarterPack({ children }) {
       </Overlay>
 
       <Notif />
+      <AjakGulir />
       <DialogDomain buka={dialog === 'domain'} onTutup={() => setDialog(null)} me={me} tutupAt={tutupAt} muatUlang={muat} />
 
       <Overlay buka={dialog === 'kode'} onTutup={() => setDialog(null)} labelId="kodeJudul" dialogStyle={{ maxWidth: 440 }}>
